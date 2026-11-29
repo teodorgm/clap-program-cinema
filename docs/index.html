@@ -192,7 +192,7 @@ function list(){
   order.forEach(function(k){
     var rs=g[k],H=head(k,rs),main=rs,rest=[];
     if(rs.length>6){
-      main=rs.filter(function(s){return kind(s.cinema)!=="multiplex"||special(s)});
+      main=rs.filter(function(s){return kind(s.cinema)!=="multiplex"||bigTech(s)});
       rest=rs.filter(function(s){return main.indexOf(s)<0});
     }
     if(main.length){var tm=el("div","tm");fill(tm,main,H.F,isToday,now);H.info.appendChild(tm)}
@@ -203,6 +203,13 @@ function list(){
       H.info.appendChild(b);H.info.appendChild(more);
     }
     out.appendChild(H.f);
+  });
+}
+  function bigTech(s){
+  var a=[].concat(s.tech||[]);
+  return a.some(function(t){
+    t=String(t).toLowerCase();
+    return t.indexOf("imax")>=0||t.indexOf("4dx")>=0;
   });
 }
 function filmView(){
