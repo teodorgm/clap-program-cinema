@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T21:55:44+00:00",
+ "generated": "2026-11-29T06:07:53+00:00",
  "cinemas": {
   "elvire": {
    "name": "Elvire Popesco",
@@ -73,7 +73,7 @@
    "ok": true,
    "stale": false,
    "count": 60,
-   "updated": "2026-11-28T21:55:44+00:00",
+   "updated": "2026-11-29T06:07:53+00:00",
    "error": null
   },
   "union": {
@@ -81,7 +81,7 @@
    "ok": true,
    "stale": false,
    "count": 15,
-   "updated": "2026-11-28T21:55:44+00:00",
+   "updated": "2026-11-29T06:07:53+00:00",
    "error": null
   },
   "apollo111": {
@@ -89,7 +89,7 @@
    "ok": true,
    "stale": false,
    "count": 14,
-   "updated": "2026-11-28T21:55:44+00:00",
+   "updated": "2026-11-29T06:07:53+00:00",
    "error": null
   },
   "eforie": {
@@ -97,7 +97,7 @@
    "ok": true,
    "stale": false,
    "count": 17,
-   "updated": "2026-11-28T21:55:44+00:00",
+   "updated": "2026-11-29T06:07:53+00:00",
    "error": null
   },
   "muzeu": {
@@ -105,15 +105,15 @@
    "ok": true,
    "stale": false,
    "count": 25,
-   "updated": "2026-11-28T21:55:44+00:00",
+   "updated": "2026-11-29T06:07:53+00:00",
    "error": null
   },
   "cc1806": {
    "name": "Cinema City AFI Cotroceni",
    "ok": true,
    "stale": false,
-   "count": 479,
-   "updated": "2026-11-28T21:55:44+00:00",
+   "count": 480,
+   "updated": "2026-11-29T06:07:53+00:00",
    "error": null
   },
   "cc1818": {
@@ -121,15 +121,15 @@
    "ok": true,
    "stale": false,
    "count": 377,
-   "updated": "2026-11-28T21:55:44+00:00",
+   "updated": "2026-11-29T06:07:53+00:00",
    "error": null
   },
   "cc1824": {
    "name": "Cinema City Park Lake",
    "ok": true,
    "stale": false,
-   "count": 343,
-   "updated": "2026-11-28T21:55:44+00:00",
+   "count": 344,
+   "updated": "2026-11-29T06:07:53+00:00",
    "error": null
   },
   "cc1807": {
@@ -137,7 +137,7 @@
    "ok": true,
    "stale": false,
    "count": 392,
-   "updated": "2026-11-28T21:55:44+00:00",
+   "updated": "2026-11-29T06:07:53+00:00",
    "error": null
   }
  },
@@ -45668,6 +45668,58 @@
    "film": "tmdb:1765072"
   },
   {
+   "id": "cc1806-751600",
+   "cinema": "cc1806",
+   "date": "2026-12-13",
+   "time": "16:00",
+   "title": "Trooper: Radacini de dor",
+   "age": null,
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/films/trooper-radacini-de-dor/8714o2r",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/751600?lang=ro",
+   "hall": "5",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8714O2R.jpg",
+   "year": "2026",
+   "runtime": 121,
+   "film": "t:trooper radacini de dor"
+  },
+  {
+   "id": "cc1824-751677",
+   "cinema": "cc1824",
+   "date": "2026-12-13",
+   "time": "16:00",
+   "title": "Trooper: Radacini de dor",
+   "age": null,
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/films/trooper-radacini-de-dor/8714o2r",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/751677?lang=ro",
+   "hall": "1",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8714O2R.jpg",
+   "year": "2026",
+   "runtime": 121,
+   "film": "t:trooper radacini de dor"
+  },
+  {
    "id": "elvire-2026-12-13-17:00-bilete-film-histoires-paralleles",
    "cinema": "elvire",
    "date": "2026-12-13",
@@ -46520,7 +46572,7 @@
    "runtime": 151,
    "source": "tmdb",
    "imdb_rating": 7.6,
-   "imdb_votes": 240780,
+   "imdb_votes": 240795,
    "lb_rating": 4.12
   },
   "tmdb:1472684": {
@@ -46566,7 +46618,7 @@
    "runtime": 127,
    "source": "tmdb",
    "imdb_rating": 7.2,
-   "imdb_votes": 615,
+   "imdb_votes": 620,
    "lb_rating": 3.54
   },
   "tmdb:1514026": {
@@ -46583,7 +46635,7 @@
    "runtime": 96,
    "source": "tmdb",
    "imdb_rating": 6.6,
-   "imdb_votes": 27266,
+   "imdb_votes": 27400,
    "lb_rating": 3.07
   },
   "tmdb:1783294": {
@@ -46600,7 +46652,7 @@
    "runtime": 99,
    "source": "tmdb",
    "imdb_rating": 7.3,
-   "imdb_votes": 225,
+   "imdb_votes": 226,
    "lb_rating": 3.04
   },
   "tmdb:1399462": {
@@ -46617,7 +46669,7 @@
    "runtime": 116,
    "source": "tmdb",
    "imdb_rating": 7.1,
-   "imdb_votes": 2736,
+   "imdb_votes": 2739,
    "lb_rating": 3.67
   },
   "tmdb:34187": {
@@ -46634,7 +46686,7 @@
    "runtime": 88,
    "source": "tmdb",
    "imdb_rating": 6.9,
-   "imdb_votes": 4925,
+   "imdb_votes": 4926,
    "lb_rating": 3.46
   },
   "tmdb:1585239": {
@@ -46651,7 +46703,7 @@
    "runtime": 122,
    "source": "tmdb",
    "imdb_rating": 8.2,
-   "imdb_votes": 4013,
+   "imdb_votes": 4184,
    "lb_rating": 4.44
   },
   "tmdb:86059": {
@@ -46702,7 +46754,7 @@
    "runtime": 120,
    "source": "tmdb",
    "imdb_rating": 6.1,
-   "imdb_votes": 21017,
+   "imdb_votes": 21020,
    "lb_rating": 2.87
   },
   "t:craciun fara semnal misiunea lui yoyo": {
@@ -46731,7 +46783,7 @@
    "runtime": 109,
    "source": "tmdb",
    "imdb_rating": 7.5,
-   "imdb_votes": 56455,
+   "imdb_votes": 56562,
    "lb_rating": 3.71
   },
   "t:concertul de craciun al lui andre rieu d": {
@@ -46773,7 +46825,7 @@
    "runtime": 108,
    "source": "tmdb",
    "imdb_rating": 6.5,
-   "imdb_votes": 2374,
+   "imdb_votes": 2409,
    "lb_rating": 3.07
   },
   "t:craciun de cosmar 2": {
@@ -46814,7 +46866,7 @@
    "runtime": 122,
    "source": "tmdb",
    "imdb_rating": 6.5,
-   "imdb_votes": 5610,
+   "imdb_votes": 5659,
    "lb_rating": 3.06
   },
   "tmdb:1323409": {
@@ -46893,7 +46945,7 @@
    "runtime": 155,
    "source": "tmdb",
    "imdb_rating": 8.0,
-   "imdb_votes": 1105998,
+   "imdb_votes": 1106121,
    "lb_rating": 3.9
   },
   "tmdb:693134": {
@@ -46910,7 +46962,7 @@
    "runtime": 167,
    "source": "tmdb",
    "imdb_rating": 8.4,
-   "imdb_votes": 809599,
+   "imdb_votes": 809711,
    "lb_rating": 4.38
   },
   "tmdb:1074074": {
@@ -46927,7 +46979,7 @@
    "runtime": 136,
    "source": "tmdb",
    "imdb_rating": 7.2,
-   "imdb_votes": 4659,
+   "imdb_votes": 4665,
    "lb_rating": 3.84
   },
   "tmdb:11527": {
@@ -46944,7 +46996,7 @@
    "runtime": 141,
    "source": "tmdb",
    "imdb_rating": 7.3,
-   "imdb_votes": 75659,
+   "imdb_votes": 75667,
    "lb_rating": 3.75
   },
   "tmdb:1567605": {
@@ -46961,7 +47013,7 @@
    "runtime": 115,
    "source": "tmdb",
    "imdb_rating": 7.2,
-   "imdb_votes": 15995,
+   "imdb_votes": 16378,
    "lb_rating": 3.22
   },
   "t:faust": {
@@ -47015,7 +47067,7 @@
    "runtime": 113,
    "source": "tmdb",
    "imdb_rating": 8.5,
-   "imdb_votes": 502,
+   "imdb_votes": 504,
    "lb_rating": 4.18
   },
   "t:hexe regatul magiei": {
@@ -47044,7 +47096,7 @@
    "runtime": 139,
    "source": "tmdb",
    "imdb_rating": 5.9,
-   "imdb_votes": 1813,
+   "imdb_votes": 1825,
    "lb_rating": 2.94
   },
   "tmdb:1286656": {
@@ -47061,7 +47113,7 @@
    "runtime": 128,
    "source": "tmdb",
    "imdb_rating": 8.2,
-   "imdb_votes": 12852,
+   "imdb_votes": 13430,
    "lb_rating": 3.83
   },
   "tmdb:1773720": {
@@ -47093,7 +47145,7 @@
    "runtime": 109,
    "source": "tmdb",
    "imdb_rating": 7.4,
-   "imdb_votes": 12916,
+   "imdb_votes": 12951,
    "lb_rating": 3.85
   },
   "tmdb:1696174": {
@@ -47122,7 +47174,7 @@
    "runtime": 159,
    "source": "tmdb",
    "imdb_rating": 7.5,
-   "imdb_votes": 37795,
+   "imdb_votes": 39795,
    "lb_rating": 4.02
   },
   "tmdb:1410189": {
@@ -47139,7 +47191,7 @@
    "runtime": 109,
    "source": "tmdb",
    "imdb_rating": 6.7,
-   "imdb_votes": 2817,
+   "imdb_votes": 2816,
    "lb_rating": 3.52
   },
   "tmdb:1449868": {
@@ -47173,7 +47225,7 @@
    "runtime": 99,
    "source": "tmdb",
    "imdb_rating": 7.7,
-   "imdb_votes": 1514,
+   "imdb_votes": 1517,
    "lb_rating": 3.95
   },
   "tmdb:1379924": {
@@ -47247,7 +47299,7 @@
    "runtime": 142,
    "source": "tmdb",
    "imdb_rating": 7.6,
-   "imdb_votes": 2995,
+   "imdb_votes": 3069,
    "lb_rating": 3.71
   },
   "tmdb:140870": {
@@ -47349,7 +47401,7 @@
    "runtime": 115,
    "source": "tmdb",
    "imdb_rating": 5.8,
-   "imdb_votes": 169495,
+   "imdb_votes": 169498,
    "lb_rating": 2.35
   },
   "tmdb:98984": {
@@ -47395,7 +47447,7 @@
    "runtime": 154,
    "source": "tmdb",
    "imdb_rating": 7.3,
-   "imdb_votes": 151,
+   "imdb_votes": 156,
    "lb_rating": 3.59
   },
   "tmdb:1755291": {
@@ -47413,7 +47465,7 @@
    "runtime": 77,
    "source": "tmdb",
    "imdb_rating": 8.4,
-   "imdb_votes": 8146,
+   "imdb_votes": 8162,
    "lb_rating": 4.54
   },
   "tmdb:1773633": {
@@ -47475,7 +47527,7 @@
    "runtime": 115,
    "source": "tmdb",
    "imdb_rating": 7.0,
-   "imdb_votes": 2730,
+   "imdb_votes": 2928,
    "lb_rating": 3.4
   },
   "tmdb:797": {
@@ -47492,7 +47544,7 @@
    "runtime": 85,
    "source": "tmdb",
    "imdb_rating": 8.0,
-   "imdb_votes": 143129,
+   "imdb_votes": 143134,
    "lb_rating": 4.37
   },
   "tmdb:1709318": {
@@ -47508,8 +47560,8 @@
    "imdb_id": "tt42558356",
    "runtime": 84,
    "source": "tmdb",
-   "imdb_rating": 8.7,
-   "imdb_votes": 48
+   "imdb_rating": 8.6,
+   "imdb_votes": 49
   },
   "tmdb:1172260": {
    "tmdb_id": 1172260,
@@ -47542,7 +47594,7 @@
    "runtime": 174,
    "source": "tmdb",
    "imdb_rating": 8.9,
-   "imdb_votes": 53059,
+   "imdb_votes": 55017,
    "lb_rating": 4.6
   },
   "tmdb:1375441": {
@@ -47559,7 +47611,7 @@
    "runtime": 110,
    "source": "tmdb",
    "imdb_rating": 6.8,
-   "imdb_votes": 52467,
+   "imdb_votes": 52777,
    "lb_rating": 3.62
   },
   "t:proiectie teatru copii capra cu trei iezi": {
@@ -47640,8 +47692,8 @@
    "imdb_id": "tt34966140",
    "runtime": 105,
    "source": "tmdb",
-   "imdb_rating": 6.1,
-   "imdb_votes": 1749,
+   "imdb_rating": 6.2,
+   "imdb_votes": 2403,
    "lb_rating": 3.17
   },
   "t:soldatul fantoma": {
@@ -47682,7 +47734,7 @@
    "runtime": 110,
    "source": "tmdb",
    "imdb_rating": 6.2,
-   "imdb_votes": 403,
+   "imdb_votes": 404,
    "lb_rating": 2.81
   },
   "t:trooper radacini de dor": {
@@ -47727,7 +47779,7 @@
    "runtime": 117,
    "source": "tmdb",
    "imdb_rating": 8.1,
-   "imdb_votes": 29071,
+   "imdb_votes": 29435,
    "lb_rating": 4.14
   },
   "tmdb:791523": {
@@ -47744,7 +47796,7 @@
    "runtime": 132,
    "source": "tmdb",
    "imdb_rating": 8.6,
-   "imdb_votes": 34758,
+   "imdb_votes": 34941,
    "lb_rating": 4.37
   },
   "tmdb:127585": {
@@ -47761,7 +47813,7 @@
    "runtime": 132,
    "source": "tmdb",
    "imdb_rating": 7.9,
-   "imdb_votes": 803002,
+   "imdb_votes": 803051,
    "lb_rating": 3.73
   },
   "tmdb:28415": {
@@ -47778,7 +47830,7 @@
    "runtime": 112,
    "source": "tmdb",
    "imdb_rating": 7.2,
-   "imdb_votes": 11939,
+   "imdb_votes": 11940,
    "lb_rating": 3.72
   }
  }
