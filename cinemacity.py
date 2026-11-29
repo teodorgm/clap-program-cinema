@@ -91,14 +91,13 @@ def scrape_cinema(c):
                 "note": "Avanpremieră" if "preview" in attrs else ("Re-release" if rerel else None),
                 "audio": audio, "subs": [x.upper() for x in lang.get("subtitles") or []], "dubbed": dubbed,
                 "tech": [TECH[a] for a in attrs if a in TECH], "prices": {}, "box": {},
-                "status": "sold_out" if sold else "ok", "url": f.get("link") or ev.get("bookingLink"),
+                "status": "sold_out" if sold else "ok", "url": ev.get("bookingRouterLaunchLink") or f.get("link"),
                 "book": ev.get("bookingRouterLaunchLink") or ev.get("bookingLink"), "hall": ev.get("auditoriumTinyName") or ev.get("auditorium"),
                 "poster": f.get("posterLink"), "year": f.get("releaseYear"), "runtime": f.get("length"),
             }
         time.sleep(0.6)
-    known = {"id", "filmId", "cinemaId", "businessDay", "eventDateTime", "attributeIds", "languages", "bookingLink", "compositeBookingLink"}
+    known = {"id", "filmId", "cinemaId", "businessDay", "eventDateTime", "attributeIds", "languages", "bookingLink", "compositeBookingLink", "auditorium", "auditoriumTinyName", "availabilityRatio", "bookingRouterLaunchLink", "presentationCode", "soldOut"}
     print("  Cinema City: chei necunoscute în evenimente:", sorted(seen_keys - known) or "-")
-    debug(sample)
     return list(items.values()), stats
 
 
