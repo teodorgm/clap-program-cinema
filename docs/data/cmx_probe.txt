@@ -1,0 +1,39 @@
+PAGINA 200 https://www.cine-max.ro/filme/program text/html; charset=utf-8 35417
+cookies: ['currentKino', 'variant', 'SERVERID']
+[data-attr] type ['specialFilter', 'jazykFilter', 'kino']
+[data-attr] value ['15']
+[data-attr] type1 ['kinoLabel']
+[data-attr] value1 ['București Veranda']
+[data-attr] bs-toggle ['dropdown', 'collapse']
+[data-attr] date-full ['30.11.2026', '01.12.2026', '02.12.2026']
+--- HTML: 35417 caractere
+[day]  <div id="c2063" class="frame frame-default frame-space-before-none frame-space-after-none"><div style='position:relative;'> <div style='position:relative;' class='main-day-list-filter-holder'> <div class='inner-st inner'> <div id="loading-overlay" style="display: none;"> <div class="spinner"></div> </div> <input ty
+[kino] ýsledky vyhľadávania</span> </div> </div> <div class='results-body'> </div> </div> </div> <!--Search window--> <!--Vyberta Vase kino--> <div class='vyberte-kino-window generic-slide-window'> <span></span> <div class='body'> <div class='cnt'> <span cl
+[viewType] ss='view-switch-holder'> <span>Afișare</span> <ul> <li><a href='' data-type='viewType' data-value='list1'></a></li> <li class='active'><a href='' data-type='viewType' data-value='list'></a></li> 
+[technologySelection] -> <div class='filter-window generic-slide-window'> <span></span> <input type='hidden' id='missingTechnology' value=''/> <input type='hidden' id='technologySelection' value=''/> <div class='body'> <div class="loading-overlay" style="display: none;"> <div class="spinner"></div> 
+[specialFilter] m-check"> <input class="form-check-input filter-check" value='3D' data-type="specialFilter" type="checkbox" id="customCheckbox7"/> <label class="form-check-la
+[jazykFilter]  <li> <div class="form-check"> <input class="form-check-input filter-check" data-type="jazykFilter" type="checkbox" id="customCheckbox70" value="DUBbing"/> <label class="form-check-label" for="customCheckbox70"><span clas
+scripturi: ['/fileadmin/templates/cine-max2024/script/jquery.3.7.js?1786351470', '/fileadmin/templates/cine-max/script/cookie-consent-v2.js', '/fileadmin/templates/cine-max2024/lightbox/js/glightbox.min.js?1786351504', '/fileadmin/templates/cine-max2024/script/popup.js?1786351470', '/fileadmin/templates/cine-max2024/script/popper2.min.js?1786351470', '/fileadmin/templates/cine-max2024/bootstrap/js/bootstrap.min.js?1786351496', '/fileadmin/templates/cine-max2024/slick/slick.min.js?1786351471', '/fileadmin/templates/cine-max2024/script/swiper.js?1786351470', '/fileadmin/templates/cine-max2024/script/script.js?1786351470', '/fileadmin/templates/cine-max2024/script/program.js?1786351470', '/fileadmin/templates/cine-max2024/script/search.js?1786351470', '/fileadmin/templates/cine-max2024/script/menu.js?1786351470', '/fileadmin/templates/cine-max2024/script/cookie_mod.js?1786351470', '/fileadmin/templates/cine-max2024/script/vianocna-lista.js?1795171357']
+JS https://www.cine-max.ro/fileadmin/templates/cine-max2024/script/program.js?1786351470 200 31815
+--- JS program.js?1786351470: 31815 caractere
+[day]  } } $('#loading-overlay').show(); $.ajax({ url: '/main-ajax', method: 'POST', data: { 'tx_cinemax_ajax[day]': dateFull, 'tx_cinemax_ajax[pid]': currentPID, 'tx_cinemax_ajax[missingTechnology]': missingTechnology, 
+[pid] ow(); $.ajax({ url: '/main-ajax', method: 'POST', data: { 'tx_cinemax_ajax[day]': dateFull, 'tx_cinemax_ajax[pid]': currentPID, 'tx_cinemax_ajax[missingTechnology]': missingTechnology, 'tx_cinemax_ajax[technologySelection]': techno
+[kino]  'tx_cinemax_ajax[viewType]': viewType, 'tx_cinemax_ajax[listType]': listType, 'tx_cinemax_ajax[nextDays]': nextDays, 'tx_cinemax_ajax[kino]': kinoUid, 'tx_cinemax_ajax[specialFilter]': specialFilter.join(','), 'tx_cinemax_ajax[jazykFilter]': jazykFilter.jo
+[kino]  'tx_cinemax_ajax[uid]': akciaUid, 'tx_cinemax_ajax[filmUid]': filmUid, 'tx_cinemax_ajax[viewType]': viewType, 'tx_cinemax_ajax[kino]': kinoUid }, success: function(response) { $('.time-list-holder-wrap').html(response); }, 
+[viewType] logy]': missingTechnology, 'tx_cinemax_ajax[technologySelection]': technologySelection, 'tx_cinemax_ajax[uid]': filmUid, 'tx_cinemax_ajax[viewType]': viewType, 'tx_cinemax_ajax[listType]': listType, 'tx_cinemax_ajax[nextDays]': nextDays, 'tx_ci
+[viewType] , method: 'POST', data: { 'tx_cinemax_ajax[uid]': akciaUid, 'tx_cinemax_ajax[filmUid]': filmUid, 'tx_cinemax_ajax[viewType]': viewType, 'tx_cinemax_ajax[kino]': kinoUid }, success: function(response) { $('.time-l
+[listType] ajax[technologySelection]': technologySelection, 'tx_cinemax_ajax[uid]': filmUid, 'tx_cinemax_ajax[viewType]': viewType, 'tx_cinemax_ajax[listType]': listType, 'tx_cinemax_ajax[nextDays]': nextDays, 'tx_cinemax_ajax[kino]': kinoUid, 'tx_cinemax
+[nextDays]  'tx_cinemax_ajax[uid]': filmUid, 'tx_cinemax_ajax[viewType]': viewType, 'tx_cinemax_ajax[listType]': listType, 'tx_cinemax_ajax[nextDays]': nextDays, 'tx_cinemax_ajax[kino]': kinoUid, 'tx_cinemax_ajax[specialFilter]': specialFilter.join(','), 
+[technologySelection] nemax_ajax[day]': dateFull, 'tx_cinemax_ajax[pid]': currentPID, 'tx_cinemax_ajax[missingTechnology]': missingTechnology, 'tx_cinemax_ajax[technologySelection]': technologySelection, 'tx_cinemax_ajax[uid]': filmUid, 'tx_cinemax_ajax[viewType]': viewType, 
+[specialFilter]  'tx_cinemax_ajax[listType]': listType, 'tx_cinemax_ajax[nextDays]': nextDays, 'tx_cinemax_ajax[kino]': kinoUid, 'tx_cinemax_ajax[specialFilter]': specialFilter.join(','), 'tx_cinemax_ajax[jazykFilter]': jazykFilter.join(',') }, success: functi
+[specialFilter]  $.ajax({ url: '/main-ajax', method: 'POST', data: { 'tx_cinemax_ajax[viewType]': 'filterPreview', 'tx_cinemax_ajax[specialFilter]': specialFilter.join(','), 'tx_cinemax_ajax[jazykFilter]': jazykFilter.join(','), 'tx_cinemax_ajax[kino]': 
+[jazykFilter] _ajax[nextDays]': nextDays, 'tx_cinemax_ajax[kino]': kinoUid, 'tx_cinemax_ajax[specialFilter]': specialFilter.join(','), 'tx_cinemax_ajax[jazykFilter]': jazykFilter.join(',') }, success: function(response) { $('.time-list-holder-wrap').html(response); 
+[jazykFilter]  data: { 'tx_cinemax_ajax[viewType]': 'filterPreview', 'tx_cinemax_ajax[specialFilter]': specialFilter.join(','), 'tx_cinemax_ajax[jazykFilter]': jazykFilter.join(','), 'tx_cinemax_ajax[kino]': kinoUid }, success: function(response) { 
+[uid] D, 'tx_cinemax_ajax[missingTechnology]': missingTechnology, 'tx_cinemax_ajax[technologySelection]': technologySelection, 'tx_cinemax_ajax[uid]': filmUid, 'tx_cinemax_ajax[viewType]': viewType, 'tx_cinemax_ajax[listType]': listType, 'tx_cinemax_
+[uid] $('#kinoUid').val(); $('#loading-overlay').show(); $.ajax({ url: '/main-ajax', method: 'POST', data: { 'tx_cinemax_ajax[uid]': akciaUid, 'tx_cinemax_ajax[filmUid]': filmUid, 'tx_cinemax_ajax[viewType]': viewType, 'tx_cinemax_a
+[main-ajax] iew-switch-holder li.active a').attr('data-value')) listType = $('.view-switch-holder li.active a').attr('data-value'); } } $('#loading-overlay').show(); $.ajax({ url: '/main-ajax', method: 'POST', data: { 'tx_cinemax_ajax[day]': dateFull, 'tx_cinemax_ajax[pid]': currentPID, 'tx_cinemax_ajax[missingTechnology]': miss
+[main-ajax] ciaUid = ''; if ($('#filmUid').length > 0) var filmUid = $('#filmUid').val(); else var filmUid = ''; var kinoUid = $('#kinoUid').val(); $('#loading-overlay').show(); $.ajax({ url: '/main-ajax', method: 'POST', data: { 'tx_cinemax_ajax[uid]': akciaUid, 'tx_cinemax_ajax[filmUid]': filmUid, 'tx_cinemax_ajax[viewType]': viewType, 
+[main-ajax] 'jazykFilter']) { jazykFilter = Object.keys(filters['jazykFilter']).filter(key => filters['jazykFilter'][key] === 1); } var kinoUid = $('#kinoUid').val(); $.ajax({ url: '/main-ajax', method: 'POST', data: { 'tx_cinemax_ajax[viewType]': 'filterPreview', 'tx_cinemax_ajax[specialFilter]': specialFilter.join(','), 'tx_cin
+TRY day= 2026-12-01 200 text/html; charset=utf-8 0 | 
+TRY day= 01.12.2026 200 text/html; charset=utf-8 0 | 
+TRY day= 20261201 200 text/html; charset=utf-8 0 | 
