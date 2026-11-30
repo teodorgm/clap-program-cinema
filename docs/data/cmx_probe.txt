@@ -1,7 +1,15 @@
-PAGINA 200 35417
-pid= 452 kino= 15 zile= ['30.11.2026', '01.12.2026', '02.12.2026']
-POST 30.11.2026 viewType= timeSection listType= list nextDays= '1' -> 200 40 | <div class='time-list-holder'> </div>
-POST 30.11.2026 viewType= timeSection listType= list1 nextDays= '1' -> 200 40 | <div class='time-list-holder'> </div>
-POST 30.11.2026 viewType= timeSection listType= list nextDays= '0' -> 200 40 | <div class='time-list-holder'> </div>
-POST 30.11.2026 viewType= timeSection listType= list nextDays= '' -> 200 40 | <div class='time-list-holder'> </div>
-POST 30.11.2026 viewType= list listType= list nextDays= '1' -> 200 40 | <div class='time-list-holder'> </div>
+PAGINA 200 35419
+pid= 452 kino= 15 zile= ['30.11.2026', '01.12.2026', '02.12.2026', '03.12.2026', '04.12.2026', '05.12.2026', '06.12.2026', '07.12.2026', '08.12.2026']
+ore în HTML-ul paginii inițiale: 0
+[time-list-holder în HTML]  </div> </div> </div> </div> </div> </div> <!--Items list--> <div class='frame'> <div class='list-item-holder'> <div class='time-list-holder-wrap'></div> </div> </div> <!--Items list--> </div></div> </div> </div> <!--Content--> <!--Footer--> <footer> <div class='row1'> <div class='inner'> <div class='logo'> <a href='/' title='Introducere' class='logo'><img src='/fileadmin/templates/cine-max2024/img/logo-bcg-transparent.svg' alt='Introducere'/></a> </div> </div> </div> <div class='row2'> <div class='inner'> 
+[day-list în HTML] day-list-filter-holder'> <div class='inner-st inner'> <div id="loading-overlay" style="display: none;"> <div class="spinner"></div> </div> <input type='hidden' value='15' id='kinoUid'/> <input type='hidden' value='452' id='currentPID'/> <div class='row'> <div class='col col-12 mt-0'> <div class='day-list'> <ul> <li class=""> <a href="" data-date-full="30.11.2026" class="stretched-link date-btn"></a> <label class="hide-650">Azi</label> <label class="show-650"> Astăzi </label> <span>30.11</span> </li> <li class=""> <a href="" data-date-full="01.12.2026" class="stretched-link date-btn"></a> 
+POST 30.11.2026 -> 200 40 | <div class='time-list-holder'> </div>
+POST 01.12.2026 -> 200 40 | <div class='time-list-holder'> </div>
+POST 02.12.2026 -> 200 40 | <div class='time-list-holder'> </div>
+POST 03.12.2026 -> 200 40 | <div class='time-list-holder'> </div>
+POST 04.12.2026 -> 200 40 | <div class='time-list-holder'> </div>
+POST 05.12.2026 -> 200 40 | <div class='time-list-holder'> </div>
+POST 06.12.2026 -> 200 40 | <div class='time-list-holder'> </div>
+POST 07.12.2026 -> 200 40 | <div class='time-list-holder'> </div>
+POST 08.12.2026 -> 200 40 | <div class='time-list-holder'> </div>
+GET cu ?day= 01.12.2026 -> None 28 | ore: 0
