@@ -1,4 +1,4 @@
-"""Test Cine-max, runda 4: toate zilele + verifică dacă pagina inițială conține deja ore. Nu modifică site-ul."""
+"""Test Cine-max, runda 5: viewType=filterResults, exact ca în browser. Nu modifică site-ul."""
 import http.cookiejar
 import os
 import re
@@ -52,33 +52,42 @@ def main():
     kino = (re.search(r"value=['\"]([^'\"]*)['\"]\s+id=['\"]kinoUid['\"]", html) or [None, "15"])[1]
     dates = re.findall(r"data-date-full=['\"]([^'\"]+)['\"]", html)
     log("pid=", pid, "kino=", kino, "zile=", dates)
-    log("ore în HTML-ul paginii inițiale:", len(re.findall(r"\b\d{1,2}:\d{2}\b", html)))
-    for m in list(re.finditer(r"time-list-holder", html))[:2]:
-        log("[time-list-holder în HTML]", flat(html[max(0, m.start() - 200):m.start() + 500], 700))
-    for m in list(re.finditer(r"day-list", html))[:1]:
-        log("[day-list în HTML]", flat(html[m.start():m.start() + 900], 900))
     hdr = {
-        "Accept": "*/*", "X-Requested-With": "XMLHttpRequest", "Referer": PAGE, "Origin": BASE,
+        "Accept": "*/*", "X-Requested-With": "XMLHttpRequest", "Referer": BASE + "/filme/program", "Origin": BASE,
         "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
     }
-    for day in dates:
+    log("cookie-uri:", [c.name for c in jar])
+
+    def post(day, extra_cookie=False):
         data = {
             "tx_cinemax_ajax[day]": day, "tx_cinemax_ajax[pid]": pid, "tx_cinemax_ajax[missingTechnology]": "",
-            "tx_cinemax_ajax[technologySelection]": "", "tx_cinemax_ajax[uid]": "", "tx_cinemax_ajax[viewType]": "timeSection",
+            "tx_cinemax_ajax[technologySelection]": "", "tx_cinemax_ajax[uid]": "", "tx_cinemax_ajax[viewType]": "filterResults",
             "tx_cinemax_ajax[listType]": "list", "tx_cinemax_ajax[nextDays]": "1", "tx_cinemax_ajax[kino]": kino,
             "tx_cinemax_ajax[specialFilter]": "", "tx_cinemax_ajax[jazykFilter]": "",
         }
-        st3, body = req(BASE + "/main-ajax", data, hdr)
-        log("POST", day, "->", st3, len(body), "|", flat(body, 120))
-        if st3 and len(body) > 500 and not dump:
-            dump = body
-            log("   -> răspuns bun; ore:", len(re.findall(r"\b\d{1,2}:\d{2}\b", body)), "| href:", len(re.findall(r"href=", body)))
+        h = dict(hdr)
+        if extra_cookie:
+            h["Cookie"] = "; ".join(f"{c.name}={c.value}" for c in jar) + "; viewType=list"
+        return req(BASE + "/main-ajax", data, h)
+
+    for day in dates[:2]:
+        for ec in (False, True):
+            st3, body = post(day, ec)
+            log("POST", day, "viewType=filterResults cookie_viewType=", ec, "->", st3, len(body), "|", flat(body, 100))
+            if st3 and len(body) > 500:
+                dump = body
+                break
+            time.sleep(1)
+        if dump:
             break
-        time.sleep(1)
-    # încercare cu ziua în URL (program.js citește parametrul ?day=)
-    if not dump and len(dates) > 1:
-        st4, h2 = req(PAGE + "&day=" + dates[1], headers={"Accept": "text/html,*/*;q=0.8"})
-        log("GET cu ?day=", dates[1], "->", st4, len(h2), "| ore:", len(re.findall(r"\b\d{1,2}:\d{2}\b", h2)))
+    if dump:
+        log("   -> răspuns bun; blocuri film:", dump.count("mobile-prototype"), "| ore:", len(re.findall(r"\b\d{1,2}:\d{2}\b", dump)), "| href:", len(re.findall(r"href=", dump)))
+        for m in list(re.finditer(r"\b\d{1,2}:\d{2}\b", dump))[:2]:
+            log("[context oră]", flat(dump[max(0, m.start() - 350):m.start() + 350], 700))
+        for m in list(re.finditer(r"href=['\"][^'\"]*(bilet|rezerv|ticket|buy|kup|order)[^'\"]*['\"]", dump, re.I))[:3]:
+            log("[link bilet?]", flat(dump[max(0, m.start() - 200):m.start() + 300], 500))
+        for m in list(re.finditer(r"\blei\b|\bRON\b", dump))[:2]:
+            log("[context preț]", flat(dump[max(0, m.start() - 200):m.start() + 100], 300))
 
 
 try:
@@ -88,6 +97,6 @@ except Exception as e:
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 text = "\n".join(lines)
 if dump:
-    text += "\n\n===== RĂSPUNS /main-ajax (primele 24000 caractere) =====\n" + dump[:24000]
+    text += "\n\n===== RĂSPUNS /main-ajax (primele 30000 caractere) =====\n" + dump[:30000]
 with open(OUT, "w", encoding="utf-8") as f:
     f.write(text[:60000])
