@@ -1,24 +1,7 @@
 PAGINA 200 35417
-[hidden] <input type='hidden' id='missingTechnology' value=''/>
-[hidden] <input type='hidden' id='technologySelection' value=''/>
-[hidden] <input type='hidden' id='variantId' value='1'/>
-[hidden] <input type='hidden' value='15' id='kinoUid'/>
-[hidden] <input type='hidden' value='452' id='currentPID'/>
-[html currentPID] ="display: none;"> <div class="spinner"></div> </div> <input type='hidden' value='15' id='kinoUid'/> <input type='hidden' value='452' id='currentPID'/> <div class='row'> <div class='col col-12 mt-0'> <div class='day-list'> <ul> <li class=""> 
-[html kinoUid] -st inner'> <div id="loading-overlay" style="display: none;"> <div class="spinner"></div> </div> <input type='hidden' value='15' id='kinoUid'/> <input type='hidden' value='452' id='currentPID'/> <div class='row'> <div class='col col-12 mt-0'> <div class='day-list'> <ul> <li c
-zile: ['30.11.2026', '01.12.2026', '02.12.2026', '03.12.2026', '04.12.2026', '05.12.2026', '06.12.2026', '07.12.2026', '08.12.2026']
-program.js 200 31815
-[JS înainte de ajax] n .filter-label if (hasCheckedItems) { $('.filter-label').removeClass('d-none'); } else { $('.filter-label').addClass('d-none'); } //console.log(result); return result; } } //------------------------------------------------------------------------------ //Main reload function //------------------------------------------------------------------------------ function reloadProgram(viewType = 'timeSection', event = null) { checkFilters(); // Process filters to get specialFilter and jazykFilter as comma-separated strings let specialFilter = []; let jazykFilter = []; if (filters['specialFilter']) { specialFilter = Object.keys(filters['specialFilter']).filter(key => filters['specialFilter'][key] === 1); } if (filters['jazykFilter']) { jazykFilter = Object.keys(filters['jazykFilter']).filter(key => filters['jazykFilter'][key] === 1); } if ($('.day-list').length > 0) { var missingTechnology = $('#missingTechnology').val(); var technologySelection = $('#technologySelection').val(); if ($('#currentPID').length > 0) var currentPID = $('#currentPID').val(); else var currentPID = ''; preselectDay = getUrlParameter('day'); if (preselectDay && preselectDay != '' && !event) { var dateFull = preselectDay; } else var dateFull = $('.day-list li.active > a').attr('data-date-full'); if ($('#filmUid').length > 0) var filmUid = $('#filmUid').val(); else var filmUid = ''; var kinoUid = $('#kinoUid').val(); if (viewType == 'timeSection' && $('.day-list').html() == '') { var nextDays = 0; } else { var nextDays = 1; } //ListType var listType = 'list'; if ($('.view-switch-holder').length > 0) { winW = $(window).width(); if (winW > 768) { if ($('.view-switch-holder li.active a').attr('data-value')) listType = $('.view-switch-holder li.active a').attr('data-value'); } } $('#loading-overlay').show(); $.ajax({ 
-[js currentPID=] .val(); var technologySelection = $('#technologySelection').val(); if ($('#currentPID').length > 0) var currentPID = $('#currentPID').val(); else var currentPID = ''; preselectDay = getUrlParameter('day'); if (preselectDay && preselectDay != '' && !event) { var dateFull = preselectDay; 
-[js currentPID=] gySelection').val(); if ($('#currentPID').length > 0) var currentPID = $('#currentPID').val(); else var currentPID = ''; preselectDay = getUrlParameter('day'); if (preselectDay && preselectDay != '' && !event) { var dateFull = preselectDay; } else var dateFull = $('.day-list li.active >
-[js nextDays=] kinoUid = $('#kinoUid').val(); if (viewType == 'timeSection' && $('.day-list').html() == '') { var nextDays = 0; } else { var nextDays = 1; } //ListType var listType = 'list'; if ($('.view-switch-holder').length > 0) { winW = $(window).width(); 
-[js nextDays=] wType == 'timeSection' && $('.day-list').html() == '') { var nextDays = 0; } else { var nextDays = 1; } //ListType var listType = 'list'; if ($('.view-switch-holder').length > 0) { winW = $(window).width(); if (winW > 768) { if
-[js listType=]  var nextDays = 0; } else { var nextDays = 1; } //ListType var listType = 'list'; if ($('.view-switch-holder').length > 0) { winW = $(window).width(); if (winW > 768) { if ($('.view-switch-holder li.active a').attr('data-value')) listT
-[js listType=] ow).width(); if (winW > 768) { if ($('.view-switch-holder li.active a').attr('data-value')) listType = $('.view-switch-holder li.active a').attr('data-value'); } } $('#loading-overlay').show(); $.ajax({ url: '/main-ajax', method: 'POST', 
-[js dateFull=]  preselectDay = getUrlParameter('day'); if (preselectDay && preselectDay != '' && !event) { var dateFull = preselectDay; } else var dateFull = $('.day-list li.active > a').attr('data-date-full'); if ($('#filmUid').length > 0) var filmUid = $('#filmUid').val(); else var filmUid = ''; 
-[js dateFull=]  if (preselectDay && preselectDay != '' && !event) { var dateFull = preselectDay; } else var dateFull = $('.day-list li.active > a').attr('data-date-full'); if ($('#filmUid').length > 0) var filmUid = $('#filmUid').val(); else var filmUid = ''; var kinoUid = $('#kinoUid').val(); 
-valori găsite: pid= '452' kino= '15'
-POST zi= 30.11.2026 nextDays= '' -> 200 40 | <div class='time-list-holder'> </div>
-POST zi= 30.11.2026 nextDays= '0' -> 200 40 | <div class='time-list-holder'> </div>
-POST zi= 01.12.2026 nextDays= '' -> 200 40 | <div class='time-list-holder'> </div>
-POST zi= 01.12.2026 nextDays= '0' -> 200 40 | <div class='time-list-holder'> </div>
+pid= 452 kino= 15 zile= ['30.11.2026', '01.12.2026', '02.12.2026']
+POST 30.11.2026 viewType= timeSection listType= list nextDays= '1' -> 200 40 | <div class='time-list-holder'> </div>
+POST 30.11.2026 viewType= timeSection listType= list1 nextDays= '1' -> 200 40 | <div class='time-list-holder'> </div>
+POST 30.11.2026 viewType= timeSection listType= list nextDays= '0' -> 200 40 | <div class='time-list-holder'> </div>
+POST 30.11.2026 viewType= timeSection listType= list nextDays= '' -> 200 40 | <div class='time-list-holder'> </div>
+POST 30.11.2026 viewType= list listType= list nextDays= '1' -> 200 40 | <div class='time-list-holder'> </div>
