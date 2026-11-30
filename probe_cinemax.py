@@ -1,4 +1,4 @@
-"""Test Cine-max, runda 3: cerere POST cu valorile exacte din program.js. Nu modifică site-ul."""
+"""Test Cine-max, runda 4: toate zilele + verifică dacă pagina inițială conține deja ore. Nu modifică site-ul."""
 import http.cookiejar
 import os
 import re
@@ -51,29 +51,34 @@ def main():
     pid = (re.search(r"value=['\"]([^'\"]*)['\"]\s+id=['\"]currentPID['\"]", html) or [None, "452"])[1]
     kino = (re.search(r"value=['\"]([^'\"]*)['\"]\s+id=['\"]kinoUid['\"]", html) or [None, "15"])[1]
     dates = re.findall(r"data-date-full=['\"]([^'\"]+)['\"]", html)
-    log("pid=", pid, "kino=", kino, "zile=", dates[:3])
+    log("pid=", pid, "kino=", kino, "zile=", dates)
+    log("ore în HTML-ul paginii inițiale:", len(re.findall(r"\b\d{1,2}:\d{2}\b", html)))
+    for m in list(re.finditer(r"time-list-holder", html))[:2]:
+        log("[time-list-holder în HTML]", flat(html[max(0, m.start() - 200):m.start() + 500], 700))
+    for m in list(re.finditer(r"day-list", html))[:1]:
+        log("[day-list în HTML]", flat(html[m.start():m.start() + 900], 900))
     hdr = {
         "Accept": "*/*", "X-Requested-With": "XMLHttpRequest", "Referer": PAGE, "Origin": BASE,
         "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
     }
-    # program.js: viewType implicit = 'timeSection', listType implicit = 'list', nextDays = 1 când lista de zile nu e goală
-    combos = [("timeSection", "list", "1"), ("timeSection", "list1", "1"), ("timeSection", "list", "0"),
-              ("timeSection", "list", ""), ("list", "list", "1")]
-    for day in dates[:1]:
-        for vt, lt, nd in combos:
-            data = {
-                "tx_cinemax_ajax[day]": day, "tx_cinemax_ajax[pid]": pid, "tx_cinemax_ajax[missingTechnology]": "",
-                "tx_cinemax_ajax[technologySelection]": "", "tx_cinemax_ajax[uid]": "", "tx_cinemax_ajax[viewType]": vt,
-                "tx_cinemax_ajax[listType]": lt, "tx_cinemax_ajax[nextDays]": nd, "tx_cinemax_ajax[kino]": kino,
-                "tx_cinemax_ajax[specialFilter]": "", "tx_cinemax_ajax[jazykFilter]": "",
-            }
-            st3, body = req(BASE + "/main-ajax", data, hdr)
-            log("POST", day, "viewType=", vt, "listType=", lt, "nextDays=", repr(nd), "->", st3, len(body), "|", flat(body, 160))
-            if st3 and len(body) > 500 and not dump:
-                dump = body
-                log("   -> răspuns bun; ore:", len(re.findall(r"\b\d{1,2}:\d{2}\b", body)), "| href:", len(re.findall(r"href=", body)))
-                break
-            time.sleep(1)
+    for day in dates:
+        data = {
+            "tx_cinemax_ajax[day]": day, "tx_cinemax_ajax[pid]": pid, "tx_cinemax_ajax[missingTechnology]": "",
+            "tx_cinemax_ajax[technologySelection]": "", "tx_cinemax_ajax[uid]": "", "tx_cinemax_ajax[viewType]": "timeSection",
+            "tx_cinemax_ajax[listType]": "list", "tx_cinemax_ajax[nextDays]": "1", "tx_cinemax_ajax[kino]": kino,
+            "tx_cinemax_ajax[specialFilter]": "", "tx_cinemax_ajax[jazykFilter]": "",
+        }
+        st3, body = req(BASE + "/main-ajax", data, hdr)
+        log("POST", day, "->", st3, len(body), "|", flat(body, 120))
+        if st3 and len(body) > 500 and not dump:
+            dump = body
+            log("   -> răspuns bun; ore:", len(re.findall(r"\b\d{1,2}:\d{2}\b", body)), "| href:", len(re.findall(r"href=", body)))
+            break
+        time.sleep(1)
+    # încercare cu ziua în URL (program.js citește parametrul ?day=)
+    if not dump and len(dates) > 1:
+        st4, h2 = req(PAGE + "&day=" + dates[1], headers={"Accept": "text/html,*/*;q=0.8"})
+        log("GET cu ?day=", dates[1], "->", st4, len(h2), "| ore:", len(re.findall(r"\b\d{1,2}:\d{2}\b", h2)))
 
 
 try:
