@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T19:00:10+00:00",
+ "generated": "2026-12-01T22:52:26+00:00",
  "cinemas": {
   "elvire": {
    "name": "Elvire Popesco",
@@ -80,7 +80,7 @@
    "ok": true,
    "stale": false,
    "count": 53,
-   "updated": "2026-12-01T19:00:10+00:00",
+   "updated": "2026-12-01T22:52:26+00:00",
    "error": null
   },
   "union": {
@@ -88,7 +88,7 @@
    "ok": true,
    "stale": false,
    "count": 10,
-   "updated": "2026-12-01T19:00:10+00:00",
+   "updated": "2026-12-01T22:52:26+00:00",
    "error": null
   },
   "apollo111": {
@@ -96,7 +96,7 @@
    "ok": true,
    "stale": false,
    "count": 12,
-   "updated": "2026-12-01T19:00:10+00:00",
+   "updated": "2026-12-01T22:52:26+00:00",
    "error": null
   },
   "eforie": {
@@ -104,47 +104,47 @@
    "ok": true,
    "stale": false,
    "count": 12,
-   "updated": "2026-12-01T19:00:10+00:00",
+   "updated": "2026-12-01T22:52:26+00:00",
    "error": null
   },
   "muzeu": {
    "name": "Muzeul Țăranului",
    "ok": true,
    "stale": false,
-   "count": 20,
-   "updated": "2026-12-01T19:00:10+00:00",
+   "count": 19,
+   "updated": "2026-12-01T22:52:26+00:00",
    "error": null
   },
   "cc1806": {
    "name": "Cinema City AFI Cotroceni",
    "ok": true,
    "stale": false,
-   "count": 675,
-   "updated": "2026-12-01T19:00:10+00:00",
+   "count": 709,
+   "updated": "2026-12-01T22:52:26+00:00",
    "error": null
   },
   "cc1818": {
    "name": "Cinema City Mega Mall",
    "ok": true,
    "stale": false,
-   "count": 632,
-   "updated": "2026-12-01T19:00:10+00:00",
+   "count": 620,
+   "updated": "2026-12-01T22:52:26+00:00",
    "error": null
   },
   "cc1824": {
    "name": "Cinema City Park Lake",
    "ok": true,
    "stale": false,
-   "count": 590,
-   "updated": "2026-12-01T19:00:10+00:00",
+   "count": 576,
+   "updated": "2026-12-01T22:52:26+00:00",
    "error": null
   },
   "cc1807": {
    "name": "Cinema City Sun Plaza",
    "ok": true,
    "stale": false,
-   "count": 663,
-   "updated": "2026-12-01T19:00:10+00:00",
+   "count": 649,
+   "updated": "2026-12-01T22:52:26+00:00",
    "error": null
   },
   "cinemax": {
@@ -152,1640 +152,11 @@
    "ok": false,
    "stale": false,
    "count": 0,
-   "updated": "2026-12-01T19:00:10+00:00",
+   "updated": "2026-12-01T22:52:26+00:00",
    "error": "TypeError('cannot unpack non-iterable NoneType object')"
   }
  },
  "screenings": [
-  {
-   "id": "muzeu-2026-12-01-20:15-bilete-nu-e-locul-tau-aici",
-   "cinema": "muzeu",
-   "date": "2026-12-01",
-   "time": "20:15",
-   "title": "NU E LOCUL TĂU AICI",
-   "age": "12+",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [
-    "EN"
-   ],
-   "prices": {
-    "adult": 32
-   },
-   "box": {
-    "pensioner": 16,
-    "student": 8
-   },
-   "status": "ok",
-   "url": "https://eventbook.ro/film/bilete-nu-e-locul-tau-aici?hall=cinema-muzeul-taranului-studio-horia-bernea",
-   "poster": "https://storage.googleapis.com/eventbook-files/images/event/2026/10/bilete-nu-e-locul-tau-aici-Nai.webp",
-   "film": "tmdb:1728593"
-  },
-  {
-   "id": "cc1806-756922",
-   "cinema": "cc1806",
-   "date": "2026-12-01",
-   "time": "21:00",
-   "title": "Ebenezer:O poveste de Craciun",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser",
-    "VIP"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/756922?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/756922?lang=ro",
-   "hall": "3",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8344S2R.jpg",
-   "year": "2026",
-   "runtime": 115,
-   "film": "tmdb:1567605"
-  },
-  {
-   "id": "cc1807-752427",
-   "cinema": "cc1807",
-   "date": "2026-12-01",
-   "time": "21:00",
-   "title": "Băiat de milioane",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/752427?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/752427?lang=ro",
-   "hall": "2",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8334O2R.jpg",
-   "year": "2026",
-   "runtime": 100,
-   "film": "tmdb:1783294"
-  },
-  {
-   "id": "cc1818-752342",
-   "cinema": "cc1818",
-   "date": "2026-12-01",
-   "time": "21:00",
-   "title": "Vacanță all inclusive",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/752342?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/752342?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
-   "year": "2026",
-   "runtime": 85,
-   "film": "tmdb:1679416"
-  },
-  {
-   "id": "cc1824-760529",
-   "cinema": "cc1824",
-   "date": "2026-12-01",
-   "time": "21:00",
-   "title": "Ebenezer:O poveste de Craciun",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/760529?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/760529?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8344S2R.jpg",
-   "year": "2026",
-   "runtime": 115,
-   "film": "tmdb:1567605"
-  },
-  {
-   "id": "cc1824-762793",
-   "cinema": "cc1824",
-   "date": "2026-12-01",
-   "time": "21:00",
-   "title": "Vacanță all inclusive",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/762793?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/762793?lang=ro",
-   "hall": "6",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
-   "year": "2026",
-   "runtime": 85,
-   "film": "tmdb:1679416"
-  },
-  {
-   "id": "cc1818-752333",
-   "cinema": "cc1818",
-   "date": "2026-12-01",
-   "time": "21:10",
-   "title": "Băiat de milioane",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/752333?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/752333?lang=ro",
-   "hall": "5",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8334O2R.jpg",
-   "year": "2026",
-   "runtime": 100,
-   "film": "tmdb:1783294"
-  },
-  {
-   "id": "cc1807-760735",
-   "cinema": "cc1807",
-   "date": "2026-12-01",
-   "time": "21:15",
-   "title": "Jocurile foamei: Răsăritul în ziua extra",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/760735?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/760735?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7803S2R.jpg",
-   "year": "2026",
-   "runtime": 158,
-   "film": "tmdb:1300968"
-  },
-  {
-   "id": "cc1806-758494",
-   "cinema": "cc1806",
-   "date": "2026-12-01",
-   "time": "21:20",
-   "title": "Cum să spargi o bancă",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/758494?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/758494?lang=ro",
-   "hall": "8",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8309S2R.jpg",
-   "year": "2026",
-   "runtime": 122,
-   "film": "tmdb:1437511"
-  },
-  {
-   "id": "cc1818-758387",
-   "cinema": "cc1818",
-   "date": "2026-12-01",
-   "time": "21:20",
-   "title": "Jocurile foamei: Răsăritul în ziua extra",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/758387?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/758387?lang=ro",
-   "hall": "11",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7803S2R.jpg",
-   "year": "2026",
-   "runtime": 158,
-   "film": "tmdb:1300968"
-  },
-  {
-   "id": "cc1806-752853",
-   "cinema": "cc1806",
-   "date": "2026-12-01",
-   "time": "21:30",
-   "title": "Nu e locul tau aici",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/752853?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/752853?lang=ro",
-   "hall": "18",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8532O2R.jpg",
-   "year": "2026",
-   "runtime": 154,
-   "film": "tmdb:1728593"
-  },
-  {
-   "id": "cc1807-752420",
-   "cinema": "cc1807",
-   "date": "2026-12-01",
-   "time": "21:30",
-   "title": "Vacanță all inclusive",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/752420?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/752420?lang=ro",
-   "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
-   "year": "2026",
-   "runtime": 85,
-   "film": "tmdb:1679416"
-  },
-  {
-   "id": "cc1806-759403",
-   "cinema": "cc1806",
-   "date": "2026-12-01",
-   "time": "21:40",
-   "title": "Jocurile foamei: Răsăritul în ziua extra",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/759403?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/759403?lang=ro",
-   "hall": "11",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7803S2R.jpg",
-   "year": "2026",
-   "runtime": 158,
-   "film": "tmdb:1300968"
-  },
-  {
-   "id": "cc1806-762763",
-   "cinema": "cc1806",
-   "date": "2026-12-01",
-   "time": "21:40",
-   "title": "Băiat de milioane",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/762763?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/762763?lang=ro",
-   "hall": "4",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8334O2R.jpg",
-   "year": "2026",
-   "runtime": 100,
-   "film": "tmdb:1783294"
-  },
-  {
-   "id": "cc1807-760620",
-   "cinema": "cc1807",
-   "date": "2026-12-01",
-   "time": "21:40",
-   "title": "I Play Rocky: Povestea din spatele legen",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/760620?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/760620?lang=ro",
-   "hall": "9",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8531S2R.jpg",
-   "year": "2026",
-   "runtime": 128,
-   "film": "tmdb:1286656"
-  },
-  {
-   "id": "cc1818-759673",
-   "cinema": "cc1818",
-   "date": "2026-12-01",
-   "time": "21:40",
-   "title": "Ebenezer:O poveste de Craciun",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/759673?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/759673?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8344S2R.jpg",
-   "year": "2026",
-   "runtime": 115,
-   "film": "tmdb:1567605"
-  },
-  {
-   "id": "cc1818-762843",
-   "cinema": "cc1818",
-   "date": "2026-12-01",
-   "time": "21:40",
-   "title": "Socri de coșmar",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/762843?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/762843?lang=ro",
-   "hall": "8",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8181S2R.jpg",
-   "year": "2026",
-   "runtime": 105,
-   "film": "tmdb:1400336"
-  },
-  {
-   "id": "cc1824-755137",
-   "cinema": "cc1824",
-   "date": "2026-12-01",
-   "time": "21:40",
-   "title": "I Play Rocky: Povestea din spatele legen",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/755137?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/755137?lang=ro",
-   "hall": "1",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8531S2R.jpg",
-   "year": "2026",
-   "runtime": 128,
-   "film": "tmdb:1286656"
-  },
-  {
-   "id": "cc1806-762761",
-   "cinema": "cc1806",
-   "date": "2026-12-01",
-   "time": "21:45",
-   "title": "Ebenezer:O poveste de Craciun",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/762761?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/762761?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8344S2R.jpg",
-   "year": "2026",
-   "runtime": 115,
-   "film": "tmdb:1567605"
-  },
-  {
-   "id": "cc1807-760658",
-   "cinema": "cc1807",
-   "date": "2026-12-01",
-   "time": "21:45",
-   "title": "Monarh",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/760658?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/760658?lang=ro",
-   "hall": "10",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8390O2R.jpg",
-   "year": "2026",
-   "runtime": 105,
-   "film": "tmdb:1815513"
-  },
-  {
-   "id": "cc1806-752830",
-   "cinema": "cc1806",
-   "date": "2026-12-01",
-   "time": "21:50",
-   "title": "Vacanță all inclusive",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/752830?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/752830?lang=ro",
-   "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
-   "year": "2026",
-   "runtime": 85,
-   "film": "tmdb:1679416"
-  },
-  {
-   "id": "cc1806-762823",
-   "cinema": "cc1806",
-   "date": "2026-12-01",
-   "time": "21:50",
-   "title": "Jocurile foamei: Răsăritul în ziua extra",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser",
-    "VIP"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/762823?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/762823?lang=ro",
-   "hall": "2",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7803S2R.jpg",
-   "year": "2026",
-   "runtime": 158,
-   "film": "tmdb:1300968"
-  },
-  {
-   "id": "cc1824-752765",
-   "cinema": "cc1824",
-   "date": "2026-12-01",
-   "time": "21:50",
-   "title": "Nu e locul tau aici",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/752765?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/752765?lang=ro",
-   "hall": "5",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8532O2R.jpg",
-   "year": "2026",
-   "runtime": 154,
-   "film": "tmdb:1728593"
-  },
-  {
-   "id": "cc1824-762705",
-   "cinema": "cc1824",
-   "date": "2026-12-01",
-   "time": "21:50",
-   "title": "Teambuilding 2",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/762705?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/762705?lang=ro",
-   "hall": "9",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8329O2R.jpg",
-   "year": "2026",
-   "runtime": 110,
-   "film": "tmdb:1756532"
-  },
-  {
-   "id": "cc1806-760853",
-   "cinema": "cc1806",
-   "date": "2026-12-01",
-   "time": "22:00",
-   "title": "Poți vedea totul",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/760853?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/760853?lang=ro",
-   "hall": "16",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8661S2R.jpg",
-   "year": "2026",
-   "runtime": 174,
-   "film": "tmdb:1765072"
-  },
-  {
-   "id": "cc1806-762767",
-   "cinema": "cc1806",
-   "date": "2026-12-01",
-   "time": "22:00",
-   "title": "Teambuilding 2",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/762767?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/762767?lang=ro",
-   "hall": "15",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8329O2R.jpg",
-   "year": "2026",
-   "runtime": 110,
-   "film": "tmdb:1756532"
-  },
-  {
-   "id": "cc1807-760605",
-   "cinema": "cc1807",
-   "date": "2026-12-01",
-   "time": "22:00",
-   "title": "Cum să spargi o bancă",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/760605?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/760605?lang=ro",
-   "hall": "6",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8309S2R.jpg",
-   "year": "2026",
-   "runtime": 122,
-   "film": "tmdb:1437511"
-  },
-  {
-   "id": "cc1807-760637",
-   "cinema": "cc1807",
-   "date": "2026-12-01",
-   "time": "22:00",
-   "title": "Dragoste la tara",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/760637?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/760637?lang=ro",
-   "hall": "11",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7850S2R.jpg",
-   "year": "2025",
-   "runtime": 80,
-   "film": "tmdb:1609104"
-  },
-  {
-   "id": "cc1818-762796",
-   "cinema": "cc1818",
-   "date": "2026-12-01",
-   "time": "22:00",
-   "title": "Jocurile foamei: Răsăritul în ziua extra",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/762796?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/762796?lang=ro",
-   "hall": "4",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7803S2R.jpg",
-   "year": "2026",
-   "runtime": 158,
-   "film": "tmdb:1300968"
-  },
-  {
-   "id": "cc1824-756318",
-   "cinema": "cc1824",
-   "date": "2026-12-01",
-   "time": "22:00",
-   "title": "Poți vedea totul",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/756318?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/756318?lang=ro",
-   "hall": "3",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8661S2R.jpg",
-   "year": "2026",
-   "runtime": 174,
-   "film": "tmdb:1765072"
-  },
-  {
-   "id": "cc1806-759503",
-   "cinema": "cc1806",
-   "date": "2026-12-01",
-   "time": "22:10",
-   "title": "Jocurile foamei: Răsăritul în ziua extra",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/759503?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/759503?lang=ro",
-   "hall": "10",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7803S2R.jpg",
-   "year": "2026",
-   "runtime": 158,
-   "film": "tmdb:1300968"
-  },
-  {
-   "id": "cc1807-760647",
-   "cinema": "cc1807",
-   "date": "2026-12-01",
-   "time": "22:10",
-   "title": "Socri de coșmar",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/760647?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/760647?lang=ro",
-   "hall": "4",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8181S2R.jpg",
-   "year": "2026",
-   "runtime": 105,
-   "film": "tmdb:1400336"
-  },
-  {
-   "id": "cc1818-753926",
-   "cinema": "cc1818",
-   "date": "2026-12-01",
-   "time": "22:10",
-   "title": "Socri de coșmar",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/753926?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/753926?lang=ro",
-   "hall": "2",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8181S2R.jpg",
-   "year": "2026",
-   "runtime": 105,
-   "film": "tmdb:1400336"
-  },
-  {
-   "id": "cc1818-758970",
-   "cinema": "cc1818",
-   "date": "2026-12-01",
-   "time": "22:10",
-   "title": "Cum să spargi o bancă",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/758970?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/758970?lang=ro",
-   "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8309S2R.jpg",
-   "year": "2026",
-   "runtime": 122,
-   "film": "tmdb:1437511"
-  },
-  {
-   "id": "cc1824-756741",
-   "cinema": "cc1824",
-   "date": "2026-12-01",
-   "time": "22:10",
-   "title": "Cum să spargi o bancă",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/756741?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/756741?lang=ro",
-   "hall": "4",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8309S2R.jpg",
-   "year": "2026",
-   "runtime": 122,
-   "film": "tmdb:1437511"
-  },
-  {
-   "id": "cc1824-758219",
-   "cinema": "cc1824",
-   "date": "2026-12-01",
-   "time": "22:10",
-   "title": "Socri de coșmar",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/758219?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/758219?lang=ro",
-   "hall": "8",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8181S2R.jpg",
-   "year": "2026",
-   "runtime": 105,
-   "film": "tmdb:1400336"
-  },
-  {
-   "id": "cc1824-759361",
-   "cinema": "cc1824",
-   "date": "2026-12-01",
-   "time": "22:10",
-   "title": "Jocurile foamei: Răsăritul în ziua extra",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/759361?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/759361?lang=ro",
-   "hall": "10",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7803S2R.jpg",
-   "year": "2026",
-   "runtime": 158,
-   "film": "tmdb:1300968"
-  },
-  {
-   "id": "cc1807-760614",
-   "cinema": "cc1807",
-   "date": "2026-12-01",
-   "time": "22:15",
-   "title": "Ebenezer:O poveste de Craciun",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/760614?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/760614?lang=ro",
-   "hall": "3",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8344S2R.jpg",
-   "year": "2026",
-   "runtime": 115,
-   "film": "tmdb:1567605"
-  },
-  {
-   "id": "cc1806-760307",
-   "cinema": "cc1806",
-   "date": "2026-12-01",
-   "time": "22:20",
-   "title": "Socri de coșmar",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/760307?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/760307?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8181S2R.jpg",
-   "year": "2026",
-   "runtime": 105,
-   "film": "tmdb:1400336"
-  },
-  {
-   "id": "cc1818-755667",
-   "cinema": "cc1818",
-   "date": "2026-12-01",
-   "time": "22:20",
-   "title": "Jocurile foamei: Răsăritul în ziua extra",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "4DX"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/755667?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/755667?lang=ro",
-   "hall": "6",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7803S2R.jpg",
-   "year": "2026",
-   "runtime": 158,
-   "film": "tmdb:1300968"
-  },
-  {
-   "id": "cc1818-762715",
-   "cinema": "cc1818",
-   "date": "2026-12-01",
-   "time": "22:20",
-   "title": "Vacanță all inclusive",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/762715?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/762715?lang=ro",
-   "hall": "1",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
-   "year": "2026",
-   "runtime": 85,
-   "film": "tmdb:1679416"
-  },
-  {
-   "id": "cc1824-760043",
-   "cinema": "cc1824",
-   "date": "2026-12-01",
-   "time": "22:25",
-   "title": "Jocurile foamei: Răsăritul în ziua extra",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/760043?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/760043?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7803S2R.jpg",
-   "year": "2026",
-   "runtime": 158,
-   "film": "tmdb:1300968"
-  },
-  {
-   "id": "cc1806-757735",
-   "cinema": "cc1806",
-   "date": "2026-12-01",
-   "time": "22:30",
-   "title": "Soldatul fantomă",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/757735?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/757735?lang=ro",
-   "hall": "5",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8519S2R.jpg",
-   "year": "2026",
-   "runtime": 90,
-   "film": "t:soldatul fantoma"
-  },
-  {
-   "id": "cc1806-758788",
-   "cinema": "cc1806",
-   "date": "2026-12-01",
-   "time": "22:30",
-   "title": "Ebenezer:O poveste de Craciun",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/758788?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/758788?lang=ro",
-   "hall": "9",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8344S2R.jpg",
-   "year": "2026",
-   "runtime": 115,
-   "film": "tmdb:1567605"
-  },
-  {
-   "id": "cc1807-760613",
-   "cinema": "cc1807",
-   "date": "2026-12-01",
-   "time": "22:30",
-   "title": "Poți vedea totul",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/760613?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/760613?lang=ro",
-   "hall": "1",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8661S2R.jpg",
-   "year": "2026",
-   "runtime": 174,
-   "film": "tmdb:1765072"
-  },
-  {
-   "id": "cc1807-762745",
-   "cinema": "cc1807",
-   "date": "2026-12-01",
-   "time": "22:30",
-   "title": "Teambuilding 2",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/762745?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/762745?lang=ro",
-   "hall": "8",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8329O2R.jpg",
-   "year": "2026",
-   "runtime": 110,
-   "film": "tmdb:1756532"
-  },
-  {
-   "id": "cc1818-752335",
-   "cinema": "cc1818",
-   "date": "2026-12-01",
-   "time": "22:30",
-   "title": "Teambuilding 2",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/752335?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/752335?lang=ro",
-   "hall": "7",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8329O2R.jpg",
-   "year": "2026",
-   "runtime": 110,
-   "film": "tmdb:1756532"
-  },
-  {
-   "id": "cc1824-757778",
-   "cinema": "cc1824",
-   "date": "2026-12-01",
-   "time": "22:30",
-   "title": "Ebenezer:O poveste de Craciun",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/757778?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/757778?lang=ro",
-   "hall": "7",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8344S2R.jpg",
-   "year": "2026",
-   "runtime": 115,
-   "film": "tmdb:1567605"
-  },
-  {
-   "id": "cc1806-758216",
-   "cinema": "cc1806",
-   "date": "2026-12-01",
-   "time": "22:40",
-   "title": "Jocurile foamei: Răsăritul în ziua extra",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "IMAX"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/758216?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/758216?lang=ro",
-   "hall": "21",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7803S2R.jpg",
-   "year": "2026",
-   "runtime": 158,
-   "film": "tmdb:1300968"
-  },
-  {
-   "id": "cc1818-754006",
-   "cinema": "cc1818",
-   "date": "2026-12-01",
-   "time": "22:40",
-   "title": "Soldatul fantomă",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/754006?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/754006?lang=ro",
-   "hall": "3",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8519S2R.jpg",
-   "year": "2026",
-   "runtime": 90,
-   "film": "t:soldatul fantoma"
-  },
-  {
-   "id": "cc1807-760644",
-   "cinema": "cc1807",
-   "date": "2026-12-01",
-   "time": "22:45",
-   "title": "Jocurile foamei: Răsăritul în ziua extra",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/760644?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/760644?lang=ro",
-   "hall": "15",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7803S2R.jpg",
-   "year": "2026",
-   "runtime": 158,
-   "film": "tmdb:1300968"
-  },
-  {
-   "id": "cc1806-752831",
-   "cinema": "cc1806",
-   "date": "2026-12-01",
-   "time": "22:50",
-   "title": "Teambuilding 2",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/752831?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/752831?lang=ro",
-   "hall": "7",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8329O2R.jpg",
-   "year": "2026",
-   "runtime": 110,
-   "film": "tmdb:1756532"
-  },
-  {
-   "id": "cc1806-759338",
-   "cinema": "cc1806",
-   "date": "2026-12-01",
-   "time": "22:50",
-   "title": "Wild Horse Nine",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/759338?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/759338?lang=ro",
-   "hall": "20",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8161S2R.jpg",
-   "year": "2026",
-   "runtime": 116,
-   "film": "tmdb:891621"
-  },
-  {
-   "id": "cc1806-760750",
-   "cinema": "cc1806",
-   "date": "2026-12-01",
-   "time": "22:50",
-   "title": "Clayface",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/760750?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/760750?lang=ro",
-   "hall": "17",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8222S2R.jpg",
-   "year": "2026",
-   "runtime": 105,
-   "film": "tmdb:1400940"
-  },
-  {
-   "id": "cc1806-762835",
-   "cinema": "cc1806",
-   "date": "2026-12-01",
-   "time": "22:50",
-   "title": "Nu e locul tau aici",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/762835?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/762835?lang=ro",
-   "hall": "19",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8532O2R.jpg",
-   "year": "2026",
-   "runtime": 154,
-   "film": "tmdb:1728593"
-  },
-  {
-   "id": "cc1807-760790",
-   "cinema": "cc1807",
-   "date": "2026-12-01",
-   "time": "22:50",
-   "title": "Vacanță all inclusive",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/760790?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/760790?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
-   "year": "2026",
-   "runtime": 85,
-   "film": "tmdb:1679416"
-  },
-  {
-   "id": "cc1807-761687",
-   "cinema": "cc1807",
-   "date": "2026-12-01",
-   "time": "22:50",
-   "title": "Soldatul fantomă",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/761687?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/761687?lang=ro",
-   "hall": "5",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8519S2R.jpg",
-   "year": "2026",
-   "runtime": 90,
-   "film": "t:soldatul fantoma"
-  },
-  {
-   "id": "cc1824-762287",
-   "cinema": "cc1824",
-   "date": "2026-12-01",
-   "time": "22:50",
-   "title": "Soldatul fantomă",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/762287?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/762287?lang=ro",
-   "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8519S2R.jpg",
-   "year": "2026",
-   "runtime": 90,
-   "film": "t:soldatul fantoma"
-  },
-  {
-   "id": "cc1824-755452",
-   "cinema": "cc1824",
-   "date": "2026-12-01",
-   "time": "23:00",
-   "title": "Soldatul fantomă",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/755452?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/755452?lang=ro",
-   "hall": "2",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8519S2R.jpg",
-   "year": "2026",
-   "runtime": 90,
-   "film": "t:soldatul fantoma"
-  },
-  {
-   "id": "cc1824-762706",
-   "cinema": "cc1824",
-   "date": "2026-12-01",
-   "time": "23:00",
-   "title": "Club kid",
-   "age": "IM-18",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/762706?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/762706?lang=ro",
-   "hall": "6",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8528S2R.jpg",
-   "year": "2026",
-   "runtime": 122,
-   "film": "tmdb:1585239"
-  },
   {
    "id": "cc1806-759386",
    "cinema": "cc1806",
@@ -20157,6 +18528,33 @@
    "film": "tmdb:1074074"
   },
   {
+   "id": "cc1806-771032",
+   "cinema": "cc1806",
+   "date": "2026-12-04",
+   "time": "17:10",
+   "title": "Nimic mai mult si nimic diferit",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771032?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771032?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8526O2R.jpg",
+   "year": "2026",
+   "runtime": 84,
+   "film": "tmdb:1773633"
+  },
+  {
    "id": "cc1807-764249",
    "cinema": "cc1807",
    "date": "2026-12-04",
@@ -20971,6 +19369,33 @@
    "film": "t:craciun de cosmar 2"
   },
   {
+   "id": "cc1806-770552",
+   "cinema": "cc1806",
+   "date": "2026-12-04",
+   "time": "18:15",
+   "title": "Nu e locul tau aici",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770552?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770552?lang=ro",
+   "hall": "19",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8532O2R.jpg",
+   "year": "2026",
+   "runtime": 154,
+   "film": "tmdb:1728593"
+  },
+  {
    "id": "cc1806-763319",
    "cinema": "cc1806",
    "date": "2026-12-04",
@@ -21634,6 +20059,35 @@
    "year": "2026",
    "runtime": 115,
    "film": "tmdb:1567605"
+  },
+  {
+   "id": "cc1806-771033",
+   "cinema": "cc1806",
+   "date": "2026-12-04",
+   "time": "19:10",
+   "title": "Soldatul fantomă",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771033?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771033?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8519S2R.jpg",
+   "year": "2026",
+   "runtime": 90,
+   "film": "t:soldatul fantoma"
   },
   {
    "id": "cc1806-763639",
@@ -22956,6 +21410,62 @@
    "year": "2026",
    "runtime": 158,
    "film": "tmdb:1300968"
+  },
+  {
+   "id": "cc1806-770568",
+   "cinema": "cc1806",
+   "date": "2026-12-04",
+   "time": "21:20",
+   "title": "Nu e locul tau aici",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770568?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770568?lang=ro",
+   "hall": "19",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8532O2R.jpg",
+   "year": "2026",
+   "runtime": 154,
+   "film": "tmdb:1728593"
+  },
+  {
+   "id": "cc1806-771034",
+   "cinema": "cc1806",
+   "date": "2026-12-04",
+   "time": "21:20",
+   "title": "Soldatul fantomă",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771034?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771034?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8519S2R.jpg",
+   "year": "2026",
+   "runtime": 90,
+   "film": "t:soldatul fantoma"
   },
   {
    "id": "cc1818-765467",
@@ -24902,6 +23412,33 @@
    "film": "tmdb:1783294"
   },
   {
+   "id": "cc1806-770443",
+   "cinema": "cc1806",
+   "date": "2026-12-05",
+   "time": "11:40",
+   "title": "Vacanță all inclusive",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770443?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770443?lang=ro",
+   "hall": "18",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
+   "year": "2026",
+   "runtime": 85,
+   "film": "tmdb:1679416"
+  },
+  {
    "id": "cc1807-763857",
    "cinema": "cc1807",
    "date": "2026-12-05",
@@ -25141,6 +23678,33 @@
    "year": "2026",
    "runtime": 112,
    "film": "tmdb:1538497"
+  },
+  {
+   "id": "cc1806-770609",
+   "cinema": "cc1806",
+   "date": "2026-12-05",
+   "time": "12:00",
+   "title": "Nu e locul tau aici",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770609?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770609?lang=ro",
+   "hall": "19",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8532O2R.jpg",
+   "year": "2026",
+   "runtime": 154,
+   "film": "tmdb:1728593"
   },
   {
    "id": "cc1807-767232",
@@ -25892,6 +24456,33 @@
    "film": "tmdb:1501247"
   },
   {
+   "id": "cc1806-771064",
+   "cinema": "cc1806",
+   "date": "2026-12-05",
+   "time": "12:50",
+   "title": "Piatră Foarfecă Hârtie",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771064?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771064?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8693O2R.jpg",
+   "year": "2025",
+   "runtime": 91,
+   "film": "tmdb:1172260"
+  },
+  {
    "id": "cc1807-765642",
    "cinema": "cc1807",
    "date": "2026-12-05",
@@ -26365,6 +24956,33 @@
    "year": "2026",
    "runtime": 112,
    "film": "tmdb:1538497"
+  },
+  {
+   "id": "cc1806-770444",
+   "cinema": "cc1806",
+   "date": "2026-12-05",
+   "time": "13:45",
+   "title": "Vacanță all inclusive",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770444?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770444?lang=ro",
+   "hall": "18",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
+   "year": "2026",
+   "runtime": 85,
+   "film": "tmdb:1679416"
   },
   {
    "id": "cc1807-766446",
@@ -27485,6 +26103,33 @@
    "film": "tmdb:1117898"
   },
   {
+   "id": "cc1806-770610",
+   "cinema": "cc1806",
+   "date": "2026-12-05",
+   "time": "15:10",
+   "title": "Nu e locul tau aici",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770610?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770610?lang=ro",
+   "hall": "19",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8532O2R.jpg",
+   "year": "2026",
+   "runtime": 154,
+   "film": "tmdb:1728593"
+  },
+  {
    "id": "cc1818-763009",
    "cinema": "cc1818",
    "date": "2026-12-05",
@@ -27947,6 +26592,33 @@
    "year": "2026",
    "runtime": 174,
    "film": "tmdb:1765072"
+  },
+  {
+   "id": "cc1806-770446",
+   "cinema": "cc1806",
+   "date": "2026-12-05",
+   "time": "15:50",
+   "title": "Vacanță all inclusive",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770446?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770446?lang=ro",
+   "hall": "18",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
+   "year": "2026",
+   "runtime": 85,
+   "film": "tmdb:1679416"
   },
   {
    "id": "cc1824-769488",
@@ -29409,6 +28081,33 @@
    "film": "tmdb:1538497"
   },
   {
+   "id": "cc1806-770447",
+   "cinema": "cc1806",
+   "date": "2026-12-05",
+   "time": "17:50",
+   "title": "Vacanță all inclusive",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770447?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770447?lang=ro",
+   "hall": "18",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
+   "year": "2026",
+   "runtime": 85,
+   "film": "tmdb:1679416"
+  },
+  {
    "id": "cc1807-767448",
    "cinema": "cc1807",
    "date": "2026-12-05",
@@ -29515,6 +28214,33 @@
    "film": "t:craciun de cosmar 2"
   },
   {
+   "id": "cc1806-770594",
+   "cinema": "cc1806",
+   "date": "2026-12-05",
+   "time": "18:15",
+   "title": "Nu e locul tau aici",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770594?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770594?lang=ro",
+   "hall": "19",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8532O2R.jpg",
+   "year": "2026",
+   "runtime": 154,
+   "film": "tmdb:1728593"
+  },
+  {
    "id": "cc1824-769394",
    "cinema": "cc1824",
    "date": "2026-12-05",
@@ -29601,6 +28327,33 @@
    "year": "2026",
    "runtime": 96,
    "film": "tmdb:1514026"
+  },
+  {
+   "id": "cc1806-771065",
+   "cinema": "cc1806",
+   "date": "2026-12-05",
+   "time": "18:20",
+   "title": "Nimic mai mult si nimic diferit",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771065?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771065?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8526O2R.jpg",
+   "year": "2026",
+   "runtime": 84,
+   "film": "tmdb:1773633"
   },
   {
    "id": "cc1818-763101",
@@ -30194,9 +28947,12 @@
     "RO"
    ],
    "prices": {
-    "adult": 300
+    "adult": 32
    },
-   "box": {},
+   "box": {
+    "pensioner": 16,
+    "student": 8
+   },
    "status": "ok",
    "url": "https://eventbook.ro/film/bilete-persoana-iubita?hall=cinema-muzeul-taranului-studio-horia-bernea",
    "poster": "https://cinema-timisoara.ro/media/original_images/el-ser-querido-afis-ro.jpg",
@@ -30810,6 +29566,35 @@
    "film": "tmdb:1452168"
   },
   {
+   "id": "cc1806-770450",
+   "cinema": "cc1806",
+   "date": "2026-12-05",
+   "time": "19:50",
+   "title": "Daniel și cuptorul de foc",
+   "age": "AP-12",
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770450?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770450?lang=ro",
+   "hall": "18",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8694S2R.jpg",
+   "year": "2026",
+   "runtime": 108,
+   "film": "t:daniel si cuptorul de foc"
+  },
+  {
    "id": "cc1807-764653",
    "cinema": "cc1807",
    "date": "2026-12-05",
@@ -31170,6 +29955,35 @@
    "film": "tmdb:693134"
   },
   {
+   "id": "cc1806-771066",
+   "cinema": "cc1806",
+   "date": "2026-12-05",
+   "time": "20:20",
+   "title": "Soldatul fantomă",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771066?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771066?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8519S2R.jpg",
+   "year": "2026",
+   "runtime": 90,
+   "film": "t:soldatul fantoma"
+  },
+  {
    "id": "cc1806-763800",
    "cinema": "cc1806",
    "date": "2026-12-05",
@@ -31500,6 +30314,33 @@
    "year": "2026",
    "runtime": 158,
    "film": "tmdb:1300968"
+  },
+  {
+   "id": "cc1806-770600",
+   "cinema": "cc1806",
+   "date": "2026-12-05",
+   "time": "21:20",
+   "title": "Nu e locul tau aici",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770600?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770600?lang=ro",
+   "hall": "19",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8532O2R.jpg",
+   "year": "2026",
+   "runtime": 154,
+   "film": "tmdb:1728593"
   },
   {
    "id": "cc1818-765495",
@@ -32274,6 +31115,62 @@
    "year": "2026",
    "runtime": 110,
    "film": "t:craciun de cosmar 2"
+  },
+  {
+   "id": "cc1806-770457",
+   "cinema": "cc1806",
+   "date": "2026-12-05",
+   "time": "22:20",
+   "title": "Vacanță all inclusive",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770457?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770457?lang=ro",
+   "hall": "18",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
+   "year": "2026",
+   "runtime": 85,
+   "film": "tmdb:1679416"
+  },
+  {
+   "id": "cc1806-771067",
+   "cinema": "cc1806",
+   "date": "2026-12-05",
+   "time": "22:20",
+   "title": "Soldatul fantomă",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771067?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771067?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8519S2R.jpg",
+   "year": "2026",
+   "runtime": 90,
+   "film": "t:soldatul fantoma"
   },
   {
    "id": "cc1807-767367",
@@ -33388,6 +32285,33 @@
    "film": "tmdb:1783294"
   },
   {
+   "id": "cc1806-770543",
+   "cinema": "cc1806",
+   "date": "2026-12-06",
+   "time": "11:40",
+   "title": "Vacanță all inclusive",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770543?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770543?lang=ro",
+   "hall": "18",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
+   "year": "2026",
+   "runtime": 85,
+   "film": "tmdb:1679416"
+  },
+  {
    "id": "cc1807-763864",
    "cinema": "cc1807",
    "date": "2026-12-06",
@@ -33602,6 +32526,33 @@
    "film": "tmdb:1538497"
   },
   {
+   "id": "cc1806-770613",
+   "cinema": "cc1806",
+   "date": "2026-12-06",
+   "time": "12:00",
+   "title": "Nu e locul tau aici",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770613?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770613?lang=ro",
+   "hall": "19",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8532O2R.jpg",
+   "year": "2026",
+   "runtime": 154,
+   "film": "tmdb:1728593"
+  },
+  {
    "id": "cc1807-767233",
    "cinema": "cc1807",
    "date": "2026-12-06",
@@ -33799,12 +32750,9 @@
     "RO"
    ],
    "prices": {
-    "adult": 32
+    "adult": 300
    },
-   "box": {
-    "pensioner": 16,
-    "student": 8
-   },
+   "box": {},
    "status": "ok",
    "url": "https://eventbook.ro/film/bilete-you-can-see-everything?hall=cinema-muzeul-taranului-studio-horia-bernea",
    "poster": "https://storage.googleapis.com/eventbook-files/images/event/2026/10/bilete-you-can-see-everything-5Pi.webp",
@@ -34355,6 +33303,33 @@
    "film": "tmdb:1501247"
   },
   {
+   "id": "cc1806-771084",
+   "cinema": "cc1806",
+   "date": "2026-12-06",
+   "time": "12:50",
+   "title": "Piatră Foarfecă Hârtie",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771084?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771084?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8693O2R.jpg",
+   "year": "2025",
+   "runtime": 91,
+   "film": "tmdb:1172260"
+  },
+  {
    "id": "cc1807-765813",
    "cinema": "cc1807",
    "date": "2026-12-06",
@@ -34854,6 +33829,33 @@
    "year": "2026",
    "runtime": 112,
    "film": "tmdb:1538497"
+  },
+  {
+   "id": "cc1806-770544",
+   "cinema": "cc1806",
+   "date": "2026-12-06",
+   "time": "13:45",
+   "title": "Vacanță all inclusive",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770544?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770544?lang=ro",
+   "hall": "18",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
+   "year": "2026",
+   "runtime": 85,
+   "film": "tmdb:1679416"
   },
   {
    "id": "cc1807-766447",
@@ -35921,6 +34923,33 @@
    "film": "tmdb:1117898"
   },
   {
+   "id": "cc1806-770614",
+   "cinema": "cc1806",
+   "date": "2026-12-06",
+   "time": "15:10",
+   "title": "Nu e locul tau aici",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770614?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770614?lang=ro",
+   "hall": "19",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8532O2R.jpg",
+   "year": "2026",
+   "runtime": 154,
+   "film": "tmdb:1728593"
+  },
+  {
    "id": "cc1818-763010",
    "cinema": "cc1818",
    "date": "2026-12-06",
@@ -36435,6 +35464,33 @@
    "year": "2026",
    "runtime": 174,
    "film": "tmdb:1765072"
+  },
+  {
+   "id": "cc1806-770545",
+   "cinema": "cc1806",
+   "date": "2026-12-06",
+   "time": "15:50",
+   "title": "Vacanță all inclusive",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770545?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770545?lang=ro",
+   "hall": "18",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
+   "year": "2026",
+   "runtime": 85,
+   "film": "tmdb:1679416"
   },
   {
    "id": "cc1824-764884",
@@ -37920,6 +36976,33 @@
    "film": "tmdb:1538497"
   },
   {
+   "id": "cc1806-770546",
+   "cinema": "cc1806",
+   "date": "2026-12-06",
+   "time": "17:50",
+   "title": "Vacanță all inclusive",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770546?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770546?lang=ro",
+   "hall": "18",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
+   "year": "2026",
+   "runtime": 85,
+   "film": "tmdb:1679416"
+  },
+  {
    "id": "cc1807-767449",
    "cinema": "cc1807",
    "date": "2026-12-06",
@@ -38074,6 +37157,33 @@
    "film": "t:craciun de cosmar 2"
   },
   {
+   "id": "cc1806-770595",
+   "cinema": "cc1806",
+   "date": "2026-12-06",
+   "time": "18:15",
+   "title": "Nu e locul tau aici",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770595?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770595?lang=ro",
+   "hall": "19",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8532O2R.jpg",
+   "year": "2026",
+   "runtime": 154,
+   "film": "tmdb:1728593"
+  },
+  {
    "id": "cc1824-764891",
    "cinema": "cc1824",
    "date": "2026-12-06",
@@ -38160,6 +37270,33 @@
    "year": "2026",
    "runtime": 96,
    "film": "tmdb:1514026"
+  },
+  {
+   "id": "cc1806-771085",
+   "cinema": "cc1806",
+   "date": "2026-12-06",
+   "time": "18:20",
+   "title": "Nimic mai mult si nimic diferit",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771085?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771085?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8526O2R.jpg",
+   "year": "2026",
+   "runtime": 84,
+   "film": "tmdb:1773633"
   },
   {
    "id": "cc1818-763102",
@@ -39321,6 +38458,35 @@
    "film": "tmdb:1452168"
   },
   {
+   "id": "cc1806-770542",
+   "cinema": "cc1806",
+   "date": "2026-12-06",
+   "time": "19:50",
+   "title": "Daniel și cuptorul de foc",
+   "age": "AP-12",
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770542?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770542?lang=ro",
+   "hall": "18",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8694S2R.jpg",
+   "year": "2026",
+   "runtime": 108,
+   "film": "t:daniel si cuptorul de foc"
+  },
+  {
    "id": "cc1807-764654",
    "cinema": "cc1807",
    "date": "2026-12-06",
@@ -39733,6 +38899,35 @@
    "film": "tmdb:693134"
   },
   {
+   "id": "cc1806-771086",
+   "cinema": "cc1806",
+   "date": "2026-12-06",
+   "time": "20:20",
+   "title": "Soldatul fantomă",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771086?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771086?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8519S2R.jpg",
+   "year": "2026",
+   "runtime": 90,
+   "film": "t:soldatul fantoma"
+  },
+  {
    "id": "cc1806-763801",
    "cinema": "cc1806",
    "date": "2026-12-06",
@@ -40059,6 +39254,33 @@
    "year": "2026",
    "runtime": 158,
    "film": "tmdb:1300968"
+  },
+  {
+   "id": "cc1806-770601",
+   "cinema": "cc1806",
+   "date": "2026-12-06",
+   "time": "21:20",
+   "title": "Nu e locul tau aici",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770601?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770601?lang=ro",
+   "hall": "19",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8532O2R.jpg",
+   "year": "2026",
+   "runtime": 154,
+   "film": "tmdb:1728593"
   },
   {
    "id": "cc1818-765496",
@@ -40833,6 +40055,62 @@
    "year": "2026",
    "runtime": 105,
    "film": "tmdb:1400336"
+  },
+  {
+   "id": "cc1806-770547",
+   "cinema": "cc1806",
+   "date": "2026-12-06",
+   "time": "22:20",
+   "title": "Vacanță all inclusive",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770547?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770547?lang=ro",
+   "hall": "18",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
+   "year": "2026",
+   "runtime": 85,
+   "film": "tmdb:1679416"
+  },
+  {
+   "id": "cc1806-771087",
+   "cinema": "cc1806",
+   "date": "2026-12-06",
+   "time": "22:20",
+   "title": "Soldatul fantomă",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771087?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771087?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8519S2R.jpg",
+   "year": "2026",
+   "runtime": 90,
+   "film": "t:soldatul fantoma"
   },
   {
    "id": "cc1807-767368",
@@ -44770,6 +44048,33 @@
    "film": "tmdb:1400336"
   },
   {
+   "id": "cc1806-771035",
+   "cinema": "cc1806",
+   "date": "2026-12-07",
+   "time": "17:10",
+   "title": "Nimic mai mult si nimic diferit",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771035?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771035?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8526O2R.jpg",
+   "year": "2026",
+   "runtime": 84,
+   "film": "tmdb:1773633"
+  },
+  {
    "id": "cc1807-764371",
    "cinema": "cc1807",
    "date": "2026-12-07",
@@ -45479,6 +44784,33 @@
    "film": "t:craciun de cosmar 2"
   },
   {
+   "id": "cc1806-770596",
+   "cinema": "cc1806",
+   "date": "2026-12-07",
+   "time": "18:15",
+   "title": "Nu e locul tau aici",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770596?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770596?lang=ro",
+   "hall": "19",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8532O2R.jpg",
+   "year": "2026",
+   "runtime": 154,
+   "film": "tmdb:1728593"
+  },
+  {
    "id": "cc1806-763338",
    "cinema": "cc1806",
    "date": "2026-12-07",
@@ -46113,6 +45445,35 @@
    "year": "2026",
    "runtime": 158,
    "film": "tmdb:1300968"
+  },
+  {
+   "id": "cc1806-771039",
+   "cinema": "cc1806",
+   "date": "2026-12-07",
+   "time": "19:10",
+   "title": "Soldatul fantomă",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771039?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771039?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8519S2R.jpg",
+   "year": "2026",
+   "runtime": 90,
+   "film": "t:soldatul fantoma"
   },
   {
    "id": "cc1806-765229",
@@ -47390,6 +46751,62 @@
    "year": "2026",
    "runtime": 158,
    "film": "tmdb:1300968"
+  },
+  {
+   "id": "cc1806-770602",
+   "cinema": "cc1806",
+   "date": "2026-12-07",
+   "time": "21:20",
+   "title": "Nu e locul tau aici",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770602?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770602?lang=ro",
+   "hall": "19",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8532O2R.jpg",
+   "year": "2026",
+   "runtime": 154,
+   "film": "tmdb:1728593"
+  },
+  {
+   "id": "cc1806-771043",
+   "cinema": "cc1806",
+   "date": "2026-12-07",
+   "time": "21:20",
+   "title": "Soldatul fantomă",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771043?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771043?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8519S2R.jpg",
+   "year": "2026",
+   "runtime": 90,
+   "film": "t:soldatul fantoma"
   },
   {
    "id": "cc1818-765497",
@@ -52126,6 +51543,33 @@
    "film": "tmdb:1400336"
   },
   {
+   "id": "cc1806-771036",
+   "cinema": "cc1806",
+   "date": "2026-12-08",
+   "time": "17:10",
+   "title": "Nimic mai mult si nimic diferit",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771036?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771036?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8526O2R.jpg",
+   "year": "2026",
+   "runtime": 84,
+   "film": "tmdb:1773633"
+  },
+  {
    "id": "cc1807-764372",
    "cinema": "cc1807",
    "date": "2026-12-08",
@@ -52837,6 +52281,33 @@
    "film": "t:craciun de cosmar 2"
   },
   {
+   "id": "cc1806-770597",
+   "cinema": "cc1806",
+   "date": "2026-12-08",
+   "time": "18:15",
+   "title": "Nu e locul tau aici",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770597?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770597?lang=ro",
+   "hall": "19",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8532O2R.jpg",
+   "year": "2026",
+   "runtime": 154,
+   "film": "tmdb:1728593"
+  },
+  {
    "id": "cc1806-763339",
    "cinema": "cc1806",
    "date": "2026-12-08",
@@ -53471,6 +52942,35 @@
    "year": "2026",
    "runtime": 158,
    "film": "tmdb:1300968"
+  },
+  {
+   "id": "cc1806-771040",
+   "cinema": "cc1806",
+   "date": "2026-12-08",
+   "time": "19:10",
+   "title": "Soldatul fantomă",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771040?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771040?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8519S2R.jpg",
+   "year": "2026",
+   "runtime": 90,
+   "film": "t:soldatul fantoma"
   },
   {
    "id": "cc1806-765230",
@@ -54747,6 +54247,62 @@
    "year": "2026",
    "runtime": 158,
    "film": "tmdb:1300968"
+  },
+  {
+   "id": "cc1806-770603",
+   "cinema": "cc1806",
+   "date": "2026-12-08",
+   "time": "21:20",
+   "title": "Nu e locul tau aici",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770603?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770603?lang=ro",
+   "hall": "19",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8532O2R.jpg",
+   "year": "2026",
+   "runtime": 154,
+   "film": "tmdb:1728593"
+  },
+  {
+   "id": "cc1806-771044",
+   "cinema": "cc1806",
+   "date": "2026-12-08",
+   "time": "21:20",
+   "title": "Soldatul fantomă",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771044?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771044?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8519S2R.jpg",
+   "year": "2026",
+   "runtime": 90,
+   "film": "t:soldatul fantoma"
   },
   {
    "id": "cc1818-765498",
@@ -59510,6 +59066,33 @@
    "film": "tmdb:1400336"
   },
   {
+   "id": "cc1806-771037",
+   "cinema": "cc1806",
+   "date": "2026-12-09",
+   "time": "17:10",
+   "title": "Nimic mai mult si nimic diferit",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771037?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771037?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8526O2R.jpg",
+   "year": "2026",
+   "runtime": 84,
+   "film": "tmdb:1773633"
+  },
+  {
    "id": "cc1807-764373",
    "cinema": "cc1807",
    "date": "2026-12-09",
@@ -60192,6 +59775,33 @@
    "film": "t:craciun de cosmar 2"
   },
   {
+   "id": "cc1806-770598",
+   "cinema": "cc1806",
+   "date": "2026-12-09",
+   "time": "18:15",
+   "title": "Nu e locul tau aici",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770598?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770598?lang=ro",
+   "hall": "19",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8532O2R.jpg",
+   "year": "2026",
+   "runtime": 154,
+   "film": "tmdb:1728593"
+  },
+  {
    "id": "cc1806-763340",
    "cinema": "cc1806",
    "date": "2026-12-09",
@@ -60828,6 +60438,35 @@
    "year": "2026",
    "runtime": 158,
    "film": "tmdb:1300968"
+  },
+  {
+   "id": "cc1806-771041",
+   "cinema": "cc1806",
+   "date": "2026-12-09",
+   "time": "19:10",
+   "title": "Soldatul fantomă",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771041?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771041?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8519S2R.jpg",
+   "year": "2026",
+   "runtime": 90,
+   "film": "t:soldatul fantoma"
   },
   {
    "id": "cc1806-765231",
@@ -62076,6 +61715,62 @@
    "year": "2026",
    "runtime": 158,
    "film": "tmdb:1300968"
+  },
+  {
+   "id": "cc1806-770604",
+   "cinema": "cc1806",
+   "date": "2026-12-09",
+   "time": "21:20",
+   "title": "Nu e locul tau aici",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770604?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770604?lang=ro",
+   "hall": "19",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8532O2R.jpg",
+   "year": "2026",
+   "runtime": 154,
+   "film": "tmdb:1728593"
+  },
+  {
+   "id": "cc1806-771045",
+   "cinema": "cc1806",
+   "date": "2026-12-09",
+   "time": "21:20",
+   "title": "Soldatul fantomă",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771045?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771045?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8519S2R.jpg",
+   "year": "2026",
+   "runtime": 90,
+   "film": "t:soldatul fantoma"
   },
   {
    "id": "cc1818-765499",
@@ -66868,6 +66563,33 @@
    "film": "tmdb:1400336"
   },
   {
+   "id": "cc1806-771038",
+   "cinema": "cc1806",
+   "date": "2026-12-10",
+   "time": "17:10",
+   "title": "Nimic mai mult si nimic diferit",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771038?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771038?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8526O2R.jpg",
+   "year": "2026",
+   "runtime": 84,
+   "film": "tmdb:1773633"
+  },
+  {
    "id": "cc1807-764374",
    "cinema": "cc1807",
    "date": "2026-12-10",
@@ -67550,6 +67272,33 @@
    "film": "t:craciun de cosmar 2"
   },
   {
+   "id": "cc1806-770599",
+   "cinema": "cc1806",
+   "date": "2026-12-10",
+   "time": "18:15",
+   "title": "Nu e locul tau aici",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770599?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770599?lang=ro",
+   "hall": "19",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8532O2R.jpg",
+   "year": "2026",
+   "runtime": 154,
+   "film": "tmdb:1728593"
+  },
+  {
    "id": "cc1806-763341",
    "cinema": "cc1806",
    "date": "2026-12-10",
@@ -68211,6 +67960,35 @@
    "year": "2026",
    "runtime": 158,
    "film": "tmdb:1300968"
+  },
+  {
+   "id": "cc1806-771042",
+   "cinema": "cc1806",
+   "date": "2026-12-10",
+   "time": "19:10",
+   "title": "Soldatul fantomă",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771042?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771042?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8519S2R.jpg",
+   "year": "2026",
+   "runtime": 90,
+   "film": "t:soldatul fantoma"
   },
   {
    "id": "cc1806-765232",
@@ -69434,6 +69212,62 @@
    "year": "2026",
    "runtime": 158,
    "film": "tmdb:1300968"
+  },
+  {
+   "id": "cc1806-770605",
+   "cinema": "cc1806",
+   "date": "2026-12-10",
+   "time": "21:20",
+   "title": "Nu e locul tau aici",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770605?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770605?lang=ro",
+   "hall": "19",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8532O2R.jpg",
+   "year": "2026",
+   "runtime": 154,
+   "film": "tmdb:1728593"
+  },
+  {
+   "id": "cc1806-771046",
+   "cinema": "cc1806",
+   "date": "2026-12-10",
+   "time": "21:20",
+   "title": "Soldatul fantomă",
+   "age": "N-15",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771046?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/771046?lang=ro",
+   "hall": "20",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8519S2R.jpg",
+   "year": "2026",
+   "runtime": 90,
+   "film": "t:soldatul fantoma"
   },
   {
    "id": "cc1818-765500",
@@ -72766,9 +72600,12 @@
    "audio": [],
    "subs": [],
    "prices": {
-    "adult": 300
+    "adult": 32
    },
-   "box": {},
+   "box": {
+    "pensioner": 16,
+    "student": 8
+   },
    "status": "ok",
    "url": "https://eventbook.ro/film/bilete-ma-intorc-de-craciun-christmas-specials?hall=cinema-muzeul-taranului-studio-horia-bernea",
    "poster": "https://storage.googleapis.com/eventbook-files/images/event/2026/11/bilete-ma-intorc-de-craciun-christmas-specials-v6J.webp",
@@ -73114,23 +72951,6 @@
    "imdb_rating": 8.3,
    "imdb_votes": 12
   },
-  "tmdb:1609104": {
-   "tmdb_id": 1609104,
-   "title": "Dragoste la țară",
-   "original_title": "Dragoste la țară",
-   "year": "2026",
-   "orig_lang": "ro",
-   "poster": "https://image.tmdb.org/t/p/w185/v1fvzlZ2l4fSfgtDOsYgOzIEIqS.jpg",
-   "directors": [
-    "Gabriel Radu"
-   ],
-   "imdb_id": "tt39302470",
-   "runtime": 80,
-   "source": "tmdb",
-   "imdb_rating": 4.3,
-   "imdb_votes": 677,
-   "lb_rating": 2.38
-  },
   "tmdb:438631": {
    "tmdb_id": 438631,
    "title": "Dune",
@@ -73257,15 +73077,15 @@
    "orig_lang": "en",
    "poster": "https://image.tmdb.org/t/p/w185/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
    "directors": [
-    "Andy Morahan",
-    "David Austin"
+    "David Austin",
+    "Andrew Morahan"
    ],
    "imdb_id": "tt40564737",
    "runtime": 113,
    "source": "tmdb",
    "imdb_rating": 8.5,
    "imdb_votes": 515,
-   "lb_rating": 4.18
+   "lb_rating": 4.17
   },
   "tmdb:1538497": {
    "tmdb_id": 1538497,
@@ -73378,7 +73198,7 @@
    "source": "tmdb",
    "imdb_rating": 7.4,
    "imdb_votes": 47806,
-   "lb_rating": 4.02
+   "lb_rating": 3.95
   },
   "tmdb:1449868": {
    "tmdb_id": 1449868,
@@ -73449,7 +73269,7 @@
    "original_title": "Lumina",
    "year": "2026",
    "orig_lang": "ro",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8533O2R.jpg",
+   "poster": "https://image.tmdb.org/t/p/w185/jxOxedDgxTZkuLMUZ6HXD9ku7Dj.jpg",
    "directors": [
     "Marian Crișan"
    ],
@@ -73641,7 +73461,7 @@
    "title": "Nimic mai mult și nimic diferit",
    "original_title": "Nimic mai mult și nimic diferit",
    "year": "2026",
-   "orig_lang": "en",
+   "orig_lang": "ro",
    "poster": "https://image.tmdb.org/t/p/w185/vw61A3cFLZes0A79sMOU6ES0zFb.jpg",
    "directors": [
     "Lucas Neagu"
@@ -73891,7 +73711,7 @@
    "source": "tmdb",
    "imdb_rating": 6.2,
    "imdb_votes": 410,
-   "lb_rating": 2.81
+   "lb_rating": 2.8
   },
   "t:trooper radacini de dor": {
    "tmdb_id": null,
