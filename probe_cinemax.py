@@ -1,4 +1,4 @@
-"""Test Cine-max, runda 5: viewType=filterResults, exact ca în browser. Nu modifică site-ul."""
+"""Test Cine-max, runda 6: salvează doar un eșantion mic de filme din răspuns. Nu modifică site-ul."""
 import http.cookiejar
 import os
 import re
@@ -13,6 +13,7 @@ PAGE = BASE + "/filme/program?tx_cinemax_cine%5Bcity%5D=15&cHash=e51a555a3b2c4b1
 
 lines = []
 dump = ""
+picked_day = ""
 
 
 def log(*a):
@@ -42,7 +43,7 @@ def flat(s, n=300):
 
 
 def main():
-    global dump
+    global dump, picked_day
     st, html = req(PAGE, headers={"Accept": "text/html,*/*;q=0.8"})
     log("PAGINA", st, len(html))
     if st is None:
@@ -56,7 +57,6 @@ def main():
         "Accept": "*/*", "X-Requested-With": "XMLHttpRequest", "Referer": BASE + "/filme/program", "Origin": BASE,
         "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8",
     }
-    log("cookie-uri:", [c.name for c in jar])
 
     def post(day, extra_cookie=False):
         data = {
@@ -70,33 +70,57 @@ def main():
             h["Cookie"] = "; ".join(f"{c.name}={c.value}" for c in jar) + "; viewType=list"
         return req(BASE + "/main-ajax", data, h)
 
-    for day in dates[:2]:
+    order = [d for d in (dates[2:3] + dates[1:2] + dates[0:1]) if d]
+    for day in order:
         for ec in (False, True):
             st3, body = post(day, ec)
-            log("POST", day, "viewType=filterResults cookie_viewType=", ec, "->", st3, len(body), "|", flat(body, 100))
+            log("POST", day, "cookie_viewType=", ec, "->", st3, len(body))
             if st3 and len(body) > 500:
-                dump = body
+                dump, picked_day = body, day
                 break
             time.sleep(1)
         if dump:
             break
-    if dump:
-        log("   -> răspuns bun; blocuri film:", dump.count("mobile-prototype"), "| ore:", len(re.findall(r"\b\d{1,2}:\d{2}\b", dump)), "| href:", len(re.findall(r"href=", dump)))
-        for m in list(re.finditer(r"\b\d{1,2}:\d{2}\b", dump))[:2]:
-            log("[context oră]", flat(dump[max(0, m.start() - 350):m.start() + 350], 700))
-        for m in list(re.finditer(r"href=['\"][^'\"]*(bilet|rezerv|ticket|buy|kup|order)[^'\"]*['\"]", dump, re.I))[:3]:
-            log("[link bilet?]", flat(dump[max(0, m.start() - 200):m.start() + 300], 500))
-        for m in list(re.finditer(r"\blei\b|\bRON\b", dump))[:2]:
-            log("[context preț]", flat(dump[max(0, m.start() - 200):m.start() + 100], 300))
+    if not dump:
+        return
+
+    blocks = [b for b in dump.split("<!--List Item-->") if "time-list" in b]
+    links = re.findall(r"tickets\.cine-max\.ro/cinema-veranda/(\d+)", dump)
+    log("ziua:", picked_day, "| filme:", len(blocks), "| linkuri de bilet:", len(links), "| ore:", len(re.findall(r'class="time"', dump)))
+
+    def n_times(b):
+        return len(re.findall(r'class="time"', b))
+
+    picks = []
+
+    def add(b, why):
+        if b is not None and all(b is not x[1] for x in picks):
+            picks.append((why, b))
+
+    if blocks:
+        add(blocks[0], "primul film")
+        add(max(blocks, key=n_times), "cele mai multe ore")
+    for key, why in [(r"\b3D\b", "3D"), (r"DUB|dublat", "dublat"), (r"IMAX", "IMAX"), (r"\bVIP\b", "VIP"),
+                     (r"sold|epuiz", "sold out"), (r"avanpremier", "avanpremieră")]:
+        add(next((b for b in blocks if re.search(key, b, re.I)), None), why)
+
+    out = []
+    for why, b in picks[:8]:
+        f = re.sub(r"\s+", " ", b)
+        f = re.sub(r"<p>.*?</p>", "<p>…</p>", f)
+        f = re.sub(r"<svg.*?</svg>", "<svg…>", f)
+        out.append(f"##### {why} #####\n" + f[:3500])
+    return out
 
 
+samples = None
 try:
-    main()
+    samples = main()
 except Exception as e:
     log("EROARE GENERALĂ", repr(e))
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 text = "\n".join(lines)
-if dump:
-    text += "\n\n===== RĂSPUNS /main-ajax (primele 30000 caractere) =====\n" + dump[:30000]
+if samples:
+    text += "\n\n===== EȘANTION DE FILME =====\n" + "\n\n".join(samples)
 with open(OUT, "w", encoding="utf-8") as f:
-    f.write(text[:60000])
+    f.write(text[:40000])
