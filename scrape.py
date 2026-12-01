@@ -15,6 +15,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import cinemacity
+import cinemax
 
 OUT = Path("docs/data/screenings.json")
 BASE = "https://eventbook.ro"
@@ -225,6 +226,8 @@ def main():
     for c in cinemacity.discover():
         cinemas[c["key"]] = {"name": c["name"], "short": c["short"], "color": c["color"], "tech": [], "kind": "multiplex"}
         process(c["key"], c["name"], lambda c=c: cinemacity.scrape_cinema(c), prev, today, now, all_items, sources)
+    cinemas["cinemax"] = {"name": "Cine-max Veranda", "short": "Cinemax", "color": "#2f7d4f", "tech": [], "kind": "multiplex"}
+    process("cinemax", "Cine-max Veranda", cinemax.scrape_cinemax, prev, today, now, all_items, sources)
     if not all_items:
         sys.exit("Niciun program gasit la niciun cinema.")
     all_items.sort(key=lambda x: (x["date"], x["time"], x["cinema"]))
