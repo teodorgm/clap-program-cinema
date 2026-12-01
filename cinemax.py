@@ -160,6 +160,8 @@ def scrape_cinemax():
     print("  Cine-max: etichete 'flag' văzute:", sorted(seen["flags"]) or "-")
     print("  Cine-max: tipuri (format|versiune):", sorted(seen["typ"]))
     print("  Cine-max: coduri action-uid:", sorted(seen["uids"]) or "-")
+    if not items:
+    raise RuntimeError(stats["error"] or "răspuns gol")
     return list(items.values()), stats
 
 
