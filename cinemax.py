@@ -60,7 +60,7 @@ def parse_day(html, day_iso, seen=None):
         if sm:
             subs = [sm.group(1).upper()]
         age = re.search(r"<span class='vek'>([^<]*)</span>", b)
-                age = None
+        age = None
         rt = re.search(r"(\d+)\s*min", b)
         dr = re.search(r"<label>Regizor:</label><span>(.*?)</span>", b, re.S)
         directors = [x.strip() for x in _clean(dr.group(1)).split(",")] if dr else []
