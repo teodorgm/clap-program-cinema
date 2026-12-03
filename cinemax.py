@@ -48,19 +48,20 @@ def parse_day(html, day_iso, seen=None):
             continue
         slug, title = m.group(1), _clean(m.group(2))
         typ = re.search(r"<span class='typ'>\s*([^<]*?)\s*<!--(.*?)-->", b, re.S)
-        dim, ver = (typ.group(1).strip(), typ.group(2).strip()) if typ else ("", "")
+        dim, ver = (_clean(typ.group(1)), typ.group(2).strip()) if typ else ("", "")
         seen["typ"].add(f"{dim}|{ver}")
         tech = ["3D"] if "3D" in dim.upper() else []
-        extra = re.sub(r"(?i)\b[23]D\b", "", dim).strip()
-        if extra:
-            tech.append(extra.upper())
+        extra = re.sub(r"(?i)\b[23]D\b", "", dim).strip().upper()
+        note = None
+        if "ATMOS" in extra:
+            tech.append("Dolby Atmos")
+        if "PREMIER" in extra:
+            note = "Premieră"
         dubbed = "DUB" in ver.upper()
         subs = []
         sm = re.match(r"(?i)([A-Z]{2})\s*SUB", ver)
         if sm:
             subs = [sm.group(1).upper()]
-        age = re.search(r"<span class='vek'>([^<]*)</span>", b)
-        age = None
         rt = re.search(r"(\d+)\s*min", b)
         dr = re.search(r"<label>Regizor:</label><span>(.*?)</span>", b, re.S)
         directors = [x.strip() for x in _clean(dr.group(1)).split(",")] if dr else []
@@ -79,13 +80,14 @@ def parse_day(html, day_iso, seen=None):
             for u in re.findall(r"action-uid-(\d+)", cls):
                 seen["uids"].add(u)
             vip = any("vip" in f.lower() for f in flags)
-            t = list(tech) + (["VIP"] if vip else [])
+            ultrax = any("ultrax" in f.lower() for f in flags)
+            t = list(tech) + (["VIP"] if vip else []) + (["UltraX"] if ultrax else [])
             prices, box = _prices(d, vip)
             tid = re.search(r"/(\d+)$", link.group(1)) if link else None
             out.append({
                 "id": f"{CINEMA_KEY}-{tid.group(1)}" if tid else f"{CINEMA_KEY}-{day_iso}-{hh:02d}{mm}-{slug}",
                 "cinema": CINEMA_KEY, "date": day_iso, "time": f"{hh:02d}:{mm}",
-                "title": title, "age": age, "note": None,
+                "title": title, "age": None, "note": note,
                 "audio": ["RO"] if dubbed else [], "subs": subs, "dubbed": dubbed,
                 "tech": t, "prices": prices, "box": box, "status": "ok",
                 "url": link.group(1) if link else film_url, "book": link.group(1) if link else None,
@@ -162,7 +164,7 @@ def scrape_cinemax():
     print("  Cine-max: coduri action-uid:", sorted(seen["uids"]) or "-")
     if not items:
         raise RuntimeError(stats["error"] or "răspuns gol")
-        return list(items.values()), stats
+    return list(items.values()), stats
 
 
 if __name__ == "__main__":
