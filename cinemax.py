@@ -83,7 +83,7 @@ def parse_day(html, day_iso, seen=None):
             vip = any("vip" in f.lower() for f in flags)
             ultrax = any("ultrax" in f.lower() for f in flags)
             t = list(tech) + (["VIP"] if vip else []) + (["UltraX"] if ultrax else [])
-            prices, box = _prices(d, vip)
+            prices, box = _prices(d, vip, ultrax)
             tid = re.search(r"/(\d+)$", link.group(1)) if link else None
             out.append({
                 "id": f"{CINEMA_KEY}-{tid.group(1)}" if tid else f"{CINEMA_KEY}-{day_iso}-{hh:02d}{mm}-{slug}",
