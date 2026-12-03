@@ -236,7 +236,9 @@ function ui(){
   var c=document.getElementById("cin");c.innerHTML="";
   Object.keys(D.cinemas).forEach(function(k){
     if(!(k in S.cin)||(S.type!=="all"&&kind(k)!==S.type))return;
-    c.appendChild(chip(D.cinemas[k].name,S.cin[k],function(){S.cin[k]=S.cin[k]?0:1;S.day=pickDay();ui()}));
+        var ch=chip(D.cinemas[k].name,S.cin[k],function(){S.cin[k]=S.cin[k]?0:1;S.day=pickDay();ui()});
+    var dot=el("i","");dot.style.cssText="display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;flex:none;background:"+(D.cinemas[k].color||"#888");
+    ch.insertBefore(dot,ch.firstChild);c.appendChild(ch);
   });
   document.getElementById("wd").hidden=inFilm;
   var fb=document.getElementById("fbar");fb.hidden=!inFilm;fb.innerHTML="";
