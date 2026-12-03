@@ -24,12 +24,13 @@ def _clean(s):
     return re.sub(r"\s+", " ", htmllib.unescape(re.sub(r"<[^>]+>", "", s or ""))).strip()
 
 
-def _prices(d, vip):
+def _prices(d, vip, ultrax=False):
     wd = 5 if d.strftime("%m-%d") in HOLIDAYS else d.weekday()
     if vip:
         return {"adult": VIP_PRICE}, {}
-    adult, red = ADULT[wd], REDUCED[wd]
-    if red == adult:
+    extra = 4 if ultrax else 0
+    adult, red = ADULT[wd] + extra, REDUCED[wd] + extra
+    if REDUCED[wd] == ADULT[wd]:
         return {"adult": adult, "student": red, "pensioner": red, "child": red}, {}
     return {"adult": adult, "student": red}, {"pensioner": red, "child": red}
 
