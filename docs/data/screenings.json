@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T22:57:41+00:00",
+ "generated": "2026-12-03T07:34:49+00:00",
  "cinemas": {
   "elvire": {
    "name": "Elvire Popesco",
@@ -80,7 +80,7 @@
    "ok": true,
    "stale": false,
    "count": 51,
-   "updated": "2026-12-02T22:57:41+00:00",
+   "updated": "2026-12-03T07:34:49+00:00",
    "error": null
   },
   "union": {
@@ -88,7 +88,7 @@
    "ok": true,
    "stale": false,
    "count": 8,
-   "updated": "2026-12-02T22:57:41+00:00",
+   "updated": "2026-12-03T07:34:49+00:00",
    "error": null
   },
   "apollo111": {
@@ -96,7 +96,7 @@
    "ok": true,
    "stale": false,
    "count": 12,
-   "updated": "2026-12-02T22:57:41+00:00",
+   "updated": "2026-12-03T07:34:49+00:00",
    "error": null
   },
   "eforie": {
@@ -104,7 +104,7 @@
    "ok": true,
    "stale": false,
    "count": 10,
-   "updated": "2026-12-02T22:57:41+00:00",
+   "updated": "2026-12-03T07:34:49+00:00",
    "error": null
   },
   "muzeu": {
@@ -112,39 +112,39 @@
    "ok": true,
    "stale": false,
    "count": 17,
-   "updated": "2026-12-02T22:57:41+00:00",
+   "updated": "2026-12-03T07:34:49+00:00",
    "error": null
   },
   "cc1806": {
    "name": "Cinema City AFI Cotroceni",
    "ok": true,
    "stale": false,
-   "count": 649,
-   "updated": "2026-12-02T22:57:41+00:00",
+   "count": 658,
+   "updated": "2026-12-03T07:34:49+00:00",
    "error": null
   },
   "cc1818": {
    "name": "Cinema City Mega Mall",
    "ok": true,
    "stale": false,
-   "count": 561,
-   "updated": "2026-12-02T22:57:41+00:00",
+   "count": 569,
+   "updated": "2026-12-03T07:34:49+00:00",
    "error": null
   },
   "cc1824": {
    "name": "Cinema City Park Lake",
    "ok": true,
    "stale": false,
-   "count": 525,
-   "updated": "2026-12-02T22:57:41+00:00",
+   "count": 533,
+   "updated": "2026-12-03T07:34:49+00:00",
    "error": null
   },
   "cc1807": {
    "name": "Cinema City Sun Plaza",
    "ok": true,
    "stale": false,
-   "count": 586,
-   "updated": "2026-12-02T22:57:41+00:00",
+   "count": 589,
+   "updated": "2026-12-03T07:34:49+00:00",
    "error": null
   },
   "cinemax": {
@@ -152,7 +152,7 @@
    "ok": false,
    "stale": false,
    "count": 0,
-   "updated": "2026-12-02T22:57:41+00:00",
+   "updated": "2026-12-03T07:34:49+00:00",
    "error": "TypeError('cannot unpack non-iterable NoneType object')"
   }
  },
@@ -65608,6 +65608,125 @@
    "film": "t:dune partea iii"
   },
   {
+   "id": "cc1818-705040",
+   "cinema": "cc1818",
+   "date": "2026-12-17",
+   "time": "15:50",
+   "title": "Dune: Partea III",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "4DX"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/705040?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/705040?lang=ro",
+   "hall": "6",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "t:dune partea iii"
+  },
+  {
+   "id": "cc1806-724506",
+   "cinema": "cc1806",
+   "date": "2026-12-17",
+   "time": "16:10",
+   "title": "Dune: Partea III",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "IMAX"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/724506?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/724506?lang=ro",
+   "hall": "21",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "t:dune partea iii"
+  },
+  {
+   "id": "cc1806-733977",
+   "cinema": "cc1806",
+   "date": "2026-12-17",
+   "time": "17:10",
+   "title": "Avengers: Doomsday",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "Barco laser",
+    "VIP"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/733977?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/733977?lang=ro",
+   "hall": "1",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
+   "id": "cc1824-733942",
+   "cinema": "cc1824",
+   "date": "2026-12-17",
+   "time": "17:15",
+   "title": "Avengers: Doomsday",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/733942?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/733942?lang=ro",
+   "hall": "12",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
    "id": "elvire-2026-12-17-17:30-bilete-minotaure-minotaur-premiile-academiei-europene-de-film",
    "cinema": "elvire",
    "date": "2026-12-17",
@@ -65633,6 +65752,515 @@
    "film": "tmdb:848700"
   },
   {
+   "id": "cc1806-704226",
+   "cinema": "cc1806",
+   "date": "2026-12-17",
+   "time": "18:20",
+   "title": "Dune: Partea III",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "Barco laser",
+    "VIP"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/704226?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/704226?lang=ro",
+   "hall": "3",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "t:dune partea iii"
+  },
+  {
+   "id": "cc1824-704508",
+   "cinema": "cc1824",
+   "date": "2026-12-17",
+   "time": "18:20",
+   "title": "Dune: Partea III",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/704508?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/704508?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "t:dune partea iii"
+  },
+  {
+   "id": "cc1806-695291",
+   "cinema": "cc1806",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "title": "Avengers: Doomsday",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/695291?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/695291?lang=ro",
+   "hall": "8",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
+   "id": "cc1807-694601",
+   "cinema": "cc1807",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "title": "Avengers: Doomsday",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/694601?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/694601?lang=ro",
+   "hall": "15",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
+   "id": "cc1818-674273",
+   "cinema": "cc1818",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "title": "Avengers: Doomsday",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "4DX"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/674273?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/674273?lang=ro",
+   "hall": "6",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
+   "id": "cc1824-694983",
+   "cinema": "cc1824",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "title": "Avengers: Doomsday",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/694983?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/694983?lang=ro",
+   "hall": "10",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
+   "id": "cc1806-704230",
+   "cinema": "cc1806",
+   "date": "2026-12-17",
+   "time": "19:15",
+   "title": "Dune: Partea III",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "IMAX"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/704230?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/704230?lang=ro",
+   "hall": "21",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "t:dune partea iii"
+  },
+  {
+   "id": "cc1818-705054",
+   "cinema": "cc1818",
+   "date": "2026-12-17",
+   "time": "19:15",
+   "title": "Dune: Partea III",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/705054?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/705054?lang=ro",
+   "hall": "12",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "t:dune partea iii"
+  },
+  {
+   "id": "cc1824-733916",
+   "cinema": "cc1824",
+   "date": "2026-12-17",
+   "time": "19:15",
+   "title": "Dune: Partea III",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/733916?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/733916?lang=ro",
+   "hall": "11",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "t:dune partea iii"
+  },
+  {
+   "id": "cc1806-704228",
+   "cinema": "cc1806",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "title": "Dune: Partea III",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/704228?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/704228?lang=ro",
+   "hall": "11",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "t:dune partea iii"
+  },
+  {
+   "id": "cc1807-705135",
+   "cinema": "cc1807",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "title": "Dune: Partea III",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [],
+   "dubbed": false,
+   "tech": [],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/705135?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/705135?lang=ro",
+   "hall": "2",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "t:dune partea iii"
+  },
+  {
+   "id": "cc1818-694657",
+   "cinema": "cc1818",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "title": "Avengers: Doomsday",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/694657?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/694657?lang=ro",
+   "hall": "11",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
+   "id": "cc1824-704507",
+   "cinema": "cc1824",
+   "date": "2026-12-17",
+   "time": "19:30",
+   "title": "Dune: Partea III",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/704507?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/704507?lang=ro",
+   "hall": "9",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "t:dune partea iii"
+  },
+  {
+   "id": "cc1824-733917",
+   "cinema": "cc1824",
+   "date": "2026-12-17",
+   "time": "19:45",
+   "title": "Avengers: Doomsday",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/733917?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/733917?lang=ro",
+   "hall": "8",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
+   "id": "cc1806-695292",
+   "cinema": "cc1806",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "title": "Avengers: Doomsday",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "Barco laser"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/695292?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/695292?lang=ro",
+   "hall": "9",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
+   "id": "cc1807-694602",
+   "cinema": "cc1807",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "title": "Avengers: Doomsday",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/694602?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/694602?lang=ro",
+   "hall": "4",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
+   "id": "cc1818-694658",
+   "cinema": "cc1818",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "title": "Avengers: Doomsday",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/694658?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/694658?lang=ro",
+   "hall": "2",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
+   "id": "cc1824-694984",
+   "cinema": "cc1824",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "title": "Avengers: Doomsday",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/694984?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/694984?lang=ro",
+   "hall": "7",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
    "id": "elvire-2026-12-17-20:00-bilete-nu-e-locul-tau-aici",
    "cinema": "elvire",
    "date": "2026-12-17",
@@ -65656,6 +66284,185 @@
    "url": "https://eventbook.ro/film/bilete-nu-e-locul-tau-aici?hall=cinema-elvire-popesco",
    "poster": "https://storage.googleapis.com/eventbook-files/images/event/2026/10/bilete-nu-e-locul-tau-aici-Nai.webp",
    "film": "tmdb:1728593"
+  },
+  {
+   "id": "cc1806-695290",
+   "cinema": "cc1806",
+   "date": "2026-12-17",
+   "time": "20:30",
+   "title": "Avengers: Doomsday",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "Barco laser",
+    "VIP"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/695290?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/695290?lang=ro",
+   "hall": "1",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
+   "id": "cc1818-762832",
+   "cinema": "cc1818",
+   "date": "2026-12-17",
+   "time": "20:30",
+   "title": "Avengers: Doomsday",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/762832?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/762832?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
+   "id": "cc1824-694982",
+   "cinema": "cc1824",
+   "date": "2026-12-17",
+   "time": "20:30",
+   "title": "Avengers: Doomsday",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/694982?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/694982?lang=ro",
+   "hall": "12",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
+   "id": "cc1818-762831",
+   "cinema": "cc1818",
+   "date": "2026-12-17",
+   "time": "21:00",
+   "title": "Avengers: Doomsday",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/762831?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/762831?lang=ro",
+   "hall": "7",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
+   "id": "cc1806-733990",
+   "cinema": "cc1806",
+   "date": "2026-12-17",
+   "time": "21:30",
+   "title": "Dune: Partea III",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "Barco laser",
+    "VIP"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/733990?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/733990?lang=ro",
+   "hall": "3",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "t:dune partea iii"
+  },
+  {
+   "id": "cc1818-724613",
+   "cinema": "cc1818",
+   "date": "2026-12-17",
+   "time": "22:20",
+   "title": "Avengers: Doomsday",
+   "age": null,
+   "note": "Avanpremieră",
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "4DX"
+   ],
+   "prices": {},
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/724613?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/724613?lang=ro",
+   "hall": "6",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
   },
   {
    "id": "elvire-2026-12-18-18:00-bilete-film-histoires-paralleles",
