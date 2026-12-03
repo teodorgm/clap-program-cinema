@@ -16,6 +16,7 @@ from zoneinfo import ZoneInfo
 
 import cinemacity
 import cinemax
+import cnc
 
 OUT = Path("docs/data/screenings.json")
 BASE = "https://eventbook.ro"
@@ -230,6 +231,20 @@ def main():
     process("cinemax", "Cine-max Veranda", cinemax.scrape_cinemax, prev, today, now, all_items, sources)
     if not all_items:
         sys.exit("Niciun program gasit la niciun cinema.")
+    try:
+        reg, filled, shown = cnc.load(), 0, 0
+        for s in all_items:
+            if not s.get("age"):
+                e, kind = reg.lookup(s["title"], s.get("year"), s.get("runtime"))
+                if e and e.get("age"):
+                    s["age"] = e["age"]
+                    filled += 1
+                    if shown < 6 and kind != "exact":
+                        print(f"  CNC {kind}: {s['title']!r} -> {e['ro']!r} ({e['age']})")
+                        shown += 1
+        print(f"  Vârstă completată din registrul CNC: {filled} proiecții")
+    except Exception as e:
+        print("  Registru CNC: eroare, trec peste:", repr(e))
     all_items.sort(key=lambda x: (x["date"], x["time"], x["cinema"]))
     data = {"generated": now, "cinemas": cinemas, "sources": sources, "screenings": all_items}
     OUT.parent.mkdir(parents=True, exist_ok=True)
