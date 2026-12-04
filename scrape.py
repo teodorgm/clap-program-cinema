@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Scraper pentru cinemaurile care vând bilete prin Eventbook.
+"""Scraper pentru cinemaurile care vând bilete prin Eventbook, Cinema City și Cine-max.
 
 Scrie docs/data/screenings.json. Fiecare cinema e citit separat: dacă unul
 cedează, restul merg, iar datele vechi (încă viitoare) se păstrează marcate "stale".
@@ -43,7 +43,7 @@ MONTHS = {"jan": 1, "ian": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "mai": 5, 
 DATE = re.compile(r"calendar_month\s*(\d{1,2})\s+([^\W\d_]+)\.?\s+(\d{4})\s*schedule\s*(\d{1,2}):(\d{2})")
 LINK = re.compile(r'href="/film/(bilete-[a-z0-9-]+)\?hall=([a-z0-9-]+)"')
 TITLE = re.compile(r'event-title[^"]*"[^>]*>\s*<h5[^>]*>(.*?)</h5>', re.S)
-AGE = re.compile(r"\s+(A\.?G\.?|AP-?12|N-?15|IM-?18|\d{1,2}\+)\s*$", re.I)
+AGE = re.compile(r"\s+(A\.?G\.?|A\.?P\.?-?12|N\.?-?15|I\.?M\.?-?18|\d{1,2}\+)\s*$", re.I)
 AUDIO_N = re.compile(r"volume_up\s+(.{1,40}?)\s+notes\b")
 AUDIO = re.compile(r"volume_up\s+([A-Z]{2,3}(?:\s*[,/]\s*[A-Z]{2,3})*)(?=\s|$)")
 SUBS = re.compile(r"\bnotes\s+(?:(?i:subtitrat)\s+)?([A-Z]{2,3}(?:\s*[,/]\s*[A-Z]{2,3})*)(?=\s|$)")
@@ -118,7 +118,7 @@ def parse_block(blk, hid, stats):
         stats["no_title"] += 1
         return None
     am = AGE.search(raw)
-    age, title = (am.group(1).upper(), raw[:am.start()].strip()) if am else (None, raw)
+    age, title = (cnc.age_label(am.group(1)), raw[:am.start()].strip()) if am else (None, raw)
     nm = re.search(re.escape(raw) + r"\s+(.{1,120}?)\s+volume_up", t)
     note = nm.group(1).strip() if nm else None
     au = AUDIO_N.search(t) or AUDIO.search(t)
@@ -139,7 +139,8 @@ def parse_block(blk, hid, stats):
         for k, v in BOX_RULES.get(hid, {}).get(prices["adult"], {}).items():
             if k not in prices:
                 box[k] = v
-    status = "sold_out" if ("shopping_cart" not in t and SOLD.search(t)) else "ok"
+    t_no_desc = text(DESC.sub(" ", blk))
+    status = "sold_out" if ("shopping_cart" not in t_no_desc and SOLD.search(t_no_desc)) else "ok"
     slug = lm.group(1)
     pm = POSTER.search(blk)
     dm = DESC.search(blk)
@@ -190,8 +191,9 @@ def process(hid, name, fn, prev, today, now, all_items, sources):
         items, stats = fn()
     except Exception as e:
         err = repr(e)
+    partial_err = stats.get("error") if isinstance(stats, dict) else None
     print(f"\n=== {name} ===")
-    print("STATISTICI:", stats or "-", "| EROARE:", err or "nu")
+    print("STATISTICI:", stats or "-", "| EROARE:", err or partial_err or "nu")
     if items:
         print("  cu audio:", sum(1 for i in items if i["audio"]), "| cu subtitrare:", sum(1 for i in items if i["subs"]),
               "| cu pret student:", sum(1 for i in items if "student" in i["prices"] or "student" in i["box"]),
@@ -199,14 +201,15 @@ def process(hid, name, fn, prev, today, now, all_items, sources):
               "| fara pret:", sum(1 for i in items if not i["prices"]))
         for i in sorted(items, key=lambda x: (x["date"], x["time"]))[:2]:
             print("  EXEMPLU:", json.dumps(i, ensure_ascii=False)[:600])
-    old = [x for x in prev.get("screenings", []) if x["cinema"] == hid and x["date"] >= today]
+    old = [{k: v for k, v in x.items() if k != "film"}
+           for x in prev.get("screenings", []) if x["cinema"] == hid and x["date"] >= today]
     stale, updated = False, now
     if not items and old:
         items, stale = old, True
         updated = prev.get("sources", {}).get(hid, {}).get("updated", now)
         print(f"  ATENTIE: nimic gasit, pastrez {len(old)} proiectii vechi (stale)")
     sources[hid] = {"name": name, "ok": err is None and not stale, "stale": stale,
-                    "count": len(items), "updated": updated, "error": err}
+                    "count": len(items), "updated": updated, "error": err or partial_err}
     all_items += items
 
 
@@ -234,14 +237,16 @@ def main():
     try:
         reg, filled, shown = cnc.load(), 0, 0
         for s in all_items:
-            if not s.get("age"):
-                e, kind = reg.lookup(s["title"], s.get("year"), s.get("runtime"))
-                if e and e.get("age"):
-                    s["age"] = e["age"]
-                    filled += 1
-                    if shown < 6 and kind != "exact":
-                        print(f"  CNC {kind}: {s['title']!r} -> {e['ro']!r} ({e['age']})")
-                        shown += 1
+            if s.get("age"):
+                s["age"] = cnc.age_label(s["age"])
+                continue
+            e, kind = reg.lookup(s["title"], s.get("year"), s.get("runtime"), require_age=True)
+            if e and e.get("age"):
+                s["age"] = e["age"]
+                filled += 1
+                if shown < 6 and kind != "exact":
+                    print(f"  CNC {kind}: {s['title']!r} -> {e['ro']!r} ({e['age']})")
+                    shown += 1
         print(f"  Vârstă completată din registrul CNC: {filled} proiecții")
     except Exception as e:
         print("  Registru CNC: eroare, trec peste:", repr(e))
