@@ -5,7 +5,7 @@ import re
 import time
 import urllib.parse
 import urllib.request
-from datetime import date, datetime
+from datetime import datetime
 
 BASE = "https://www.cine-max.ro"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
@@ -60,12 +60,12 @@ def parse_day(html, day_iso, seen=None):
             note = "Premieră"
         dubbed = "DUB" in ver.upper()
         subs = []
-        sm = re.match(r"(?i)([A-Z]{2})\s*SUB", ver)
+        sm = re.search(r"(?i)\b([A-Z]{2})\s*SUB\b", ver)
         if sm:
             subs = [sm.group(1).upper()]
         rt = re.search(r"(\d+)\s*min", b)
         dr = re.search(r"<label>Regizor:</label><span>(.*?)</span>", b, re.S)
-        directors = [x.strip() for x in _clean(dr.group(1)).split(",")] if dr else []
+        directors = [x.strip() for x in _clean(dr.group(1)).split(",") if x.strip()] if dr else []
         poster = re.search(r"<img[^>]*\bsrc=\"([^\"]+)\"", b)
         film_url = f"{BASE}/filme/film/{slug}"
         for li in re.finditer(r"<li class='([^']*)'>(.*?)</li>", ul.group(1), re.S):
@@ -137,7 +137,7 @@ def scrape_cinemax():
                 "tx_cinemax_ajax[specialFilter]": "", "tx_cinemax_ajax[jazykFilter]": "",
             }
             body = None
-            for attempt in range(2):
+            for _ in range(2):
                 try:
                     body = _req(op, BASE + "/main-ajax", data, hdr)
                     break
