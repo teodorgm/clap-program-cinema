@@ -111,6 +111,15 @@ function nice(s){
   if(s!==s.toLocaleUpperCase("ro"))return s;
   return s.toLocaleLowerCase("ro").replace(/(^|[\s\/:(\-])(\p{L})/gu,function(m,a,b){return a+b.toLocaleUpperCase("ro")});
 }
+function isLatin(s){
+  return !s||/^[\P{L}\p{Script=Latin}]+$/u.test(s);
+}
+function subTitle(F){
+  var main=nz(F.title);
+  var cand=isLatin(F.original_title)?F.original_title:F.en_title;
+  if(!cand||!isLatin(cand)||nz(cand)===main)return "";
+  return nice(cand);
+}
 function price(s){
   var p=s.prices||{},b=s.box||{},t=S.tier;
   if(p[t]!=null)return p[t]+" lei";
@@ -163,7 +172,8 @@ function head(k,rs){
   else f.appendChild(el("div","pos",title.charAt(0)));
   var h=el("h2","",title),age=rs.map(function(s){return s.age}).filter(Boolean)[0];
   if(age)h.appendChild(el("span","bd",age));info.appendChild(h);
-  if(F.original_title&&nz(F.original_title)!==nz(F.title))info.appendChild(el("p","orig",nice(F.original_title)));
+  var sub=subTitle(F);
+  if(sub)info.appendChild(el("p","orig",sub));
   var meta=el("p","meta"),parts=[];
   if(F.directors&&F.directors.length)parts.push(document.createTextNode("r. "+F.directors.join(", ")));
   if(F.year)parts.push(document.createTextNode(F.year));
@@ -282,7 +292,9 @@ function showSug(){
   s.innerHTML="";
   if(!r.length){s.hidden=true;return}
   r.forEach(function(x){
-    var b=el("button","",nice(x.F.title)+(x.F.year?" ("+x.F.year+")":""));
+    var sub=subTitle(x.F);
+    var label=nice(x.F.title)+(sub?" — "+sub:"")+(x.F.year?" ("+x.F.year+")":"");
+    var b=el("button","",label);
     var sm=[x.F.directors&&x.F.directors.length?"r. "+x.F.directors.join(", "):"",x.n+" proiecții"].filter(Boolean).join(" · ");
     b.appendChild(el("small","",sm));
     b.onmousedown=function(e){if(e.preventDefault)e.preventDefault();pick(x.k)};
@@ -316,7 +328,8 @@ function load(){
     D.screenings.forEach(function(s){S.cin[s.cinema]=1;ws[weekStart(s.date)]=1;var k=fk(s);cnt[k]=(cnt[k]||0)+1});
     FI=Object.keys(cnt).map(function(k){
       var F=D.films[k]||{title:(D.screenings.filter(function(s){return fk(s)===k})[0]||{}).title||""};
-      return {k:k,F:F,n:cnt[k],t:nz(F.title),o:nz(F.original_title),d:nz((F.directors||[]).join(" "))};
+      var extra=[F.original_title,F.raw_original_title,F.en_title].map(nz).filter(Boolean).join(" ");
+      return {k:k,F:F,n:cnt[k],t:nz(F.title),o:extra,d:nz((F.directors||[]).join(" "))};
     });
     D.weeks=Object.keys(ws).sort();
     S.week=ws[weekStart(t)]?weekStart(t):D.weeks[0];
