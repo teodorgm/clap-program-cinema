@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
-"""Completează docs/data/screenings.json: grupează titlurile aceluiași film și adaugă date TMDB
+"""Completează docs/data/screenings.json: grupează titlurile aceluiași film, face cross-check
+cu registrul CNC (titlu original, aka, an, durată, vârstă) și adaugă date TMDB
 (titlu RO, titlu original, an, regie, poster), nota IMDb (din datasets IMDb) și, opțional, nota Letterboxd.
 
-Fără TMDB_TOKEN sau cu token invalid, filmele rămân cu titlul și posterul din Eventbook, dar se comasează.
+Fără TMDB_TOKEN sau cu token invalid, filmele rămân cu datele din scrapere/CNC, dar se comasează.
 Corecții manuale: overrides.json (cheie = titlu normalizat din jurnal, valoare = id TMDB sau 0 = fără TMDB).
 """
 import gzip
+import html as htmllib
 import io
 import json
 import os
 import re
 import time
-import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -19,18 +20,50 @@ from datetime import datetime, timezone
 from difflib import SequenceMatcher
 from pathlib import Path
 
+import cnc
+
 DATA = Path("docs/data/screenings.json")
 CACHE = Path("docs/data/tmdb_cache.json")
 OVERRIDES = Path("overrides.json")
+
 TOKEN = os.environ.get("TMDB_TOKEN", "").strip().strip("\"'")
 if TOKEN.lower().startswith("bearer "):
     TOKEN = TOKEN[7:].strip()
 USE_LB = os.environ.get("LETTERBOXD", "").strip() == "1"
+
 API = "https://api.themoviedb.org/3"
 IMG = "https://image.tmdb.org/t/p/w185"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
-NOISE = re.compile(r"\b(proiec[tț]ie special[ăa]|avanpremier[ăa]|premier[ăa]|preview)\b|\(\d{4}\)", re.I)
 YEAR = datetime.now().year
+
+norm = cnc.norm
+
+PREFIX_NOISE = re.compile(
+    r"^(?:proiec[tț]ie\s+special[ăa]|avanpremier[ăa]|premier[ăa]|preview|cinemateca|retrospectiv[ăa]|"
+    r"film\s+concert|cine-?concert)\s*[:\-–—]\s*",
+    re.I,
+)
+INLINE_NOISE = re.compile(
+    r"\b(?:proiec[tț]ie\s+special[ăa]|avanpremier[ăa]|premier[ăa]|preview|re-?release|"
+    r"vers(?:iunea)?\.?\s*restaurat[ăa]|restaurat\s*4k|4k\s*restoration|dublat|subtitrat|"
+    r"4dx|imax|3d|vip|dolby\s*atmos)\b|\((?:\d{4}|ro|en|fr|sub|dub|4k|3d)\)|\[(?:\d{4}|4k|3d|sub|dub)\]",
+    re.I,
+)
+EVENT_TAIL = re.compile(
+    r"\s*(?:\+|–|—|-)\s*(?:q\s*&\s*a|discu[tț]i[ie]|dezbatere|sesiune\s+q\s*&\s*a|"
+    r"[îi]n\s+prezen[tț]a\s+echipei|cu\s+participarea.*|concert.*)$",
+    re.I,
+)
+NON_MOVIE_EVENT = re.compile(
+    r"\b(party|club|atelier|workshop|concert|lectur\w*|reading|seara|serata|dezbatere|discutie|stand\s*up|opera\s+live|balet\s+live)\b",
+    re.I,
+)
+LATIN = re.compile(r"^[A-Za-z\u00C0-\u024F .'’\-]+$")
+STOP = set(
+    "aceasta acesta acest filmul filmului pentru care sunt este intr intre dintre dupa despre prin catre fiind "
+    "viata poveste povestea tuturor acestui acestei their about which with from film story after before between "
+    "where there would could should movie".split()
+)
 
 
 def now():
@@ -42,12 +75,6 @@ def age_days(iso):
         return (datetime.now(timezone.utc) - datetime.fromisoformat(iso)).days
     except Exception:
         return 999
-
-
-def norm(s):
-    s = unicodedata.normalize("NFKD", s or "")
-    s = "".join(c for c in s if not unicodedata.combining(c)).lower()
-    return re.sub(r"[^a-z0-9]+", " ", s).strip()
 
 
 def load(path, default):
@@ -63,33 +90,64 @@ def api(path, **params):
         params["api_key"] = TOKEN
     else:
         headers["Authorization"] = f"Bearer {TOKEN}"
-    url = f"{API}{path}?" + urllib.parse.urlencode(params)
+    url = f"{API}{path}" + ("?" + urllib.parse.urlencode(params) if params else "")
     for i in range(3):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=30) as r:
                 return json.load(r)
         except urllib.error.HTTPError as e:
             if e.code in (429, 500, 502, 503) and i < 2:
+                retry_after = int(e.headers.get("Retry-After") or 0)
+                time.sleep(max(retry_after, 2 * (i + 1)))
+                continue
+            raise
+        except (urllib.error.URLError, TimeoutError):
+            if i < 2:
                 time.sleep(2 * (i + 1))
                 continue
             raise
     return {}
 
 
+def extract_years_from_titles(titles):
+    ys = []
+    for t in titles:
+        for m in re.findall(r"[\(\[]\s*((?:19|20)\d{2})\s*[\)\]]", t or ""):
+            y = int(m)
+            if 1900 <= y <= YEAR + 1 and y not in ys:
+                ys.append(y)
+    return ys
+
+
+def clean_part(p):
+    p = htmllib.unescape(p or "").strip()
+    p = EVENT_TAIL.sub("", p).strip()
+    while True:
+        nxt = PREFIX_NOISE.sub("", p).strip()
+        if nxt == p:
+            break
+        p = nxt
+    p = INLINE_NOISE.sub(" ", p)
+    p = re.sub(r"\s*[:\-–—|]+\s*$", "", p)
+    p = re.sub(r"^\s*[:\-–—|]+\s*", "", p)
+    return re.sub(r"\s+", " ", p).strip()
+
+
 def parts(title):
-    """Titlul spart la ' / ' sau ' | ', fără cuvinte-zgomot. Programele cu ' + ' (scurtmetraje) nu se sparg."""
-    if re.search(r"\s\+\s", title):
+    """Titlul spart la ' / ' sau ' | ', fără zgomot. Programele de scurtmetraje cu ' + ' nu se sparg."""
+    t_no_tail = EVENT_TAIL.sub("", title or "").strip()
+    if re.search(r"\s\+\s", t_no_tail):
         return []
     out = []
-    for p in re.split(r"\s+[/|]\s+", title):
-        p = re.sub(r"\s+", " ", NOISE.sub(" ", p)).strip()
+    for raw in re.split(r"\s+[/|]\s+", t_no_tail):
+        p = clean_part(raw)
         if p and p not in out:
             out.append(p)
     return out
 
 
 def groups(titles):
-    """Unește titlurile care au măcar o parte în comun (ex. 'MINOTAURE / MINOTAUR' cu 'Minotaur')."""
+    """Unește titlurile care au măcar o parte curățată în comun (ex. 'MINOTAURE / MINOTAUR' cu 'Minotaur')."""
     parent = {t: t for t in titles}
 
     def find(x):
@@ -100,7 +158,10 @@ def groups(titles):
 
     seen = {}
     for t in titles:
-        for a in {norm(p) for p in parts(t)} | {norm(t)}:
+        keys = {norm(p) for p in parts(t)} | {norm(clean_part(t))} | {norm(t)}
+        for a in keys:
+            if not a:
+                continue
             if a in seen:
                 parent[find(t)] = find(seen[a])
             else:
@@ -109,28 +170,6 @@ def groups(titles):
     for t in titles:
         out.setdefault(find(t), []).append(t)
     return list(out.values())
-
-
-def pick(results, qn):
-    exact, fuzzy = [], []
-    for r in results[:8]:
-        names = [n for n in (norm(r.get("title")), norm(r.get("original_title"))) if n]
-        if not names:
-            continue
-        rd = (r.get("release_date") or "")[:4]
-        yr = int(rd) if rd.isdigit() else 0
-        if qn in names:
-            exact.append((yr >= YEAR - 2, r.get("popularity", 0), r))
-        elif max(SequenceMatcher(None, qn, n).ratio() for n in names) >= 0.92 and yr >= YEAR - 2:
-            fuzzy.append((True, r.get("popularity", 0), r))
-    for grp, kind in ((exact, "exact"), (fuzzy, "aproximativ")):
-        if grp:
-            grp.sort(key=lambda x: (x[0], x[1]), reverse=True)
-            return grp[0][2]["id"], kind
-    return None, None
-
-
-LATIN = re.compile(r"^[A-Za-z\u00C0-\u024F .'’\-]+$")
 
 
 def latin_name(name, pid):
@@ -145,28 +184,61 @@ def latin_name(name, pid):
     return name
 
 
-def details(mid):
-    d = api(f"/movie/{mid}", language="ro-RO", append_to_response="credits,external_ids")
+def details(mid, prev=None):
+    d = api(f"/movie/{mid}", language="ro-RO", append_to_response="credits,external_ids,alternative_titles,translations")
     cr = d.get("credits") or {}
     crew = cr.get("crew") or []
-    return {
-        "title": d.get("title") or d.get("original_title"),
+
+    alt_titles = []
+    for t in (d.get("alternative_titles") or {}).get("titles") or []:
+        iso = (t.get("iso_3166_1") or "").upper()
+        val = (t.get("title") or "").strip()
+        if val and iso in {"RO", "US", "GB", "FR", "DE", "IT", "ES", "MD", ""} and val not in alt_titles:
+            alt_titles.append(val)
+
+    en_title, en_overview = None, ""
+    ro_overview = (d.get("overview") or "").strip()
+    for tr in (d.get("translations") or {}).get("translations") or []:
+        lang = (tr.get("iso_639_1") or "").lower()
+        td = tr.get("data") or {}
+        if lang == "en":
+            if td.get("title") and not en_title:
+                en_title = td["title"].strip()
+            if td.get("overview") and not en_overview:
+                en_overview = td["overview"].strip()
+        elif lang == "ro":
+            if td.get("title") and td["title"].strip() not in alt_titles:
+                alt_titles.append(td["title"].strip())
+            if td.get("overview") and not ro_overview:
+                ro_overview = td["overview"].strip()
+
+    if en_title and en_title not in alt_titles:
+        alt_titles.append(en_title)
+
+    out = {
+        "title": d.get("title") or en_title or d.get("original_title"),
         "original_title": d.get("original_title"),
+        "en_title": en_title,
+        "alt_titles": alt_titles[:20],
         "orig_lang": d.get("original_language"),
         "year": (d.get("release_date") or "")[:4] or None,
         "poster": IMG + d["poster_path"] if d.get("poster_path") else None,
         "directors": [latin_name(c["name"], c.get("id")) for c in crew if c.get("job") == "Director"][:3],
         "cast": [latin_name(c["name"], c.get("id")) for c in (cr.get("cast") or [])[:6]],
-        "v": 2,
-        "overview": (d.get("overview") or "")[:600],
+        "v": 3,
+        "overview": ro_overview[:600],
+        "overview_en": en_overview[:600],
         "imdb_id": (d.get("external_ids") or {}).get("imdb_id") or None,
         "runtime": d.get("runtime") or None,
         "fetched": now(),
     }
-
-
-STOP = set("aceasta acesta acest filmul filmului pentru care sunt este intr intre dintre dupa despre prin catre fiind "
-           "viata poveste their about which with from film story after before between".split())
+    # Păstrează nota Letterboxd deja salvată în cache la reîmprospătarea detaliilor
+    if isinstance(prev, dict):
+        if "lb" in prev:
+            out["lb"] = prev["lb"]
+        if "lb_ts" in prev:
+            out["lb_ts"] = prev["lb_ts"]
+    return out
 
 
 def toks(text):
@@ -174,7 +246,10 @@ def toks(text):
 
 
 def search(q, year, cache):
-    key = f"{norm(q)}|{year or ''}"
+    qn = norm(q)
+    if not qn:
+        return []
+    key = f"{qn}|{year or ''}"
     c = cache.setdefault("search", {}).get(key)
     if c and age_days(c.get("ts", "")) <= 3:
         return c["res"]
@@ -188,11 +263,19 @@ def search(q, year, cache):
     return res
 
 
-def page_text(url, cache):
-    m = re.search(r"/film/([a-z0-9-]+)", url or "")
-    if not m:
+def page_text(items, cache):
+    """Citește pagina Eventbook din prima proiecție care are link eventbook.ro/film/..."""
+    slug = None
+    for s in items:
+        u = s.get("url") or ""
+        if "eventbook.ro" not in u:
+            continue
+        m = re.search(r"/film/([a-z0-9-]+)", u)
+        if m:
+            slug = m.group(1)
+            break
+    if not slug:
         return ""
-    slug = m.group(1)
     c = cache.setdefault("pages", {}).get(slug)
     if c and age_days(c.get("ts", "")) <= 14:
         return c["text"]
@@ -200,123 +283,301 @@ def page_text(url, cache):
         req = urllib.request.Request(f"https://eventbook.ro/film/{slug}", headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=30) as r:
             raw = r.read().decode("utf-8", "replace")
-        txt = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"(?s)<(script|style).*?</\1>", " ", raw)))[:10000]
+        cleaned = re.sub(r"(?is)<(script|style).*?</\1>", " ", raw)
+        cleaned = htmllib.unescape(re.sub(r"<[^>]+>", " ", cleaned))
+        txt = re.sub(r"\s+", " ", cleaned)[:10000]
         cache["pages"][slug] = {"text": txt, "ts": now()}
-        time.sleep(1)
+        time.sleep(0.8)
         return txt
     except Exception:
         return ""
 
 
-def score(kind, yr, d, ev_norm, et, newish, hy=(), hr=()):
-    sc, why = (3.0 if kind == "exact" else 1.0), []
-    if any(f" {norm(n)} " in ev_norm for n in d.get("directors", []) if norm(n)):
-        sc += 4
-        why.append("regia apare în descriere")
-    cast = [n for n in d.get("cast", []) if norm(n) and f" {norm(n)} " in ev_norm]
-    if cast:
-        sc += min(2, len(cast))
-        why.append("distribuția apare în descriere")
-    ot = toks(d.get("overview") or "")
+def name_in_text(name, ev_norm, ev_tokens):
+    """Potrivește numele complet chiar și când ordinea cuvintelor e inversată (ex. Park Chan-wook vs Chan-wook Park)."""
+    nn = norm(name)
+    if not nn:
+        return False
+    if f" {nn} " in ev_norm:
+        return True
+    parts_n = [p for p in nn.split() if len(p) >= 2]
+    if len(parts_n) >= 2 and all(p in ev_tokens for p in parts_n):
+        return True
+    return False
+
+
+def title_match_score(movie, cinema_qns, cnc_orig_qns, cnc_ro_qns):
+    """Compară titlurile (din cinema + CNC) cu toate variantele din TMDB (RO, EN, original, alternative)."""
+    m_titles = [
+        norm(x) for x in (
+            [movie.get("title"), movie.get("original_title"), movie.get("en_title")]
+            + (movie.get("alt_titles") or [])
+        ) if norm(x)
+    ]
+    if not m_titles:
+        return 0.0, None
+
+    if any(q in m_titles for q in cnc_orig_qns):
+        return 4.5, "titlu original CNC exact"
+    if any(q in m_titles for q in cinema_qns + cnc_ro_qns):
+        return 3.5, "titlu exact"
+    all_qns = cnc_orig_qns + cinema_qns + cnc_ro_qns
+    if any(len(q) >= 28 and any(mt.startswith(q) or q.startswith(mt) for mt in m_titles if len(mt) >= 20) for q in all_qns):
+        return 3.0, "titlu prefix"
+    best_r = max((SequenceMatcher(None, q, mt).ratio() for q in all_qns for mt in m_titles), default=0.0)
+    if best_r >= 0.90:
+        return 2.5, f"titlu ~{int(best_r * 100)}%"
+    if best_r >= 0.80:
+        return 1.2, f"titlu ~{int(best_r * 100)}%"
+    return -1.5, "titlu diferit"
+
+
+def score(movie, cinema_qns, cnc_orig_qns, cnc_ro_qns, ev_norm, ev_tokens, et,
+          hy, hr, explicit_years, cert_year, newish, allow_old):
+    sc, why = title_match_score(movie, cinema_qns, cnc_orig_qns, cnc_ro_qns)
+    reasons = [why] if why else []
+
+    # 1. Regizor (din Cine-max + descriere/pagină Eventbook)
+    dir_hit = any(name_in_text(n, ev_norm, ev_tokens) for n in movie.get("directors") or [])
+    if dir_hit:
+        sc += 5.0
+        reasons.append("regia coincide")
+
+    # 2. Distribuție
+    cast_hits = [n for n in movie.get("cast") or [] if name_in_text(n, ev_norm, ev_tokens)]
+    if cast_hits:
+        sc += min(2.5, 1.0 * len(cast_hits))
+        reasons.append(f"actori ({len(cast_hits)})")
+
+    # 3. Sinopsis (RO + fallback EN)
+    ot = toks(movie.get("overview") or "") | toks(movie.get("overview_en") or "")
     if ot and et:
         common = ot & et
-        sc += 4 * len(common) / min(len(ot), len(et))
         if common:
-            why.append(f"sinopsis: {len(common)} cuvinte comune")
-        elif len(et) >= 8 and "regia apare în descriere" not in why and not cast:
+            sc += min(4.0, 4.0 * len(common) / min(len(ot), len(et)))
+            reasons.append(f"sinopsis ({len(common)} cuv.)")
+        elif len(et) >= 10 and not dir_hit and not cast_hits:
+            sc -= 1.0
+            reasons.append("sinopsis fără legătură")
+
+    # 4. An (tolerant la decalajul festival -> lansare RO de 1-2 ani)
+    yr = int(movie["year"]) if str(movie.get("year") or "").isdigit() else 0
+    year_conflict = False
+    if yr and explicit_years:
+        diff = min(abs(yr - y) for y in explicit_years)
+        if diff == 0:
+            sc += 4.0
+            reasons.append("an din titlu exact")
+        elif diff == 1:
+            sc += 1.5
+            reasons.append("an din titlu ±1")
+        else:
+            sc -= 5.0
+            year_conflict = True
+            reasons.append("an din titlu diferit")
+    elif yr and hy:
+        diffs = [h - yr for h in hy]  # pozitiv = TMDB mai vechi decât cinema (normal la filme de festival)
+        min_abs = min(abs(d) for d in diffs)
+        if min_abs == 0:
+            sc += 3.0
+            reasons.append("anul coincide")
+        elif min_abs == 1:
+            sc += 2.0
+            reasons.append("anul ±1")
+        elif any(d == 2 for d in diffs):
+            sc += 0.5
+            reasons.append("decalaj festival 2 ani")
+        elif min_abs >= 4 or any(d <= -2 for d in diffs):
+            sc -= 3.5
+            year_conflict = True
+            reasons.append("anul nu coincide")
+        else:
             sc -= 1.5
-            why.append("sinopsis fără legătură")
-    if yr and hy:  # anul și durata din Cinema City
-        if yr in hy:
+            reasons.append("anul diferă")
+    elif yr and cert_year:
+        if yr > cert_year + 1:
+            sc -= 3.5
+            year_conflict = True
+            reasons.append("mai nou decât certificatul CNC")
+        elif cert_year - 2 <= yr <= cert_year:
+            sc += 1.0
+            reasons.append("compatibil cu data CNC")
+
+    # 5. Durată (recompensă + penalizare dură la scurtmetraj vs lungmetraj)
+    rt = movie.get("runtime")
+    if rt and hr:
+        min_rdiff = min(abs(rt - h) for h in hr)
+        if min_rdiff <= 3:
             sc += 2.5
-            why.append("anul coincide")
-        elif min(abs(yr - h) for h in hy) >= 2:
-            sc -= 2
-            why.append("anul nu coincide")
-    rt = d.get("runtime")
-    if rt and hr and any(abs(rt - h) <= 4 for h in hr):
-        sc += 1.5
-        why.append("durata coincide")
-    if yr >= YEAR - 1:
-        sc += 1.5
-    elif yr == YEAR - 2:
-        sc += 0.5
-    if newish and yr and yr < YEAR - 1:
-        sc -= 4
-        why.append("proiecția pare film nou, candidatul e vechi")
-    return round(sc, 1), why
+            reasons.append("durata coincide")
+        elif min_rdiff <= 7:
+            sc += 1.0
+            reasons.append("durata apropiată")
+        elif min_rdiff >= 20:
+            sc -= 3.5
+            reasons.append(f"durată diferită ({rt} vs {hr[0]} min)")
+
+    # 6. Recență (doar când nu e Cinematecă / re-release / an vechi)
+    if yr and not allow_old and not explicit_years:
+        if yr >= YEAR - 1:
+            sc += 1.2
+        elif yr == YEAR - 2:
+            sc += 0.5
+        if newish and yr < YEAR - 2:
+            sc -= 3.5
+            reasons.append("film nou, candidat vechi")
+
+    return round(sc, 1), reasons, year_conflict, dir_hit
 
 
-def resolve(grp, items, cache):
-    qparts = []
+def resolve(grp, items, cache, cnc_reg):
+    cinema_parts = []
     for t in grp:
         for p in parts(t):
-            if p not in qparts:
-                qparts.append(p)
-    if not qparts:
-        return None, None, "program de scurtmetraje, nu caut"
+            if p not in cinema_parts:
+                cinema_parts.append(p)
+    if not cinema_parts:
+        return None, None, "program de scurtmetraje, nu caut", None
+
+    explicit_years = extract_years_from_titles(grp)
+    hy = sorted({int(s["year"]) for s in items if str(s.get("year") or "").isdigit()} | set(explicit_years))
+    hr = sorted({int(s["runtime"]) for s in items if str(s.get("runtime") or "").isdigit()})
+
+    # Cross-check CNC (titlu original, aka, an/durată din arta.html, anul certificatului)
+    cnc_info = cnc_reg.enrich(cinema_parts + list(grp), years=hy, runtimes=hr) if cnc_reg else None
+    if cnc_info:
+        if cnc_info.get("year") and cnc_info["year"] not in hy:
+            hy.append(cnc_info["year"])
+        if cnc_info.get("runtime") and cnc_info["runtime"] not in hr:
+            hr.append(cnc_info["runtime"])
+
+    cnc_orig = cnc_info["orig"] if cnc_info else []
+    cnc_ro = cnc_info["ro"] if cnc_info else []
+    cert_year = cnc_info["cert_year"] if cnc_info else None
+
+    cinema_qns = [norm(p) for p in cinema_parts if norm(p)]
+    cnc_orig_qns = [norm(p) for p in cnc_orig if norm(p)]
+    cnc_ro_qns = [norm(p) for p in cnc_ro if norm(p)]
+
+    newish = any(re.search(r"avanpremier|premier|preview", norm(s.get("note") or "")) for s in items)
+    allow_old = (
+        bool(explicit_years and min(explicit_years) < YEAR - 2)
+        or any(s.get("cinema") in {"eforie", "union"} for s in items)
+        or any("re-release" in norm(s.get("note") or "") for s in items)
+    )
+
+    search_years = [None]
+    for y in hy[:2]:
+        for cand_y in (y, y - 1):
+            if cand_y not in search_years:
+                search_years.append(cand_y)
+    if len(search_years) == 1 and (newish or cert_year in {YEAR, YEAR - 1}):
+        search_years.extend([YEAR, YEAR - 1])
+
+    # Ordine interogări: 1) titlu original CNC, 2) titluri cinema, 3) titlu RO CNC
+    ordered_queries = []
+    seen_q = set()
+    for q in cnc_orig + cinema_parts + cnc_ro:
+        cq = clean_part(q)
+        nq = norm(cq)
+        if cq and nq and nq not in seen_q:
+            seen_q.add(nq)
+            ordered_queries.append(cq)
+
     cands = {}
 
-    def collect(qlist):
-        qns = [norm(p) for p in qlist]
-        for q in qlist:
-            for yr in (None, YEAR, YEAR - 1):
-                for r in search(q, yr, cache):
-                    names = [n for n in (norm(r.get("title")), norm(r.get("original_title"))) if n]
-                    if not names:
+    def collect(qlist, base_prio=0):
+        for q_idx, q in enumerate(qlist):
+            for y_idx, yr in enumerate(search_years):
+                if y_idx > 1 and cands:
+                    continue
+                for rank_idx, r in enumerate(search(q, yr, cache)):
+                    mid = r["id"]
+                    r_names = [norm(r.get("title")), norm(r.get("original_title"))]
+                    exact_hit = norm(q) in r_names
+                    if not exact_hit and rank_idx >= 4:
                         continue
-                    if any(qn in names or (len(qn) >= 38 and any(n.startswith(qn) for n in names)) for qn in qns):
-                        kind = "exact"
-                    elif max(SequenceMatcher(None, qn, n).ratio() for qn in qns for n in names) >= 0.92:
-                        kind = "aproximativ"
-                    else:
-                        continue
-                    cands.setdefault(r["id"], (kind, r))
+                    rd = (r.get("release_date") or "")[:4]
+                    ry = int(rd) if rd.isdigit() else 0
+                    year_close = bool(ry and hy and min(abs(ry - h) for h in hy) <= 2)
+                    prio = (
+                        1 if exact_hit else 0,
+                        1 if year_close else 0,
+                        -base_prio,
+                        -q_idx,
+                        -rank_idx,
+                        r.get("popularity") or 0,
+                    )
+                    if mid not in cands or prio > cands[mid][0]:
+                        cands[mid] = (prio, r)
 
-    collect(qparts)
-    need_ev = False
-    if not cands and not re.search(r"\b(party|club|atelier|workshop|concert|lectur\w*|reading|seara|serata|dezbatere|discutie)\b", norm(" ".join(grp))):
+    collect(ordered_queries, base_prio=0)
+
+    # Fallback după ':' sau ' - ' (pentru titluri cu subtitlu adăugat local)
+    need_strong_ev = False
+    if not cands and not NON_MOVIE_EVENT.search(norm(" ".join(grp))):
         fb = []
-        for t0 in grp:
-            for p in re.split(r":\s+", t0):
-                p = p.strip()
-                if len(p) >= 4 and p not in fb and p not in qparts and ":" in t0:
-                    fb.append(p)
+        for t0 in cinema_parts + cnc_orig:
+            for seg in re.split(r":\s+|\s+[-–—]\s+", t0):
+                seg = clean_part(seg)
+                ns = norm(seg)
+                if len(seg) >= 4 and ns and ns not in seen_q:
+                    seen_q.add(ns)
+                    fb.append(seg)
         if fb:
-            collect(fb)
-            need_ev = bool(cands)
+            collect(fb, base_prio=1)
+            need_strong_ev = bool(cands)
+
     if not cands:
-        return None, None, "niciun candidat cu titlu potrivit"
-    ev = " ".join(list(grp) + [s.get("note") or "" for s in items] + [s.get("desc") or "" for s in items]
-                  + [page_text(next((s["url"] for s in items if s.get("url")), ""), cache)])
-    ev_norm, et = f" {norm(ev)} ", toks(ev)
-    hy = [int(s["year"]) for s in items if str(s.get("year") or "").isdigit()]
-    hr = [int(s["runtime"]) for s in items if str(s.get("runtime") or "").isdigit()]
-    newish = any(re.search(r"avanpremier|premier|preview", norm(s.get("note") or "")) for s in items)
+        return None, None, "niciun candidat TMDB", cnc_info
+
+    # Dovezi din toate sursele (inclusiv regizori din Cine-max + pagina Eventbook)
+    dir_texts = [" ".join(s.get("directors") or []) for s in items]
+    ev = " ".join(
+        list(grp)
+        + [s.get("note") or "" for s in items]
+        + [s.get("desc") or "" for s in items]
+        + dir_texts
+        + [page_text(items, cache)]
+    )
+    ev_norm = f" {norm(ev)} "
+    ev_tokens = set(ev_norm.split())
+    et = toks(ev)
+
+    movies_cache = cache.setdefault("movies", {})
     ranked = []
-    for mid, (kind, r) in sorted(cands.items(), key=lambda kv: (kv[1][0] == "exact", kv[1][1].get("popularity") or 0), reverse=True)[:6]:
-        m = cache["movies"].get(str(mid))
-        if not m or m.get("v", 0) < 2 or age_days(m.get("fetched", "")) > 14:
-            m = cache["movies"][str(mid)] = details(mid)
+    top_mids = sorted(cands.items(), key=lambda kv: kv[1][0], reverse=True)[:8]
+    for mid, _ in top_mids:
+        m = movies_cache.get(str(mid))
+        if not m or m.get("v", 0) < 3 or age_days(m.get("fetched", "")) > 14:
+            m = movies_cache[str(mid)] = details(mid, prev=m)
             time.sleep(0.12)
-        rd = (r.get("release_date") or "")[:4]
-        sc, why = score(kind, int(rd) if rd.isdigit() else 0, m, ev_norm, et, newish, hy, hr)
-        ranked.append((sc, mid, kind, m, why))
+        sc, reasons, year_conflict, dir_hit = score(
+            m, cinema_qns, cnc_orig_qns, cnc_ro_qns, ev_norm, ev_tokens, et,
+            hy, hr, explicit_years, cert_year, newish, allow_old,
+        )
+        ranked.append((sc, mid, m, reasons, year_conflict, dir_hit))
+
     ranked.sort(key=lambda x: x[0], reverse=True)
-    best = ranked[0]
+    best_sc, best_mid, best_m, best_why, year_conflict, dir_hit = ranked[0]
     second = ranked[1] if len(ranked) > 1 else None
-    info = f"scor {best[0]}: {', '.join(best[4]) or 'doar titlul'}"
+
+    cnc_tag = f" [CNC:{cnc_info['orig'][0]!r}]" if cnc_info and cnc_info.get("orig") else ""
+    info = f"scor {best_sc}{cnc_tag}: {', '.join(best_why) or 'doar căutare'}"
     if second:
-        info += f" | al doilea: #{second[1]} {second[3]['title']!r} ({second[3]['year']}) scor {second[0]}"
-    if "anul nu coincide" in best[4] and "regia apare în descriere" not in best[4]:
-        return None, None, f"RESPINS (anul nu coincide) #{best[1]} {best[3]['title']!r} ({best[3]['year']}); {info}"
-    if need_ev and best[0] < 5:
-        return None, None, f"RESPINS (căutat după ':', dovezi insuficiente) #{best[1]} {best[3]['title']!r} ({best[3]['year']}); {info}"
-    if best[0] < 3:
-        return None, None, f"RESPINS #{best[1]} {best[3]['title']!r} ({best[3]['year']}); {info}"
-    if second and best[0] - second[0] < 1.0 and best[0] < 5:
-        return None, None, f"AMBIGUU #{best[1]} vs #{second[1]}; {info}"
-    return best[1], best[2], info
+        info += f" | al doilea: #{second[1]} {second[2]['title']!r} ({second[2]['year']}) scor {second[0]}"
+
+    if year_conflict and not dir_hit:
+        return None, None, f"RESPINS (anul nu coincide) #{best_mid} {best_m['title']!r} ({best_m['year']}); {info}", cnc_info
+    if need_strong_ev and best_sc < 5.0:
+        return None, None, f"RESPINS (căutat după ':', dovezi insuficiente) #{best_mid}; {info}", cnc_info
+    if best_sc < 3.5:
+        return None, None, f"RESPINS #{best_mid} {best_m['title']!r} ({best_m['year']}); {info}", cnc_info
+    if second and (best_sc - second[0]) < 1.0 and best_sc < 6.0:
+        return None, None, f"AMBIGUU #{best_mid} vs #{second[1]}; {info}", cnc_info
+
+    kind = "cnc+tmdb" if (cnc_info and any("CNC" in r for r in best_why)) else "tmdb"
+    return best_mid, kind, info, cnc_info
 
 
 def imdb_ratings(ids):
@@ -345,12 +606,21 @@ def main():
     data = load(DATA, None)
     if not data:
         raise SystemExit("Lipsește docs/data/screenings.json — rulează întâi scrape.py")
-    cache = load(CACHE, {"queries": {}, "movies": {}})
+    cache = load(CACHE, {"search": {}, "pages": {}, "movies": {}})
+    cache.setdefault("search", {})
+    cache.setdefault("pages", {})
+    cache.setdefault("movies", {})
     over = {norm(k): v for k, v in load(OVERRIDES, {}).items()}
+
+    cnc_reg = None
+    try:
+        cnc_reg = cnc.load()
+    except Exception as e:
+        print("ATENTIE: nu am putut încărca registrul CNC:", repr(e))
 
     use_tmdb = bool(TOKEN)
     if not TOKEN:
-        print("ATENTIE: TMDB_TOKEN lipsește; filmele rămân cu datele din Eventbook.")
+        print("ATENTIE: TMDB_TOKEN lipsește; filmele rămân cu datele din scrapere.")
     else:
         try:
             api("/configuration")
@@ -381,35 +651,65 @@ def main():
                     work.append((g, part, y))
         else:
             work.append((g, its, ""))
+
     for grp, items, tag in work:
-        mid, kind, why = None, None, ""
+        mid, kind, why, cnc_info = None, None, "", None
         for t in grp:
-            if norm(t) in over:
-                mid, kind, why = (over[norm(t)] or None), "manual", ""
+            nt = norm(t)
+            if nt in over:
+                mid, kind, why = (over[nt] or None), "manual", "override manual"
                 break
-        if use_tmdb and not mid and not any(norm(t) in over for t in grp):
+        if use_tmdb and mid is None and kind != "manual":
             try:
-                mid, kind, why = resolve(grp, items, cache)
+                mid, kind, why, cnc_info = resolve(grp, items, cache, cnc_reg)
             except Exception as e:
                 errors += 1
                 why = "EROARE TMDB " + repr(e)
+        elif not use_tmdb and cnc_reg:
+            hy = [int(s["year"]) for s in items if str(s.get("year") or "").isdigit()]
+            hr = [int(s["runtime"]) for s in items if str(s.get("runtime") or "").isdigit()]
+            cnc_info = cnc_reg.enrich(list(grp), years=hy, runtimes=hr)
+
         movie = None
         if mid:
-            movie = cache["movies"].get(str(mid))
-            if use_tmdb and (not movie or movie.get("v", 0) < 2 or age_days(movie.get("fetched", "")) > 14):
+            prev_m = cache["movies"].get(str(mid))
+            if use_tmdb and (not prev_m or prev_m.get("v", 0) < 3 or age_days(prev_m.get("fetched", "")) > 14):
                 try:
-                    movie = cache["movies"][str(mid)] = details(mid)
+                    movie = cache["movies"][str(mid)] = details(mid, prev=prev_m)
+                    time.sleep(0.12)
                 except Exception as e:
                     errors += 1
                     print("  EROARE TMDB la detalii:", mid, repr(e))
+                    movie = prev_m
+            else:
+                movie = prev_m
+
+        # Completează clasificarea de vârstă din CNC dacă încă lipsește
+        if cnc_info and cnc_info.get("age"):
+            for s in items:
+                if not s.get("age"):
+                    s["age"] = cnc_info["age"]
+
         poster_eb = next((s["poster"] for s in items if s.get("poster")), None)
+        dirs_scr = next((s["directors"] for s in items if s.get("directors")), [])
+        rt_scr = next((s["runtime"] for s in items if s.get("runtime")), None)
+        yr_scr = next((str(s["year"]) for s in items if s.get("year")), None)
         label = " | ".join(grp)
+
         if movie:
             key = f"tmdb:{mid}"
-            films.setdefault(key, {"tmdb_id": mid, "title": movie["title"], "original_title": movie["original_title"],
-                                   "year": movie["year"], "orig_lang": movie.get("orig_lang"), "poster": movie["poster"] or poster_eb,
-                                   "directors": movie["directors"], "imdb_id": movie["imdb_id"],
-                                   "runtime": movie["runtime"], "source": "tmdb"})
+            films.setdefault(key, {
+                "tmdb_id": mid,
+                "title": movie["title"],
+                "original_title": movie["original_title"],
+                "year": movie["year"],
+                "orig_lang": movie.get("orig_lang"),
+                "poster": movie["poster"] or poster_eb,
+                "directors": movie["directors"] or dirs_scr,
+                "imdb_id": movie["imdb_id"],
+                "runtime": movie["runtime"] or rt_scr,
+                "source": "tmdb",
+            })
             print(f"  {kind:12} {label!r} -> #{mid} {movie['title']!r} ({movie['year']}) regia: {', '.join(movie['directors']) or '-'}  [{why}]")
         else:
             key = "t:" + norm(sorted(grp, key=lambda t: ("/" in t, len(t)))[0]) + (f"|{tag}" if tag else "")
@@ -420,14 +720,26 @@ def main():
             else:
                 p = parts(grp[0])
                 title, other = (p[-1], p[:-1]) if p else (grp[0], [])
-            films.setdefault(key, {"tmdb_id": None, "title": title, "original_title": other[0] if other else None,
-                                   "year": None, "orig_lang": None, "poster": poster_eb, "directors": [], "imdb_id": None,
-                                   "runtime": None, "source": "eventbook"})
+            orig_fb = (cnc_info["orig"][0] if cnc_info and cnc_info.get("orig") else (other[0] if other else None))
+            year_fb = (str(cnc_info["year"]) if cnc_info and cnc_info.get("year") else yr_scr)
+            rt_fb = (cnc_info["runtime"] if cnc_info and cnc_info.get("runtime") else rt_scr)
+            films.setdefault(key, {
+                "tmdb_id": None,
+                "title": title,
+                "original_title": orig_fb,
+                "year": year_fb,
+                "orig_lang": None,
+                "poster": poster_eb,
+                "directors": dirs_scr,
+                "imdb_id": None,
+                "runtime": rt_fb,
+                "source": "eventbook",
+            })
             print(f"  NEPOTRIVIT   {label!r}   [{why}]   cheie overrides.json: {norm(grp[0])!r}")
         for s in items:
             s["film"] = key
 
-    # note IMDb (datasets) și, opțional, Letterboxd
+    # Note IMDb (datasets) și, opțional, Letterboxd
     ids = {f["imdb_id"] for f in films.values() if f.get("imdb_id")}
     if ids:
         try:
