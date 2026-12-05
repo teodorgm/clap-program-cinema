@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T06:09:58+00:00",
+ "generated": "2026-12-05T10:05:09+00:00",
  "cinemas": {
   "elvire": {
    "name": "Elvire Popesco",
@@ -79,8 +79,8 @@
    "name": "Elvire Popesco",
    "ok": true,
    "stale": false,
-   "count": 48,
-   "updated": "2026-12-05T06:09:58+00:00",
+   "count": 47,
+   "updated": "2026-12-05T10:05:09+00:00",
    "error": null
   },
   "union": {
@@ -88,7 +88,7 @@
    "ok": true,
    "stale": false,
    "count": 17,
-   "updated": "2026-12-05T06:09:58+00:00",
+   "updated": "2026-12-05T10:05:09+00:00",
    "error": null
   },
   "apollo111": {
@@ -96,7 +96,7 @@
    "ok": true,
    "stale": false,
    "count": 12,
-   "updated": "2026-12-05T06:09:58+00:00",
+   "updated": "2026-12-05T10:05:09+00:00",
    "error": null
   },
   "eforie": {
@@ -104,7 +104,7 @@
    "ok": true,
    "stale": false,
    "count": 20,
-   "updated": "2026-12-05T06:09:58+00:00",
+   "updated": "2026-12-05T10:05:09+00:00",
    "error": null
   },
   "muzeu": {
@@ -112,39 +112,39 @@
    "ok": true,
    "stale": false,
    "count": 25,
-   "updated": "2026-12-05T06:09:58+00:00",
+   "updated": "2026-12-05T10:05:09+00:00",
    "error": null
   },
   "cc1806": {
    "name": "Cinema City AFI Cotroceni",
    "ok": true,
    "stale": false,
-   "count": 569,
-   "updated": "2026-12-05T06:09:58+00:00",
+   "count": 563,
+   "updated": "2026-12-05T10:05:09+00:00",
    "error": null
   },
   "cc1818": {
    "name": "Cinema City Mega Mall",
    "ok": true,
    "stale": false,
-   "count": 458,
-   "updated": "2026-12-05T06:09:58+00:00",
+   "count": 454,
+   "updated": "2026-12-05T10:05:09+00:00",
    "error": null
   },
   "cc1824": {
    "name": "Cinema City Park Lake",
    "ok": true,
    "stale": false,
-   "count": 448,
-   "updated": "2026-12-05T06:09:58+00:00",
+   "count": 445,
+   "updated": "2026-12-05T10:05:09+00:00",
    "error": null
   },
   "cc1807": {
    "name": "Cinema City Sun Plaza",
    "ok": true,
    "stale": false,
-   "count": 471,
-   "updated": "2026-12-05T06:09:58+00:00",
+   "count": 463,
+   "updated": "2026-12-05T10:05:09+00:00",
    "error": null
   },
   "cinemax": {
@@ -152,170 +152,13 @@
    "ok": true,
    "stale": false,
    "count": 266,
-   "updated": "2026-12-05T06:09:58+00:00",
+   "updated": "2026-12-05T10:05:09+00:00",
    "error": null
   }
  },
  "screenings": [
   {
-   "id": "elvire-2026-12-05-10:00-bilete-hexe-regatul-magiei-film-pentru-publicul-tanar",
-   "cinema": "elvire",
-   "date": "2026-12-05",
-   "time": "10:00",
-   "title": "HEXE: REGATUL MAGIEI",
-   "age": "12+",
-   "note": null,
-   "audio": [],
-   "subs": [
-    "DUB"
-   ],
-   "prices": {
-    "family": 35,
-    "student": 16,
-    "pensioner": 16,
-    "child": 11,
-    "adult": 27
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://eventbook.ro/film/bilete-hexe-regatul-magiei-film-pentru-publicul-tanar?hall=cinema-elvire-popesco",
-   "poster": "https://storage.googleapis.com/eventbook-files/images/event/2026/11/bilete-hexe-regatul-magiei-film-pentru-publicul-tanar-qu2.webp",
-   "film": "tmdb:1538497"
-  },
-  {
-   "id": "cc1806-693206",
-   "cinema": "cc1806",
-   "date": "2026-12-05",
-   "time": "11:00",
-   "title": "Proiectie Teatru Copii Capra cu trei iezi",
-   "age": null,
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/693206?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/693206?lang=ro",
-   "hall": "15",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/3733O2R.jpg",
-   "year": null,
-   "runtime": 50,
-   "film": "t:proiectie teatru copii capra cu trei iezi"
-  },
-  {
-   "id": "cc1806-764684",
-   "cinema": "cc1806",
-   "date": "2026-12-05",
-   "time": "11:00",
-   "title": "Hexe: Regatul magiei",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "3D",
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/764684?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/764684?lang=ro",
-   "hall": "8",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8297D2R.jpg",
-   "year": "2026",
-   "runtime": 112,
-   "film": "tmdb:1538497"
-  },
-  {
-   "id": "cc1807-764157",
-   "cinema": "cc1807",
-   "date": "2026-12-05",
-   "time": "11:00",
-   "title": "Hexe: Regatul magiei",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "3D"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/764157?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/764157?lang=ro",
-   "hall": "2",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8297D2R.jpg",
-   "year": "2026",
-   "runtime": 112,
-   "film": "tmdb:1538497"
-  },
-  {
-   "id": "cc1818-763127",
-   "cinema": "cc1818",
-   "date": "2026-12-05",
-   "time": "11:00",
-   "title": "Hexe: Regatul magiei",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/763127?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/763127?lang=ro",
-   "hall": "3",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8297D2R.jpg",
-   "year": "2026",
-   "runtime": 112,
-   "film": "tmdb:1538497"
-  },
-  {
-   "id": "cc1818-766550",
-   "cinema": "cc1818",
-   "date": "2026-12-05",
-   "time": "11:00",
-   "title": "Vacanță all inclusive",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/766550?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/766550?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
-   "year": "2026",
-   "runtime": 85,
-   "film": "tmdb:1679416"
-  },
-  {
-   "id": "cinemax-102336",
+   "id": "cinemax-2026-12-05-1100-cotoi-cu-palarioi",
    "cinema": "cinemax",
    "date": "2026-12-05",
    "time": "11:00",
@@ -339,8 +182,8 @@
     "child": 25
    },
    "status": "ok",
-   "url": "https://tickets.cine-max.ro/cinema-veranda/102336",
-   "book": "https://tickets.cine-max.ro/cinema-veranda/102336",
+   "url": "https://www.cine-max.ro/filme/film/cotoi-cu-palarioi",
+   "book": null,
    "hall": null,
    "poster": "https://www.cine-max.ro/fileadmin/_processed_/3/2/csm_RO_CATHAT_VERT_MAIN_2764x4096_INTL_8edc5768ed.jpg",
    "year": null,
@@ -352,7 +195,7 @@
    "film": "tmdb:1117898"
   },
   {
-   "id": "cinemax-102114",
+   "id": "cinemax-2026-12-05-1100-mielul-shaun-aventuri-de-halloween",
    "cinema": "cinemax",
    "date": "2026-12-05",
    "time": "11:00",
@@ -374,8 +217,8 @@
     "child": 25
    },
    "status": "ok",
-   "url": "https://tickets.cine-max.ro/cinema-veranda/102114",
-   "book": "https://tickets.cine-max.ro/cinema-veranda/102114",
+   "url": "https://www.cine-max.ro/filme/film/mielul-shaun-aventuri-de-halloween",
+   "book": null,
    "hall": null,
    "poster": "https://www.cine-max.ro/fileadmin/_processed_/d/7/csm_shaun-the-sheep-the-beast-of-mossy-bottom_a8b78e60af.jpg",
    "year": null,
@@ -385,133 +228,6 @@
     "Matthew Walker"
    ],
    "film": "tmdb:1477104"
-  },
-  {
-   "id": "cc1824-764239",
-   "cinema": "cc1824",
-   "date": "2026-12-05",
-   "time": "11:10",
-   "title": "Micul mamut: Aventuri în Africa",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/764239?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/764239?lang=ro",
-   "hall": "4",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8424D2R.jpg",
-   "year": "2026",
-   "runtime": 73,
-   "film": "tmdb:1662293"
-  },
-  {
-   "id": "cc1807-766781",
-   "cinema": "cc1807",
-   "date": "2026-12-05",
-   "time": "11:15",
-   "title": "Lucy Lost",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/766781?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/766781?lang=ro",
-   "hall": "10",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8523S2R.jpg",
-   "year": "2026",
-   "runtime": 85,
-   "film": "tmdb:1217954"
-  },
-  {
-   "id": "cc1824-764089",
-   "cinema": "cc1824",
-   "date": "2026-12-05",
-   "time": "11:15",
-   "title": "Crăciun fără semnal: Misiunea lui Yoyo d",
-   "age": "AG",
-   "note": "Avanpremieră",
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/764089?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/764089?lang=ro",
-   "hall": "2",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7797D2R.jpg",
-   "year": "2025",
-   "runtime": 91,
-   "film": "t:craciun fara semnal misiunea lui yoyo d"
-  },
-  {
-   "id": "cc1807-766486",
-   "cinema": "cc1807",
-   "date": "2026-12-05",
-   "time": "11:20",
-   "title": "Băiat de milioane",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/766486?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/766486?lang=ro",
-   "hall": "9",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8334O2R.jpg",
-   "year": "2026",
-   "runtime": 100,
-   "film": "tmdb:1783294"
-  },
-  {
-   "id": "cc1818-765504",
-   "cinema": "cc1818",
-   "date": "2026-12-05",
-   "time": "11:20",
-   "title": "Jocurile foamei: Răsăritul în ziua extra",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/765504?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/765504?lang=ro",
-   "hall": "11",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7803S2R.jpg",
-   "year": "2026",
-   "runtime": 158,
-   "film": "tmdb:1300968"
   },
   {
    "id": "cinemax-102204",
@@ -546,221 +262,6 @@
     "Vasiliy Rovenskiy"
    ],
    "film": "tmdb:1264821"
-  },
-  {
-   "id": "cc1806-766426",
-   "cinema": "cc1806",
-   "date": "2026-12-05",
-   "time": "11:30",
-   "title": "Behemoth!",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/766426?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/766426?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8441S2R.jpg",
-   "year": "2026",
-   "runtime": 126,
-   "film": "tmdb:1452168"
-  },
-  {
-   "id": "cc1806-770354",
-   "cinema": "cc1806",
-   "date": "2026-12-05",
-   "time": "11:30",
-   "title": "Mia și școala de monștri",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770354?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770354?lang=ro",
-   "hall": "17",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8337D2R.jpg",
-   "year": "2026",
-   "runtime": 81,
-   "film": "tmdb:1572116"
-  },
-  {
-   "id": "cc1807-765292",
-   "cinema": "cc1807",
-   "date": "2026-12-05",
-   "time": "11:30",
-   "title": "Vacanță all inclusive",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/765292?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/765292?lang=ro",
-   "hall": "6",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
-   "year": "2026",
-   "runtime": 85,
-   "film": "tmdb:1679416"
-  },
-  {
-   "id": "cc1807-767464",
-   "cinema": "cc1807",
-   "date": "2026-12-05",
-   "time": "11:30",
-   "title": "Jocurile foamei: Răsăritul în ziua extra",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/767464?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/767464?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7803S2R.jpg",
-   "year": "2026",
-   "runtime": 158,
-   "film": "tmdb:1300968"
-  },
-  {
-   "id": "cc1818-763761",
-   "cinema": "cc1818",
-   "date": "2026-12-05",
-   "time": "11:30",
-   "title": "Cotoi cu pălărioi",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "3D",
-    "4DX"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/763761?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/763761?lang=ro",
-   "hall": "6",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7482S2R.jpg",
-   "year": "2026",
-   "runtime": 107,
-   "film": "tmdb:1117898"
-  },
-  {
-   "id": "cc1806-763812",
-   "cinema": "cc1806",
-   "date": "2026-12-05",
-   "time": "11:40",
-   "title": "Băiat de milioane",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/763812?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/763812?lang=ro",
-   "hall": "6",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8334O2R.jpg",
-   "year": "2026",
-   "runtime": 100,
-   "film": "tmdb:1783294"
-  },
-  {
-   "id": "cc1806-770443",
-   "cinema": "cc1806",
-   "date": "2026-12-05",
-   "time": "11:40",
-   "title": "Vacanță all inclusive",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770443?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/770443?lang=ro",
-   "hall": "18",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
-   "year": "2026",
-   "runtime": 85,
-   "film": "tmdb:1679416"
-  },
-  {
-   "id": "cc1807-763857",
-   "cinema": "cc1807",
-   "date": "2026-12-05",
-   "time": "11:40",
-   "title": "Micul mamut: Aventuri în Africa",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/763857?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/763857?lang=ro",
-   "hall": "1",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8424D2R.jpg",
-   "year": "2026",
-   "runtime": 73,
-   "film": "tmdb:1662293"
   },
   {
    "id": "cinemax-102144",
@@ -798,33 +299,6 @@
    "film": "tmdb:1538497"
   },
   {
-   "id": "cc1824-764314",
-   "cinema": "cc1824",
-   "date": "2026-12-05",
-   "time": "11:45",
-   "title": "Cotoi cu pălărioi",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "3D"
-   ],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/764314?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/764314?lang=ro",
-   "hall": "11",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7482S2R.jpg",
-   "year": "2026",
-   "runtime": 107,
-   "film": "tmdb:1117898"
-  },
-  {
    "id": "cc1806-764451",
    "cinema": "cc1806",
    "date": "2026-12-05",
@@ -850,58 +324,6 @@
    "year": "2026",
    "runtime": 73,
    "film": "tmdb:1662293"
-  },
-  {
-   "id": "cc1807-765050",
-   "cinema": "cc1807",
-   "date": "2026-12-05",
-   "time": "11:50",
-   "title": "George Michael: The Faith Tour",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/765050?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/765050?lang=ro",
-   "hall": "5",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8520S2R.jpg",
-   "year": "2026",
-   "runtime": 113,
-   "film": "tmdb:1649403"
-  },
-  {
-   "id": "cc1807-767655",
-   "cinema": "cc1807",
-   "date": "2026-12-05",
-   "time": "11:50",
-   "title": "Cotoi cu pălărioi",
-   "age": "AP-12",
-   "note": null,
-   "audio": [],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": true,
-   "tech": [],
-   "prices": {},
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/767655?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/767655?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7482S2R.jpg",
-   "year": "2026",
-   "runtime": 107,
-   "film": "tmdb:1117898"
   },
   {
    "id": "cc1806-762187",
@@ -65270,7 +64692,7 @@
    "runtime": 76,
    "source": "tmdb",
    "imdb_rating": 7.9,
-   "imdb_votes": 276,
+   "imdb_votes": 279,
    "lb_rating": 4.09
   },
   "tmdb:43471": {
@@ -65289,7 +64711,7 @@
    "runtime": 128,
    "source": "tmdb",
    "imdb_rating": 7.0,
-   "imdb_votes": 2883,
+   "imdb_votes": 2884,
    "lb_rating": 3.21
   },
   "tmdb:1707785": {
@@ -65389,7 +64811,7 @@
    "runtime": 127,
    "source": "tmdb",
    "imdb_rating": 7.1,
-   "imdb_votes": 786,
+   "imdb_votes": 1155,
    "lb_rating": 3.52
   },
   "tmdb:1514026": {
@@ -65408,7 +64830,7 @@
    "runtime": 96,
    "source": "tmdb",
    "imdb_rating": 6.6,
-   "imdb_votes": 28358,
+   "imdb_votes": 28533,
    "lb_rating": 3.07
   },
   "tmdb:1783294": {
@@ -65446,7 +64868,7 @@
    "runtime": 116,
    "source": "tmdb",
    "imdb_rating": 7.1,
-   "imdb_votes": 2770,
+   "imdb_votes": 2775,
    "lb_rating": 3.67
   },
   "tmdb:6793": {
@@ -65484,7 +64906,7 @@
    "runtime": 152,
    "source": "tmdb",
    "imdb_rating": 9.1,
-   "imdb_votes": 3256314,
+   "imdb_votes": 3256587,
    "lb_rating": 4.5
   },
   "tmdb:1585239": {
@@ -65503,7 +64925,7 @@
    "runtime": 122,
    "source": "tmdb",
    "imdb_rating": 8.1,
-   "imdb_votes": 5413,
+   "imdb_votes": 5571,
    "lb_rating": 4.43
   },
   "t:craciun fara semnal misiunea lui yoyo": {
@@ -65549,7 +64971,7 @@
    "runtime": 92,
    "source": "tmdb",
    "imdb_rating": 5.6,
-   "imdb_votes": 4158,
+   "imdb_votes": 4171,
    "lb_rating": 2.6
   },
   "tmdb:1117898": {
@@ -65569,7 +64991,7 @@
    "runtime": 108,
    "source": "tmdb",
    "imdb_rating": 6.5,
-   "imdb_votes": 2603,
+   "imdb_votes": 2632,
    "lb_rating": 3.06
   },
   "tmdb:1204680": {
@@ -65588,7 +65010,7 @@
    "runtime": 103,
    "source": "tmdb",
    "imdb_rating": 7.3,
-   "imdb_votes": 54922,
+   "imdb_votes": 55083,
    "lb_rating": 3.8
   },
   "tmdb:1245119": {
@@ -65607,7 +65029,7 @@
    "runtime": 145,
    "source": "tmdb",
    "imdb_rating": 8.3,
-   "imdb_votes": 5607,
+   "imdb_votes": 5614,
    "lb_rating": 3.59
   },
   "tmdb:1088548": {
@@ -65626,7 +65048,7 @@
    "runtime": 111,
    "source": "tmdb",
    "imdb_rating": 6.3,
-   "imdb_votes": 6432,
+   "imdb_votes": 6451,
    "lb_rating": 3.14
   },
   "tmdb:1078446": {
@@ -65645,7 +65067,7 @@
    "runtime": 110,
    "source": "tmdb",
    "imdb_rating": 6.2,
-   "imdb_votes": 167,
+   "imdb_votes": 536,
    "lb_rating": 2.83
   },
   "t:craciun fara semnal misiunea lui yoyo d": {
@@ -65676,7 +65098,7 @@
    "runtime": 122,
    "source": "tmdb",
    "imdb_rating": 6.5,
-   "imdb_votes": 6000,
+   "imdb_votes": 6040,
    "lb_rating": 3.06
   },
   "tmdb:1706702": {
@@ -65696,7 +65118,7 @@
    "runtime": 108,
    "source": "tmdb",
    "imdb_rating": 5.5,
-   "imdb_votes": 709,
+   "imdb_votes": 711,
    "lb_rating": 2.26
   },
   "t:dialog pe marginea cartii radu jude l heretique victor morozov dezbatere proiectie will success spoil rock hunter": {
@@ -65727,7 +65149,7 @@
    "runtime": 155,
    "source": "tmdb",
    "imdb_rating": 8.0,
-   "imdb_votes": 1107763,
+   "imdb_votes": 1108123,
    "lb_rating": 3.9
   },
   "tmdb:693134": {
@@ -65746,7 +65168,7 @@
    "runtime": 167,
    "source": "tmdb",
    "imdb_rating": 8.4,
-   "imdb_votes": 811264,
+   "imdb_votes": 811540,
    "lb_rating": 4.38
   },
   "t:dune partea ii relansare": {
@@ -65789,7 +65211,7 @@
    "runtime": 136,
    "source": "tmdb",
    "imdb_rating": 7.2,
-   "imdb_votes": 4772,
+   "imdb_votes": 4798,
    "lb_rating": 3.84
   },
   "tmdb:11527": {
@@ -65808,7 +65230,7 @@
    "runtime": 141,
    "source": "tmdb",
    "imdb_rating": 7.3,
-   "imdb_votes": 75735,
+   "imdb_votes": 75743,
    "lb_rating": 3.75
   },
   "tmdb:1567605": {
@@ -65827,7 +65249,7 @@
    "runtime": 115,
    "source": "tmdb",
    "imdb_rating": 7.2,
-   "imdb_votes": 19165,
+   "imdb_votes": 19517,
    "lb_rating": 3.21
   },
   "tmdb:5961": {
@@ -65846,7 +65268,7 @@
    "runtime": 188,
    "source": "tmdb",
    "imdb_rating": 8.1,
-   "imdb_votes": 72216,
+   "imdb_votes": 72227,
    "lb_rating": 4.4
   },
   "tmdb:1518997": {
@@ -65882,8 +65304,27 @@
    "runtime": 113,
    "source": "tmdb",
    "imdb_rating": 8.5,
-   "imdb_votes": 522,
+   "imdb_votes": 524,
    "lb_rating": 4.17
+  },
+  "tmdb:1157869": {
+   "tmdb_id": 1157869,
+   "title": "POVEȘTI PARALELE",
+   "original_title": "Histoires parallèles",
+   "raw_original_title": "Histoires parallèles",
+   "en_title": "Parallel Tales",
+   "year": "2026",
+   "orig_lang": "fr",
+   "poster": "https://image.tmdb.org/t/p/w185/o1tdNoRYoVLu6sY7PdiEEYbXCho.jpg",
+   "directors": [
+    "Asqar Farhadi"
+   ],
+   "imdb_id": "tt36646880",
+   "runtime": 139,
+   "source": "tmdb",
+   "imdb_rating": 6.0,
+   "imdb_votes": 1900,
+   "lb_rating": 2.94
   },
   "tmdb:1538497": {
    "tmdb_id": 1538497,
@@ -65902,27 +65343,8 @@
    "runtime": 103,
    "source": "tmdb",
    "imdb_rating": 6.6,
-   "imdb_votes": 3954,
+   "imdb_votes": 4154,
    "lb_rating": 3.07
-  },
-  "tmdb:1157869": {
-   "tmdb_id": 1157869,
-   "title": "POVEȘTI PARALELE",
-   "original_title": "Histoires parallèles",
-   "raw_original_title": "Histoires parallèles",
-   "en_title": "Parallel Tales",
-   "year": "2026",
-   "orig_lang": "fr",
-   "poster": "https://image.tmdb.org/t/p/w185/o1tdNoRYoVLu6sY7PdiEEYbXCho.jpg",
-   "directors": [
-    "Asqar Farhadi"
-   ],
-   "imdb_id": "tt36646880",
-   "runtime": 139,
-   "source": "tmdb",
-   "imdb_rating": 5.9,
-   "imdb_votes": 1883,
-   "lb_rating": 2.94
   },
   "tmdb:1286656": {
    "tmdb_id": 1286656,
@@ -65940,7 +65362,7 @@
    "runtime": 128,
    "source": "tmdb",
    "imdb_rating": 8.2,
-   "imdb_votes": 16715,
+   "imdb_votes": 17095,
    "lb_rating": 3.84
   },
   "tmdb:1773720": {
@@ -65976,7 +65398,7 @@
    "runtime": 109,
    "source": "tmdb",
    "imdb_rating": 7.4,
-   "imdb_votes": 13335,
+   "imdb_votes": 13396,
    "lb_rating": 3.84
   },
   "tmdb:1472813": {
@@ -65995,7 +65417,7 @@
    "runtime": 94,
    "source": "tmdb",
    "imdb_rating": 7.0,
-   "imdb_votes": 521,
+   "imdb_votes": 525,
    "lb_rating": 3.69
   },
   "tmdb:1300968": {
@@ -66014,7 +65436,7 @@
    "runtime": 159,
    "source": "tmdb",
    "imdb_rating": 7.4,
-   "imdb_votes": 53118,
+   "imdb_votes": 54383,
    "lb_rating": 3.95
   },
   "tmdb:1449868": {
@@ -66052,7 +65474,7 @@
    "runtime": 99,
    "source": "tmdb",
    "imdb_rating": 7.7,
-   "imdb_votes": 1545,
+   "imdb_votes": 1548,
    "lb_rating": 3.95
   },
   "tmdb:1379924": {
@@ -66108,8 +65530,8 @@
    "imdb_id": "tt37376190",
    "runtime": 87,
    "source": "tmdb",
-   "imdb_rating": 7.7,
-   "imdb_votes": 10
+   "imdb_rating": 7.4,
+   "imdb_votes": 11
   },
   "t:masterclass mehrdad oskouei si soraya akhlaghi": {
    "tmdb_id": null,
@@ -66139,7 +65561,7 @@
    "runtime": 142,
    "source": "tmdb",
    "imdb_rating": 7.6,
-   "imdb_votes": 3583,
+   "imdb_votes": 3660,
    "lb_rating": 3.71
   },
   "t:minuscule valea furnicilor pierdute": {
@@ -66170,7 +65592,7 @@
    "runtime": 82,
    "source": "tmdb",
    "imdb_rating": 6.3,
-   "imdb_votes": 122,
+   "imdb_votes": 123,
    "lb_rating": 3.15
   },
   "tmdb:89451": {
@@ -66227,7 +65649,7 @@
    "runtime": 81,
    "source": "tmdb",
    "imdb_rating": 7.1,
-   "imdb_votes": 4456,
+   "imdb_votes": 4478,
    "lb_rating": 3.57
   },
   "tmdb:1815513": {
@@ -66281,7 +65703,7 @@
    "runtime": 115,
    "source": "tmdb",
    "imdb_rating": 5.8,
-   "imdb_votes": 169536,
+   "imdb_votes": 169547,
    "lb_rating": 2.35
   },
   "t:ma intorc de craciun 12": {
@@ -66330,8 +65752,8 @@
    "imdb_id": "tt39228759",
    "runtime": 154,
    "source": "tmdb",
-   "imdb_rating": 7.4,
-   "imdb_votes": 200,
+   "imdb_rating": 7.3,
+   "imdb_votes": 207,
    "lb_rating": 3.6
   },
   "tmdb:1755291": {
@@ -66351,7 +65773,7 @@
    "runtime": 77,
    "source": "tmdb",
    "imdb_rating": 8.3,
-   "imdb_votes": 8404,
+   "imdb_votes": 8450,
    "lb_rating": 4.54
   },
   "tmdb:1773633": {
@@ -66441,8 +65863,8 @@
    "imdb_id": "tt22084616",
    "runtime": 145,
    "source": "tmdb",
-   "imdb_rating": 7.9,
-   "imdb_votes": 406172,
+   "imdb_rating": 7.8,
+   "imdb_votes": 407118,
    "lb_rating": 4.02
   },
   "tmdb:1381273": {
@@ -66461,7 +65883,7 @@
    "runtime": 115,
    "source": "tmdb",
    "imdb_rating": 7.0,
-   "imdb_votes": 4606,
+   "imdb_votes": 4791,
    "lb_rating": 3.4
   },
   "tmdb:797": {
@@ -66480,7 +65902,7 @@
    "runtime": 85,
    "source": "tmdb",
    "imdb_rating": 8.0,
-   "imdb_votes": 143195,
+   "imdb_votes": 143205,
    "lb_rating": 4.37
   },
   "tmdb:1709318": {
@@ -66498,8 +65920,8 @@
    "imdb_id": "tt42558356",
    "runtime": 84,
    "source": "tmdb",
-   "imdb_rating": 8.6,
-   "imdb_votes": 49
+   "imdb_rating": 8.7,
+   "imdb_votes": 50
   },
   "tmdb:1172260": {
    "tmdb_id": 1172260,
@@ -66535,7 +65957,7 @@
    "runtime": 90,
    "source": "tmdb",
    "imdb_rating": 4.7,
-   "imdb_votes": 94
+   "imdb_votes": 95
   },
   "tmdb:1765072": {
    "tmdb_id": 1765072,
@@ -66554,7 +65976,7 @@
    "runtime": 175,
    "source": "tmdb",
    "imdb_rating": 8.7,
-   "imdb_votes": 69706,
+   "imdb_votes": 71616,
    "lb_rating": 4.61
   },
   "tmdb:1375441": {
@@ -66573,20 +65995,8 @@
    "runtime": 110,
    "source": "tmdb",
    "imdb_rating": 6.8,
-   "imdb_votes": 55236,
+   "imdb_votes": 55630,
    "lb_rating": 3.62
-  },
-  "t:proiectie teatru copii capra cu trei iezi": {
-   "tmdb_id": null,
-   "title": "Proiectie Teatru Copii Capra cu trei iezi",
-   "original_title": null,
-   "year": null,
-   "orig_lang": null,
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/3733O2R.jpg",
-   "directors": [],
-   "imdb_id": null,
-   "runtime": 50,
-   "source": "eventbook"
   },
   "t:proiectie teatru pentru copii fetita cu chibrituri": {
    "tmdb_id": null,
@@ -66686,7 +66096,7 @@
    "runtime": 75,
    "source": "tmdb",
    "imdb_rating": 6.2,
-   "imdb_votes": 28545,
+   "imdb_votes": 28549,
    "lb_rating": 3.29
   },
   "tmdb:1400336": {
@@ -66705,7 +66115,7 @@
    "runtime": 105,
    "source": "tmdb",
    "imdb_rating": 6.3,
-   "imdb_votes": 6393,
+   "imdb_votes": 6810,
    "lb_rating": 3.05
   },
   "t:soldatul fantoma": {
@@ -66757,7 +66167,7 @@
    "runtime": 123,
    "source": "tmdb",
    "imdb_rating": 6.6,
-   "imdb_votes": 156,
+   "imdb_votes": 155,
    "lb_rating": 3.09
   },
   "tmdb:1679416": {
@@ -66813,7 +66223,7 @@
    "runtime": 117,
    "source": "tmdb",
    "imdb_rating": 8.1,
-   "imdb_votes": 32237,
+   "imdb_votes": 32581,
    "lb_rating": 4.14
   },
   "tmdb:791523": {
@@ -66832,7 +66242,7 @@
    "runtime": 132,
    "source": "tmdb",
    "imdb_rating": 8.6,
-   "imdb_votes": 36220,
+   "imdb_votes": 36389,
    "lb_rating": 4.37
   },
   "tmdb:127585": {
@@ -66851,7 +66261,7 @@
    "runtime": 132,
    "source": "tmdb",
    "imdb_rating": 7.9,
-   "imdb_votes": 803529,
+   "imdb_votes": 803610,
    "lb_rating": 3.73
   },
   "tmdb:27205": {
@@ -66870,7 +66280,7 @@
    "runtime": 148,
    "source": "tmdb",
    "imdb_rating": 8.8,
-   "imdb_votes": 2895105,
+   "imdb_votes": 2895366,
    "lb_rating": 4.24
   },
   "tmdb:1263337": {
@@ -66889,7 +66299,7 @@
    "runtime": 101,
    "source": "tmdb",
    "imdb_rating": 7.1,
-   "imdb_votes": 73238,
+   "imdb_votes": 73761,
    "lb_rating": 3.29
   }
  }
