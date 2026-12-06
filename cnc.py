@@ -238,7 +238,7 @@ class Registry:
         pool = set()
         for tok in qtoks:
             pool |= self.tokens.get(tok, set())
-        best = difflib.get_close_matches(k, sorted(pool), n=1, cutoff=0.88) if pool else []
+        best = [b for b in difflib.get_close_matches(k, sorted(pool), n=5, cutoff=0.88) if _fuzzy_ok(k, b)] if pool else []
         if not best:
             return [], None
         return self.by_key[best[0]], "aproximativ"
