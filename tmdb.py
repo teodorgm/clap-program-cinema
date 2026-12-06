@@ -45,7 +45,7 @@ PREFIX_NOISE = re.compile(
     re.I,
 )
 INLINE_NOISE = re.compile(
-    r"\b(?:proiec[tț]ie\s+special[ăa]|avanpremier[ăa]|premier[ăa]|preview|re-?release|"
+    r"\b(?:proiec[tț]ie\s+special[ăa]|avanpremier[ăa]|premier[ăa]|preview|re-?release|relansar[ea]|"
     r"vers(?:iunea)?\.?\s*restaurat[ăa]|restaurat\s*4k|4k\s*restoration|dublat|subtitrat|"
     r"4dx|imax|3d|vip|dolby\s*atmos)\b|\((?:\d{4}|ro|en|fr|sub|dub|4k|3d)\)|\[(?:\d{4}|4k|3d|sub|dub)\]",
     re.I,
@@ -122,6 +122,8 @@ def extract_years_from_titles(titles):
 
 def clean_part(p):
     p = htmllib.unescape(p or "").strip()
+    if len(p) >= 38:  # titlu trunchiat la 40 de caractere (Cinema City): scoate "d"/"dub" rămas
+        p = re.sub(r"\s+d(?:u(?:b(?:l(?:a(?:t)?)?)?)?)?$", "", p, flags=re.I)
     p = EVENT_TAIL.sub("", p).strip()
     while True:
         nxt = PREFIX_NOISE.sub("", p).strip()
@@ -544,7 +546,7 @@ def resolve(grp, items, cache, cnc_reg):
     allow_old = (
         bool(explicit_years and min(explicit_years) < YEAR - 2)
         or any(s.get("cinema") in {"eforie", "union"} for s in items)
-        or any("re-release" in norm(s.get("note") or "") for s in items)
+        or any("re release" in norm(s.get("note") or "") for s in items)
     )
 
     search_years = [None]
@@ -650,6 +652,9 @@ def resolve(grp, items, cache, cnc_reg):
 
     if year_conflict and not dir_hit:
         return None, None, f"RESPINS (anul nu coincide) #{best_mid} {best_m['title']!r} ({best_m['year']}); {info}", cnc_info
+    sin_n = max([int(m.group(1)) for r in best_why for m in [re.match(r"sinopsis \((\d+) cuv", r)] if m] or [0])
+    if "titlu diferit" in best_why and not dir_hit and sin_n < 3 and not any(r.startswith("actori") for r in best_why):
+        return None, None, f"RESPINS (titlu diferit, dovezi insuficiente) #{best_mid} {best_m['title']!r} ({best_m['year']}); {info}", cnc_info
     if need_strong_ev and best_sc < 5.0:
         return None, None, f"RESPINS (căutat după ':', dovezi insuficiente) #{best_mid}; {info}", cnc_info
     if best_sc < 3.5:
