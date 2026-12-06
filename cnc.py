@@ -191,7 +191,23 @@ def parse_arta(t):
         })
     return out
 
+_ROMAN = {"i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii"}
 
+
+def _fuzzy_ok(a, b):
+    """Potrivire aproximativă doar dacă diferă un singur cuvânt, foarte asemănător; numerele trebuie să coincidă."""
+    ta, tb = a.split(), b.split()
+    nums = lambda ts: [t for t in ts if t.isdigit() or t in _ROMAN]
+    if nums(ta) != nums(tb):
+        return False
+    wa = [t for t in ta if t not in tb]
+    wb = [t for t in tb if t not in ta]
+    if not wa and not wb:
+        return True
+    if len(wa) != 1 or len(wb) != 1:
+        return False
+    x, y = wa[0], wb[0]
+    return len(x) >= 4 and len(y) >= 4 and difflib.SequenceMatcher(None, x, y).ratio() >= 0.8
 class Registry:
     def __init__(self):
         self.entries = []
