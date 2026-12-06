@@ -407,7 +407,9 @@ def title_match_score(movie, cinema_qns, cnc_orig_qns, cnc_ro_qns):
     all_qns = cnc_orig_qns + cinema_qns + cnc_ro_qns
     if any(len(q) >= 28 and any(mt.startswith(q) or q.startswith(mt) for mt in m_titles if len(mt) >= 20) for q in all_qns):
         return 3.0, "titlu prefix"
-    best_r = max((SequenceMatcher(None, q, mt).ratio() for q in all_qns for mt in m_titles), default=0.0)
+    roman = {"i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x"}
+    nums = lambda s: [t for t in s.split() if t.isdigit() or t in roman]
+    best_r = max((SequenceMatcher(None, q, mt).ratio() for q in all_qns for mt in m_titles if nums(q) == nums(mt)), default=0.0)
     if best_r >= 0.90:
         return 2.5, f"titlu ~{int(best_r * 100)}%"
     if best_r >= 0.80:
@@ -652,8 +654,10 @@ def resolve(grp, items, cache, cnc_reg):
 
     if year_conflict and not dir_hit:
         return None, None, f"RESPINS (anul nu coincide) #{best_mid} {best_m['title']!r} ({best_m['year']}); {info}", cnc_info
+    mts = [norm(x) for x in [best_m.get("title"), best_m.get("original_title"), best_m.get("en_title")] + (best_m.get("alt_titles") or []) if norm(x)]
+    prefix_hit = any(len(mt) >= 6 and q.startswith(mt + " ") for q in cinema_qns for mt in mts)
     sin_n = max([int(m.group(1)) for r in best_why for m in [re.match(r"sinopsis \((\d+) cuv", r)] if m] or [0])
-    if "titlu diferit" in best_why and not dir_hit and sin_n < 3 and not any(r.startswith("actori") for r in best_why):
+    if "titlu diferit" in best_why and not dir_hit and not prefix_hit and sin_n < 3 and not any(r.startswith("actori") for r in best_why):
         return None, None, f"RESPINS (titlu diferit, dovezi insuficiente) #{best_mid} {best_m['title']!r} ({best_m['year']}); {info}", cnc_info
     if need_strong_ev and best_sc < 5.0:
         return None, None, f"RESPINS (căutat după ':', dovezi insuficiente) #{best_mid}; {info}", cnc_info
@@ -696,7 +700,15 @@ def main():
     cache.setdefault("search", {})
     cache.setdefault("pages", {})
     cache.setdefault("movies", {})
-    over = {norm(k): v for k, v in load(OVERRIDES, {}).items()}
+    try:
+        over = {norm(k): v for k, v in json.loads(OVERRIDES.read_text("utf-8")).items()}
+        print(f"Overrides: {len(over)} intrări citite din {OVERRIDES.resolve()}")
+    except FileNotFoundError:
+        over = {}
+        print(f"ATENȚIE: nu găsesc {OVERRIDES.resolve()} (overrides ignorate)")
+    except Exception as e:
+        over = {}
+        print("ATENȚIE: overrides.json are o eroare și e ignorat complet:", repr(e))
 
     cnc_reg = None
     try:
