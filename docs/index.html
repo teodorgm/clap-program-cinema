@@ -177,6 +177,8 @@ function head(k,rs){
   var meta=el("p","meta"),parts=[];
   if(F.directors&&F.directors.length)parts.push(document.createTextNode("r. "+F.directors.join(", ")));
   if(F.year)parts.push(document.createTextNode(F.year));
+  var rt=F.runtime||rs.map(function(s){return s.runtime}).filter(Boolean)[0];
+  if(rt)parts.push(document.createTextNode(rt+" min"));
   if(F.imdb_rating){var a1=el("a","","IMDb "+F.imdb_rating.toFixed(1));a1.href="https://www.imdb.com/title/"+F.imdb_id+"/";a1.target="_blank";a1.rel="noopener";parts.push(a1)}
   if(F.lb_rating){var a2=el("a","","Letterboxd "+F.lb_rating.toFixed(1));a2.href="https://letterboxd.com/tmdb/"+F.tmdb_id+"/";a2.target="_blank";a2.rel="noopener";parts.push(a2)}
   parts.forEach(function(p,i){if(i)meta.appendChild(document.createTextNode(" · "));meta.appendChild(p)});
