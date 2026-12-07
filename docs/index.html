@@ -25,7 +25,9 @@ button.chip:focus-visible,a:focus-visible{outline:2px solid var(--ac);outline-of
 .days b{display:block;font-size:17px}
 .days span{font-size:11px;text-transform:uppercase;letter-spacing:.03em}
 .lbl{font-size:13px;color:var(--mu);margin:6px 0 2px}
-.film{display:flex;gap:12px;background:var(--sf);border:1px solid var(--ln);border-radius:8px;padding:10px 12px;margin:10px 0}
+.film{display:flex;gap:12px;background:var(--sf);border:1px solid var(--ln);border-radius:8px;padding:10px 12px;margin:10px 0;transition:opacity .2s}
+.film.seen{opacity:.45;filter:grayscale(.8)}
+@media (pointer:coarse){.film{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}}
 .pos{flex:none;width:52px;height:78px;border-radius:3px;object-fit:cover;background:var(--ln);display:grid;place-items:center;font:700 20px Georgia,serif;color:var(--mu)}
 .info{flex:1;min-width:0}
 .film h2{font:700 18px/1.25 Georgia,"Times New Roman",serif;margin:0}
@@ -62,6 +64,12 @@ a.t:hover small{color:inherit}
 .dh{font:600 13px system-ui,sans-serif;color:var(--mu);margin:12px 0 0;text-transform:capitalize}
 .fb{display:flex;align-items:center;gap:10px;margin:2px 0 6px}
 .empty{padding:28px 8px;color:var(--mu);text-align:center}
+.fpanel{border:1px solid var(--ln);background:var(--sf);border-radius:10px;padding:10px 14px;margin:2px 0 8px;display:grid;gap:10px}
+.fpanel[hidden]{display:none}
+.fl{display:grid;gap:4px;font-size:13px;color:var(--mu)}
+.fl b{color:var(--tx);font-weight:600}
+.fl input[type=range]{width:100%;accent-color:var(--ac)}
+.fc{display:flex;align-items:center;gap:8px;font-size:14px;cursor:pointer}
 .note{font-size:13px;color:var(--mu);border-top:1px solid var(--ln);margin-top:28px;padding-top:14px}
 .note p{margin:0 0 8px}
 .warn{color:var(--ac)}
@@ -69,9 +77,9 @@ a.t:hover small{color:inherit}
 .tmdb img{height:12px;width:auto;flex:none}
 .tmdb p{margin:0;font-size:11px}
 @media (min-width:769px){
-  #cin{flex-wrap:wrap !important;overflow:visible !important;white-space:normal !important;gap:6px !important;max-width:100%}
-  .meta a.br img{height:11px;transform:translateY(1px)}
-  .meta a.br.lb img{height:10px;transform:translateY(1px)}
+#cin{flex-wrap:wrap !important;overflow:visible !important;white-space:normal !important;gap:6px !important;max-width:100%}
+.meta a.br img{height:11px;transform:translateY(1px)}
+.meta a.br.lb img{height:10px;transform:translateY(1px)}
 }
 </style>
 </head>
@@ -91,12 +99,25 @@ a.t:hover small{color:inherit}
 <div class="row days" id="days"></div></div>
 <div class="lbl">Preț afișat</div>
 <div class="row" id="pr"></div>
-<div class="row"><button class="chip" id="sold" aria-pressed="false">Ascunde sold out</button></div>
+<div class="row"><button class="chip" id="sold" aria-pressed="false">Ascunde sold out</button><button class="chip" id="seenbtn" aria-pressed="false">Ascunde filmele văzute</button><button class="chip" id="fbtn" aria-pressed="false">Filtre ▾</button></div>
+<div class="fpanel" id="fpanel" hidden>
+<label class="fl"><span>IMDb minim: <b id="imv">oprit</b></span><input type="range" id="imin" min="0" max="9" step="0.1" value="0"></label>
+<label class="fl"><span>Letterboxd minim: <b id="lbv">oprit</b></span><input type="range" id="lmin" min="0" max="4.5" step="0.1" value="0"></label>
+<label class="fc"><input type="checkbox" id="unr" checked> Arată și filmele fără notă</label>
+<label class="fc"><input type="checkbox" id="kids"> Ascunde filmele pentru copii</label>
+</div>
 <div id="list"></div>
 <div class="note" id="note"></div>
 </main>
 <script>
-var D=null,FI=[],S={cin:{},type:"all",week:"",day:"",tier:"adult",sold:false,film:null},TZ="Europe/Bucharest";
+var D=null,FI=[],LT={},S={cin:{},type:"all",week:"",day:"",tier:"adult",sold:false,film:null},TZ="Europe/Bucharest";
+var P={hideSeen:false,hideKids:false,minI:0,minL:0,unr:true,open:false},SEEN={};
+function ldP(){
+try{var o=JSON.parse(localStorage.getItem("clap_prefs")||"{}");for(var k in o)if(k in P&&k!=="open")P[k]=o[k]}catch(e){}
+try{SEEN=JSON.parse(localStorage.getItem("clap_seen")||"{}")||{}}catch(e){SEEN={}}
+}
+function svP(){try{localStorage.setItem("clap_prefs",JSON.stringify(P))}catch(e){}}
+function svSeen(){try{localStorage.setItem("clap_seen",JSON.stringify(SEEN))}catch(e){}}
 function today(){return new Intl.DateTimeFormat("en-CA",{timeZone:TZ}).format(new Date())}
 function nowHM(){return new Intl.DateTimeFormat("en-GB",{timeZone:TZ,hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(new Date())}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
@@ -108,218 +129,270 @@ function weekStart(d){return addDays(d,-((dt(d).getDay()+6)%7))}
 function fmt(i){return new Date(i).toLocaleString("ro-RO",{timeZone:TZ,day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})}
 function mon(d){return dt(d).toLocaleDateString("ro-RO",{month:"short"})}
 function weekLabel(w){
-  if(w===weekStart(today()))return "Săptămâna asta";
-  var e=addDays(w,6),a=dt(w),b=dt(e);
-  return a.getMonth()===b.getMonth()?a.getDate()+"–"+b.getDate()+" "+mon(e):a.getDate()+" "+mon(w)+" – "+b.getDate()+" "+mon(e);
+if(w===weekStart(today()))return "Săptămâna asta";
+var e=addDays(w,6),a=dt(w),b=dt(e);
+return a.getMonth()===b.getMonth()?a.getDate()+"–"+b.getDate()+" "+mon(e):a.getDate()+" "+mon(w)+" – "+b.getDate()+" "+mon(e);
 }
 function tk(t){return t<"05:00"?"2"+t:"1"+t}
 function nz(s){return (s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()}
 function nice(s){
-  if(s!==s.toLocaleUpperCase("ro"))return s;
-  return s.toLocaleLowerCase("ro").replace(/(^|[\s\/:(\-])(\p{L})/gu,function(m,a,b){return a+b.toLocaleUpperCase("ro")});
+if(s!==s.toLocaleUpperCase("ro"))return s;
+return s.toLocaleLowerCase("ro").replace(/(^|[\s\/:(\-])(\p{L})/gu,function(m,a,b){return a+b.toLocaleUpperCase("ro")});
+}
+function cleanT(s){return (s||"").replace(/\s+\d{1,2}\s*\+{1,2}\s*$/,"").trim()}
+function ageN(a){
+if(!a)return a;
+var u=String(a).toUpperCase().replace(/[.\s]/g,""),m=u.match(/^(\d{1,2})\+?$/);
+if(m){var n=+m[1];return n>=18?"IM-18":n>=15?"N-15":n>=12?"AP-12":"AG"}
+m=u.match(/^(AP|N|IM)-?(\d{1,2})$/);
+if(m)return m[1]+"-"+m[2];
+return String(a).trim();
 }
 function isLatin(s){
-  return !s||/^[\P{L}\p{Script=Latin}]+$/u.test(s);
+return !s||/^[\P{L}\p{Script=Latin}]+$/u.test(s);
 }
 function subTitle(F){
-  var main=nz(F.title);
-  var cand=isLatin(F.original_title)?F.original_title:F.en_title;
-  if(!cand||!isLatin(cand)||nz(cand)===main)return "";
-  return nice(cand);
+var main=nz(F.title);
+var cand=isLatin(F.original_title)?F.original_title:F.en_title;
+if(!cand||!isLatin(cand)||nz(cand)===main)return "";
+return nice(cand);
 }
 function price(s){
-  var p=s.prices||{},b=s.box||{},t=S.tier;
-  if(p[t]!=null)return p[t]+" lei";
-  if(b[t]!=null)return b[t]+" lei †";
-  if(p.adult!=null)return p.adult+" lei*";
-  return "";
+var p=s.prices||{},b=s.box||{},t=S.tier;
+if(p[t]!=null)return p[t]+" lei";
+if(b[t]!=null)return b[t]+" lei †";
+if(p.adult!=null)return p.adult+" lei*";
+return "";
 }
 function kind(k){return (D.cinemas[k]&&D.cinemas[k].kind)||"independent"}
-function visible(s){return S.cin[s.cinema]&&(S.type==="all"||kind(s.cinema)===S.type)&&!(S.sold&&s.status==="sold_out")}
+function pass(s){
+if(S.film)return true;
+var k=fk(s),F=D.films[k]||{};
+if(P.hideSeen&&SEEN[k])return false;
+if(P.hideKids&&F.kids)return false;
+if(P.minI>0&&(F.imdb_rating!=null?F.imdb_rating<P.minI:!P.unr))return false;
+if(P.minL>0&&(F.lb_rating!=null?F.lb_rating<P.minL:!P.unr))return false;
+return true;
+}
+function visible(s){return S.cin[s.cinema]&&(S.type==="all"||kind(s.cinema)===S.type)&&!(S.sold&&s.status==="sold_out")&&pass(s)}
 function count(d){var n=0;D.screenings.forEach(function(s){if(s.date===d&&visible(s))n++});return n}
 function pickDay(){
-  var t=today(),i,d;
-  if(S.week===weekStart(t)&&count(t))return t;
-  for(i=0;i<7;i++){d=addDays(S.week,i);if(count(d))return d}
-  return S.week;
+var t=today(),i,d;
+if(S.week===weekStart(t)&&count(t))return t;
+for(i=0;i<7;i++){d=addDays(S.week,i);if(count(d))return d}
+return S.week;
 }
 function fk(s){return s.film||("t:"+s.title)}
 function noteInfo(n){
-  if(!n)return {s:"",l:""};
-  var p=[];
-  if(/avanpremier/i.test(n))p.push("Avanpremieră");else if(/premier/i.test(n))p.push("Premieră");else if(/preview/i.test(n))p.push("Preview");
-  if(/q\s*&\s*a/i.test(n))p.push("Q&A");else if(/discu[tț]i/i.test(n))p.push("Discuție");
-  var rest=n.replace(/avanpremier\w*|premier\w*|preview|q\s*&\s*a|discu[tț]i\w*|urmat\w*|prezen\w*|echipei|filmului|proiec[tț]ie|re-release|[+:\-]/gi," ").replace(/(^|\s)(de|în|și|a|al|cu)(?=\s|$)/gi," ").replace(/\s+/g," ").trim();
-  return {s:p.join(" + "),l:rest.length>=5?n:""};
+if(!n)return {s:"",l:""};
+var p=[];
+if(/avanpremier/i.test(n))p.push("Avanpremieră");else if(/premier/i.test(n))p.push("Premieră");else if(/preview/i.test(n))p.push("Preview");
+if(/q\s*&\s*a/i.test(n))p.push("Q&A");else if(/discu[tț]i/i.test(n))p.push("Discuție");
+var rest=n.replace(/avanpremier\w*|premier\w*|preview|q\s*&\s*a|discu[tț]i\w*|urmat\w*|prezen\w*|echipei|filmului|proiec[tț]ie|re-release|[+:\-]/gi," ").replace(/(^|\s)(de|în|și|a|al|cu)(?=\s|$)/gi," ").replace(/\s+/g," ").trim();
+return {s:p.join(" + "),l:rest.length>=5?n:""};
 }
 function tags(s,F){
-  var t=(s.tech||[]).filter(function(x){return x!=="Barco laser"}),a=s.audio||[],sub=(s.subs||[]).filter(function(x){return x!=="RO"});
-  if(s.dubbed||(a.length&&a.every(function(x){return x==="RO"})&&F.orig_lang&&F.orig_lang!=="ro"))t.push("dublat");
-  if(sub.length)t.push("sub "+sub.join("/"));
-  return t.join(" · ");
+var t=(s.tech||[]).filter(function(x){return x!=="Barco laser"}),a=s.audio||[],sub=(s.subs||[]).filter(function(x){return x!=="RO"});
+if(s.dubbed||(a.length&&a.every(function(x){return x==="RO"})&&F.orig_lang&&F.orig_lang!=="ro"))t.push("dublat");
+if(sub.length)t.push("sub "+sub.join("/"));
+return t.join(" · ");
 }
 function special(s){return (s.tech||[]).some(function(x){return x==="IMAX"||x==="4DX"||x==="VIP"})}
 function itemEl(s,F,past){
-  var ci=D.cinemas[s.cinema],so=s.status==="sold_out",it=el("div","it"),cn=el("div","cn");
-  it.style.setProperty("--cc",ci.color);
-  cn.appendChild(el("i"));cn.appendChild(el("span","",ci.short||ci.name));it.appendChild(cn);
-  var a=so?el("span","t so"):el("a","t");
-  if(!so){a.href=s.url;a.target="_blank";a.rel="noopener"}
-  if(past)a.className+=" past";
-  a.appendChild(el("b","",s.time));
-  a.appendChild(el("small","",so?"sold out":price(s)));
-  it.appendChild(a);
-  var nt=[noteInfo(s.note).s,tags(s,F)].filter(Boolean).join(" · ");
-  if(nt){var n=el("div","nt",nt);if(s.note)n.title=s.note;it.appendChild(n)}
-  return it;
+var ci=D.cinemas[s.cinema],so=s.status==="sold_out",it=el("div","it"),cn=el("div","cn");
+it.style.setProperty("--cc",ci.color);
+cn.appendChild(el("i"));cn.appendChild(el("span","",ci.short||ci.name));it.appendChild(cn);
+var a=so?el("span","t so"):el("a","t");
+if(!so){a.href=s.url;a.target="_blank";a.rel="noopener"}
+if(past)a.className+=" past";
+a.appendChild(el("b","",s.time));
+a.appendChild(el("small","",so?"sold out":price(s)));
+it.appendChild(a);
+var nt=[noteInfo(s.note).s,tags(s,F)].filter(Boolean).join(" · ");
+if(nt){var n=el("div","nt",nt);if(s.note)n.title=s.note;it.appendChild(n)}
+return it;
 }
 function brand(file,alt,url,val,cls){
-  var a=el("a","br"+(cls?" "+cls:""));a.href=url;a.target="_blank";a.rel="noopener";a.title=alt+" "+val;
-  var im=el("img");im.src=file;im.alt=alt;
-  im.onerror=function(){im.replaceWith(document.createTextNode(alt))};
-  a.appendChild(im);a.appendChild(el("span","",val));
-  return a;
+var a=el("a","br"+(cls?" "+cls:""));a.href=url;a.target="_blank";a.rel="noopener";a.title=alt+" "+val;
+var im=el("img");im.src=file;im.alt=alt;
+im.onerror=function(){im.replaceWith(document.createTextNode(alt))};
+a.appendChild(im);a.appendChild(el("span","",val));
+return a;
+}
+function attachSeen(f,k){
+var tm=null,fired=false,pt="mouse",x0=0,y0=0;
+function cancel(){clearTimeout(tm)}
+f.addEventListener("pointerdown",function(e){
+if(e.button>0||(e.target.closest&&e.target.closest("button")))return;
+pt=e.pointerType||"mouse";x0=e.clientX;y0=e.clientY;fired=false;cancel();
+tm=setTimeout(function(){
+fired=true;
+if(SEEN[k]){delete SEEN[k];f.classList.remove("seen")}else{SEEN[k]=1;f.classList.add("seen")}
+svSeen();
+try{if(navigator.vibrate)navigator.vibrate(30)}catch(x){}
+try{var sel=window.getSelection&&window.getSelection();if(sel)sel.removeAllRanges()}catch(x){}
+if(P.hideSeen)setTimeout(function(){S.day=pickDay();ui()},700);
+},650);
+});
+f.addEventListener("pointermove",function(e){if(Math.abs(e.clientX-x0)>10||Math.abs(e.clientY-y0)>10)cancel()});
+["pointerup","pointercancel","pointerleave"].forEach(function(n){f.addEventListener(n,cancel)});
+f.addEventListener("click",function(e){if(fired){e.preventDefault();e.stopPropagation();fired=false}},true);
+f.addEventListener("contextmenu",function(e){if(pt!=="mouse")e.preventDefault()});
 }
 function head(k,rs){
-  var F=D.films[k]||{title:rs[0].title},f=el("section","film"),info=el("div","info"),title=nice(F.title||rs[0].title);
-  if(F.poster){var im=el("img","pos");im.src=F.poster;im.alt="";im.loading="lazy";im.onerror=function(){im.replaceWith(el("div","pos",title.charAt(0)))};f.appendChild(im)}
-  else f.appendChild(el("div","pos",title.charAt(0)));
-  var h=el("h2","",title),age=rs.map(function(s){return s.age}).filter(Boolean)[0];
-  if(age)h.appendChild(el("span","bd",age));info.appendChild(h);
-  var sub=subTitle(F);
-  if(sub)info.appendChild(el("p","orig",sub));
-  var meta=el("p","meta"),parts=[];
-  if(F.directors&&F.directors.length)parts.push(el("span","","r. "+F.directors.join(", ")));
-  if(F.year)parts.push(el("span","",String(F.year)));
-  var rt=F.runtime||rs.map(function(s){return s.runtime}).filter(Boolean)[0];
-  if(rt)parts.push(el("span","",rt+" min"));
-  if(F.imdb_rating)parts.push(brand("imdb-logo.svg","IMDb","https://www.imdb.com/title/"+F.imdb_id+"/",F.imdb_rating.toFixed(1),"imdb"));
-  if(F.lb_rating)parts.push(brand("letterboxd-logo.svg","Letterboxd","https://letterboxd.com/tmdb/"+F.tmdb_id+"/",F.lb_rating.toFixed(1),"lb"));
-  parts.forEach(function(p,i){
-    if(i){var sp=el("span","sep","·");sp.setAttribute("aria-hidden","true");meta.appendChild(sp)}
-    meta.appendChild(p);
-  });
-  if(parts.length)info.appendChild(meta);
-  var seen={};
-  rs.forEach(function(s){
-    var l=noteInfo(s.note).l;if(!l)return;
-    var tx=(rs.length>1?s.time+" · ":"")+nice(l);
-    if(!seen[tx]){seen[tx]=1;info.appendChild(el("p","evn",tx))}
-  });
-  f.appendChild(info);
-  return {f:f,info:info,F:F};
+var F=D.films[k]||{title:rs[0].title},f=el("section","film"),info=el("div","info"),title=nice(cleanT(F.title||LT[k]||rs[0].title));
+if(SEEN[k])f.className+=" seen";
+attachSeen(f,k);
+if(F.poster){var im=el("img","pos");im.src=F.poster;im.alt="";im.loading="lazy";im.onerror=function(){im.replaceWith(el("div","pos",title.charAt(0)))};f.appendChild(im)}
+else f.appendChild(el("div","pos",title.charAt(0)));
+var h=el("h2","",title),age=rs.map(function(s){return ageN(s.age)}).filter(Boolean)[0];
+if(age)h.appendChild(el("span","bd",age));info.appendChild(h);
+var sub=subTitle(F);
+if(sub)info.appendChild(el("p","orig",sub));
+var meta=el("p","meta"),parts=[];
+if(F.directors&&F.directors.length)parts.push(el("span","","r. "+F.directors.join(", ")));
+if(F.year)parts.push(el("span","",String(F.year)));
+var rt=F.runtime||rs.map(function(s){return s.runtime}).filter(Boolean)[0];
+if(rt)parts.push(el("span","",rt+" min"));
+if(F.imdb_rating)parts.push(brand("imdb-logo.svg","IMDb","https://www.imdb.com/title/"+F.imdb_id+"/",F.imdb_rating.toFixed(1),"imdb"));
+if(F.lb_rating)parts.push(brand("letterboxd-logo.svg","Letterboxd","https://letterboxd.com/tmdb/"+F.tmdb_id+"/",F.lb_rating.toFixed(1),"lb"));
+parts.forEach(function(p,i){
+if(i){var sp=el("span","sep","·");sp.setAttribute("aria-hidden","true");meta.appendChild(sp)}
+meta.appendChild(p);
+});
+if(parts.length)info.appendChild(meta);
+var seen={};
+rs.forEach(function(s){
+var l=noteInfo(s.note).l;if(!l)return;
+var tx=(rs.length>1?s.time+" · ":"")+nice(l);
+if(!seen[tx]){seen[tx]=1;info.appendChild(el("p","evn",tx))}
+});
+f.appendChild(info);
+return {f:f,info:info,F:F};
 }
 function sortRs(rs){return rs.sort(function(x,y){return tk(x.time)<tk(y.time)?-1:tk(x.time)>tk(y.time)?1:(x.cinema<y.cinema?-1:1)})}
 function fill(box,rs,F,isToday,now){rs.forEach(function(s){box.appendChild(itemEl(s,F,isToday&&s.time<now))})}
 function list(){
-  var out=document.getElementById("list");out.innerHTML="";
-  var g={},order=[],now=nowHM(),isToday=S.day===today();
-  D.screenings.forEach(function(s){
-    if(s.date!==S.day||!visible(s))return;
-    var k=fk(s);if(!g[k]){g[k]=[];order.push(k)}g[k].push(s);
-  });
-  order.forEach(function(k){sortRs(g[k])});
-  order.sort(function(a,b){return tk(g[a][0].time)<tk(g[b][0].time)?-1:1});
-  if(!order.length){out.appendChild(el("div","empty","Nicio proiecție pentru filtrele alese."));return}
-  order.forEach(function(k){
-    var rs=g[k],H=head(k,rs),main=rs,rest=[];
-    if(rs.length>6){
-      main=rs.filter(function(s){return kind(s.cinema)!=="multiplex"||bigTech(s)});
-      rest=rs.filter(function(s){return main.indexOf(s)<0});
-    }
-    if(main.length){var tm=el("div","tm");fill(tm,main,H.F,isToday,now);H.info.appendChild(tm)}
-    if(rest.length){
-      var more=el("div","tm"),lab="Alte "+rest.length+" proiecții ▾",b=el("button","more",lab);
-      more.hidden=true;fill(more,rest,H.F,isToday,now);
-      b.onclick=function(){more.hidden=!more.hidden;b.textContent=more.hidden?lab:"Ascunde ▴"};
-      H.info.appendChild(b);H.info.appendChild(more);
-    }
-    out.appendChild(H.f);
-  });
+var out=document.getElementById("list");out.innerHTML="";
+var g={},order=[],now=nowHM(),isToday=S.day===today();
+D.screenings.forEach(function(s){
+if(s.date!==S.day||!visible(s))return;
+var k=fk(s);if(!g[k]){g[k]=[];order.push(k)}g[k].push(s);
+});
+order.forEach(function(k){sortRs(g[k])});
+order.sort(function(a,b){return tk(g[a][0].time)<tk(g[b][0].time)?-1:1});
+if(!order.length){out.appendChild(el("div","empty","Nicio proiecție pentru filtrele alese."));return}
+order.forEach(function(k){
+var rs=g[k],H=head(k,rs),main=rs,rest=[];
+if(rs.length>6){
+main=rs.filter(function(s){return kind(s.cinema)!=="multiplex"||bigTech(s)});
+rest=rs.filter(function(s){return main.indexOf(s)<0});
+}
+if(main.length){var tm=el("div","tm");fill(tm,main,H.F,isToday,now);H.info.appendChild(tm)}
+if(rest.length){
+var more=el("div","tm"),lab="Alte "+rest.length+" proiecții ▾",b=el("button","more",lab);
+more.hidden=true;fill(more,rest,H.F,isToday,now);
+b.onclick=function(){more.hidden=!more.hidden;b.textContent=more.hidden?lab:"Ascunde ▴"};
+H.info.appendChild(b);H.info.appendChild(more);
+}
+out.appendChild(H.f);
+});
 }
 function bigTech(s){
-  var a=[].concat(s.tech||[]);
-  return a.some(function(t){
-    t=String(t).toLowerCase();
-    return t.indexOf("imax")>=0||t.indexOf("4dx")>=0;
-  });
+var a=[].concat(s.tech||[]);
+return a.some(function(t){
+t=String(t).toLowerCase();
+return t.indexOf("imax")>=0||t.indexOf("4dx")>=0;
+});
 }
 function filmView(){
-  var out=document.getElementById("list");out.innerHTML="";
-  var rs=D.screenings.filter(function(s){return fk(s)===S.film&&visible(s)}),now=nowHM(),t=today();
-  if(!rs.length){out.appendChild(el("div","empty","Nicio proiecție pentru filtrele alese."));return}
-  var H=head(S.film,rs),days={},order=[];
-  rs.forEach(function(s){if(!days[s.date]){days[s.date]=[];order.push(s.date)}days[s.date].push(s)});
-  order.sort();
-  order.forEach(function(d){
-    H.info.appendChild(el("div","dh",dt(d).toLocaleDateString("ro-RO",{weekday:"long",day:"numeric",month:"long"})));
-    var tm=el("div","tm");fill(tm,sortRs(days[d]),H.F,d===t,now);H.info.appendChild(tm);
-  });
-  out.appendChild(H.f);
+var out=document.getElementById("list");out.innerHTML="";
+var rs=D.screenings.filter(function(s){return fk(s)===S.film&&visible(s)}),now=nowHM(),t=today();
+if(!rs.length){out.appendChild(el("div","empty","Nicio proiecție pentru filtrele alese."));return}
+var H=head(S.film,rs),days={},order=[];
+rs.forEach(function(s){if(!days[s.date]){days[s.date]=[];order.push(s.date)}days[s.date].push(s)});
+order.sort();
+order.forEach(function(d){
+H.info.appendChild(el("div","dh",dt(d).toLocaleDateString("ro-RO",{weekday:"long",day:"numeric",month:"long"})));
+var tm=el("div","tm");fill(tm,sortRs(days[d]),H.F,d===t,now);H.info.appendChild(tm);
+});
+out.appendChild(H.f);
+}
+function fSync(){
+var $=function(i){return document.getElementById(i)};
+$("imv").textContent=P.minI>0?"≥ "+Number(P.minI).toFixed(1):"oprit";
+$("lbv").textContent=P.minL>0?"≥ "+Number(P.minL).toFixed(1):"oprit";
+$("imin").value=P.minI;$("lmin").value=P.minL;$("unr").checked=!!P.unr;$("kids").checked=!!P.hideKids;
+var act=P.minI>0||P.minL>0||P.hideKids;
+$("fbtn").textContent="Filtre"+(act?" •":"")+(P.open?" ▴":" ▾");
+$("fbtn").setAttribute("aria-pressed",P.open?"true":"false");
+$("fpanel").hidden=!P.open;
+$("seenbtn").setAttribute("aria-pressed",P.hideSeen?"true":"false");
 }
 function ui(){
-  var inFilm=!!S.film,ty=document.getElementById("typ");ty.innerHTML="";
-  [["all","Toate"],["independent","Independente"],["multiplex","Multiplex"]].forEach(function(x){
-    ty.appendChild(chip(x[1],S.type===x[0],function(){S.type=x[0];S.day=pickDay();ui()}));
-  });
-  var c=document.getElementById("cin");c.innerHTML="";
-  Object.keys(D.cinemas).forEach(function(k){
-    if(!(k in S.cin)||(S.type!=="all"&&kind(k)!==S.type))return;
-    var ch=chip(D.cinemas[k].name,S.cin[k],function(){S.cin[k]=S.cin[k]?0:1;S.day=pickDay();ui()});
-    var dot=el("i","");dot.style.cssText="display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;flex:none;background:"+(D.cinemas[k].color||"#888");
-    ch.insertBefore(dot,ch.firstChild);c.appendChild(ch);
-  });
-  document.getElementById("wd").hidden=inFilm;
-  var fb=document.getElementById("fbar");fb.hidden=!inFilm;fb.innerHTML="";
-  if(inFilm)fb.appendChild(chip("← Înapoi la program",false,function(){S.film=null;ui()}));
-  var w=document.getElementById("weeks");w.innerHTML="";
-  D.weeks.forEach(function(v){w.appendChild(chip(weekLabel(v),S.week===v,function(){S.week=v;S.day=pickDay();ui()}))});
-  var d=document.getElementById("days");d.innerHTML="";
-  for(var i=0;i<7;i++){(function(v){
-    var b=chip("",S.day===v,function(){S.day=v;ui()},!count(v));
-    b.appendChild(el("span","",dt(v).toLocaleDateString("ro-RO",{weekday:"short"})));
-    b.appendChild(el("b","",String(dt(v).getDate())));
-    d.appendChild(b);
-  })(addDays(S.week,i))}
-  var p=document.getElementById("pr");p.innerHTML="";
-  [["adult","Adult"],["student","Elev / student"],["pensioner","Pensionar"]].forEach(function(x){
-    p.appendChild(chip(x[1],S.tier===x[0],function(){S.tier=x[0];ui()}));
-  });
-  document.getElementById("sold").setAttribute("aria-pressed",S.sold?"true":"false");
-  document.getElementById("upd").textContent="Actualizat "+fmt(D.generated);
-  if(inFilm)filmView();else list();
-  notes();
+var inFilm=!!S.film,ty=document.getElementById("typ");ty.innerHTML="";
+[["all","Toate"],["independent","Independente"],["multiplex","Multiplex"]].forEach(function(x){
+ty.appendChild(chip(x[1],S.type===x[0],function(){S.type=x[0];S.day=pickDay();ui()}));
+});
+var c=document.getElementById("cin");c.innerHTML="";
+Object.keys(D.cinemas).forEach(function(k){
+if(!(k in S.cin)||(S.type!=="all"&&kind(k)!==S.type))return;
+var ch=chip(D.cinemas[k].name,S.cin[k],function(){S.cin[k]=S.cin[k]?0:1;S.day=pickDay();ui()});
+var dot=el("i","");dot.style.cssText="display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;flex:none;background:"+(D.cinemas[k].color||"#888");
+ch.insertBefore(dot,ch.firstChild);c.appendChild(ch);
+});
+document.getElementById("wd").hidden=inFilm;
+var fb=document.getElementById("fbar");fb.hidden=!inFilm;fb.innerHTML="";
+if(inFilm)fb.appendChild(chip("← Înapoi la program",false,function(){S.film=null;ui()}));
+var w=document.getElementById("weeks");w.innerHTML="";
+D.weeks.forEach(function(v){w.appendChild(chip(weekLabel(v),S.week===v,function(){S.week=v;S.day=pickDay();ui()}))});
+var d=document.getElementById("days");d.innerHTML="";
+for(var i=0;i<7;i++){(function(v){
+var b=chip("",S.day===v,function(){S.day=v;ui()},!count(v));
+b.appendChild(el("span","",dt(v).toLocaleDateString("ro-RO",{weekday:"short"})));
+b.appendChild(el("b","",String(dt(v).getDate())));
+d.appendChild(b);
+})(addDays(S.week,i))}
+var p=document.getElementById("pr");p.innerHTML="";
+[["adult","Adult"],["student","Elev / student"],["pensioner","Pensionar"]].forEach(function(x){
+p.appendChild(chip(x[1],S.tier===x[0],function(){S.tier=x[0];ui()}));
+});
+document.getElementById("sold").setAttribute("aria-pressed",S.sold?"true":"false");
+fSync();
+document.getElementById("upd").textContent="Actualizat "+fmt(D.generated);
+if(inFilm)filmView();else list();
+notes();
 }
 function suggest(q){
-  q=nz(q);if(q.length<2)return [];
-  var out=[];
-  FI.forEach(function(f){
-    var sc=0,words=(" "+f.t+" "+f.o).split(" ");
-    if(f.t.indexOf(q)===0)sc=4;
-    else if(words.some(function(w){return w&&w.indexOf(q)===0}))sc=3;
-    else if(f.t.indexOf(q)>=0||f.o.indexOf(q)>=0)sc=2;
-    else if(f.d.indexOf(q)>=0)sc=1;
-    if(sc)out.push({k:f.k,F:f.F,n:f.n,sc:sc});
-  });
-  out.sort(function(a,b){return b.sc-a.sc||b.n-a.n});
-  return out.slice(0,8);
+q=nz(q);if(q.length<2)return [];
+var out=[];
+FI.forEach(function(f){
+var sc=0,words=(" "+f.t+" "+f.o).split(" ");
+if(f.t.indexOf(q)===0)sc=4;
+else if(words.some(function(w){return w&&w.indexOf(q)===0}))sc=3;
+else if(f.t.indexOf(q)>=0||f.o.indexOf(q)>=0)sc=2;
+else if(f.d.indexOf(q)>=0)sc=1;
+if(sc)out.push({k:f.k,F:f.F,n:f.n,sc:sc});
+});
+out.sort(function(a,b){return b.sc-a.sc||b.n-a.n});
+return out.slice(0,8);
 }
 function hideSug(){var s=document.getElementById("sug");s.hidden=true;s.innerHTML=""}
 function pick(k){S.film=k;document.getElementById("q").value="";hideSug();ui();if(typeof window!=="undefined"&&window.scrollTo)window.scrollTo(0,0)}
 function showSug(){
-  var q=document.getElementById("q").value,r=suggest(q),s=document.getElementById("sug");
-  s.innerHTML="";
-  if(!r.length){s.hidden=true;return}
-  r.forEach(function(x){
-    var sub=subTitle(x.F);
-    var label=nice(x.F.title)+(sub?" — "+sub:"")+(x.F.year?" ("+x.F.year+")":"");
-    var b=el("button","",label);
-    var sm=[x.F.directors&&x.F.directors.length?"r. "+x.F.directors.join(", "):"",x.n+" proiecții"].filter(Boolean).join(" · ");
-    b.appendChild(el("small","",sm));
-    b.onmousedown=function(e){if(e.preventDefault)e.preventDefault();pick(x.k)};
-    s.appendChild(b);
-  });
-  s.hidden=false;
+var q=document.getElementById("q").value,r=suggest(q),s=document.getElementById("sug");
+s.innerHTML="";
+if(!r.length){s.hidden=true;return}
+r.forEach(function(x){
+var sub=subTitle(x.F);
+var label=nice(cleanT(x.F.title))+(sub?" — "+sub:"")+(x.F.year?" ("+x.F.year+")":"");
+var b=el("button","",label);
+var sm=[x.F.directors&&x.F.directors.length?"r. "+x.F.directors.join(", "):"",x.n+" proiecții"].filter(Boolean).join(" · ");
+b.appendChild(el("small","",sm));
+b.onmousedown=function(e){if(e.preventDefault)e.preventDefault();pick(x.k)};
+s.appendChild(b);
+});
+s.hidden=false;
 }
 function notes(){
 var n=document.getElementById("note");n.innerHTML="";
@@ -331,9 +404,10 @@ if(s.stale)p.appendChild(el("span","warn"," — date vechi, sursa nu a răspuns 
 if(s.error)p.appendChild(el("span","warn"," — eroare la citire"));
 n.appendChild(p);
 });
+n.appendChild(el("p","","Apasă lung pe cardul unui film ca să-l marchezi ca văzut. Se salvează doar în browserul tău."));
 n.appendChild(el("p","","† Reducerea se acordă doar la casa de bilete a cinematografului, pe baza unui act doveditor."));
 n.appendChild(el("p","","* Nu am găsit un tarif redus pentru această proiecție; se arată prețul de adult."));
-n.appendChild(el("p","","Biletele online se cumpără pe site-ul fiecărui cinema. Posterele provin de la TMDB sau, când filmul nu e găsit acolo, de la Eventbook."));
+n.appendChild(el("p","","Biletele online se cumpără pe site-ul fiecărui cinema. Detaliile filmelor (poster, titlu, regie, durată) provin de la TMDB, vârsta din registrul CNC, iar când filmul nu e găsit acolo, de la paginile cinematografelor."));
 if(Object.keys(D.films).some(function(k){return D.films[k].imdb_rating}))n.appendChild(el("p","","Information courtesy of IMDb (https://www.imdb.com). Used with permission."));
 if(Object.keys(D.films).some(function(k){return D.films[k].lb_rating}))n.appendChild(el("p","","Notele Letterboxd provin de pe letterboxd.com, marcă a Letterboxd Limited."));
 var t=el("div","tmdb"),im=el("img");im.src="tmdb-logo.svg";im.alt="TMDB";im.onerror=function(){im.style.display="none"};
@@ -341,32 +415,43 @@ t.appendChild(im);t.appendChild(el("p","","This website uses TMDB and the TMDB A
 n.appendChild(t);
 }
 function load(){
-  fetch("data/screenings.json?"+Date.now()).then(function(r){
-    if(!r.ok)throw new Error(r.status);return r.json();
-  }).then(function(d){
-    D=d;D.films=D.films||{};var t=today(),ws={},cnt={};
-    D.screenings=D.screenings.filter(function(s){return s.date>=t});
-    D.screenings.forEach(function(s){S.cin[s.cinema]=1;ws[weekStart(s.date)]=1;var k=fk(s);cnt[k]=(cnt[k]||0)+1});
-    FI=Object.keys(cnt).map(function(k){
-      var F=D.films[k]||{title:(D.screenings.filter(function(s){return fk(s)===k})[0]||{}).title||""};
-      var extra=[F.original_title,F.raw_original_title,F.en_title].map(nz).filter(Boolean).join(" ");
-      return {k:k,F:F,n:cnt[k],t:nz(F.title),o:extra,d:nz((F.directors||[]).join(" "))};
-    });
-    D.weeks=Object.keys(ws).sort();
-    S.week=ws[weekStart(t)]?weekStart(t):D.weeks[0];
-    S.day=pickDay();
-    ui();
-  }).catch(function(e){
-    document.getElementById("upd").textContent="Nu am putut încărca programul ("+e.message+"). Încearcă mai târziu.";
-  });
+fetch("data/screenings.json?"+Date.now()).then(function(r){
+if(!r.ok)throw new Error(r.status);return r.json();
+}).then(function(d){
+D=d;D.films=D.films||{};var t=today(),ws={},cnt={};
+D.screenings=D.screenings.filter(function(s){return s.date>=t});
+D.screenings.forEach(function(s){
+S.cin[s.cinema]=1;ws[weekStart(s.date)]=1;var k=fk(s);cnt[k]=(cnt[k]||0)+1;
+var ct=cleanT(s.title);if(!LT[k]||ct.length>LT[k].length)LT[k]=ct;
+});
+FI=Object.keys(cnt).map(function(k){
+var F=D.films[k]||{title:(D.screenings.filter(function(s){return fk(s)===k})[0]||{}).title||""};
+var extra=[F.original_title,F.raw_original_title,F.en_title].map(nz).filter(Boolean).join(" ");
+return {k:k,F:F,n:cnt[k],t:nz(cleanT(F.title)),o:extra,d:nz((F.directors||[]).join(" "))};
+});
+D.weeks=Object.keys(ws).sort();
+S.week=ws[weekStart(t)]?weekStart(t):D.weeks[0];
+S.day=pickDay();
+ui();
+}).catch(function(e){
+document.getElementById("upd").textContent="Nu am putut încărca programul ("+e.message+"). Încearcă mai târziu.";
+});
 }
-document.getElementById("sold").onclick=function(){S.sold=!S.sold;S.day=pickDay();ui()};
+function rerun(){S.day=pickDay();ui()}
+document.getElementById("sold").onclick=function(){S.sold=!S.sold;rerun()};
+document.getElementById("seenbtn").onclick=function(){P.hideSeen=!P.hideSeen;svP();rerun()};
+document.getElementById("fbtn").onclick=function(){P.open=!P.open;fSync()};
+document.getElementById("imin").addEventListener("input",function(){P.minI=parseFloat(this.value)||0;svP();rerun()});
+document.getElementById("lmin").addEventListener("input",function(){P.minL=parseFloat(this.value)||0;svP();rerun()});
+document.getElementById("unr").addEventListener("change",function(){P.unr=this.checked;svP();rerun()});
+document.getElementById("kids").addEventListener("change",function(){P.hideKids=this.checked;svP();rerun()});
 var qi=document.getElementById("q");
 qi.addEventListener("input",showSug);
 qi.addEventListener("keydown",function(e){
-  if(e.key==="Enter"){var r=suggest(qi.value);if(r[0])pick(r[0].k)}else if(e.key==="Escape")hideSug();
+if(e.key==="Enter"){var r=suggest(qi.value);if(r[0])pick(r[0].k)}else if(e.key==="Escape")hideSug();
 });
 document.addEventListener("click",function(e){if(!e.target.closest||!e.target.closest(".srch"))hideSug()});
+ldP();
 load();
 </script>
 </body>
