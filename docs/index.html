@@ -25,7 +25,8 @@ button.chip:focus-visible,a:focus-visible{outline:2px solid var(--ac);outline-of
 .days b{display:block;font-size:17px}
 .days span{font-size:11px;text-transform:uppercase;letter-spacing:.03em}
 .lbl{font-size:13px;color:var(--mu);margin:6px 0 2px}
-.film{display:flex;gap:12px;background:var(--sf);border:1px solid var(--ln);border-radius:8px;padding:10px 12px;margin:10px 0}
+.film{background:var(--sf);border:1px solid var(--ln);border-radius:8px;padding:10px 12px;margin:10px 0}
+.fhead{display:flex;gap:12px;align-items:flex-start}
 .pos{flex:none;width:52px;height:78px;border-radius:3px;object-fit:cover;background:var(--ln);display:grid;place-items:center;font:700 20px Georgia,serif;color:var(--mu)}
 .info{flex:1;min-width:0}
 .film h2{font:700 18px/1.25 Georgia,"Times New Roman",serif;margin:0}
@@ -179,9 +180,9 @@ function brand(file,alt,url,val,cls){
   return a;
 }
 function head(k,rs){
-  var F=D.films[k]||{title:rs[0].title},f=el("section","film"),info=el("div","info"),title=nice(F.title||rs[0].title);
-  if(F.poster){var im=el("img","pos");im.src=F.poster;im.alt="";im.loading="lazy";im.onerror=function(){im.replaceWith(el("div","pos",title.charAt(0)))};f.appendChild(im)}
-  else f.appendChild(el("div","pos",title.charAt(0)));
+  var F=D.films[k]||{title:rs[0].title},f=el("section","film"),fh=el("div","fhead"),info=el("div","info"),title=nice(F.title||rs[0].title);
+  if(F.poster){var im=el("img","pos");im.src=F.poster;im.alt="";im.loading="lazy";im.onerror=function(){im.replaceWith(el("div","pos",title.charAt(0)))};fh.appendChild(im)}
+  else fh.appendChild(el("div","pos",title.charAt(0)));
   var h=el("h2","",title),age=rs.map(function(s){return s.age}).filter(Boolean)[0];
   if(age)h.appendChild(el("span","bd",age));info.appendChild(h);
   var sub=subTitle(F);
@@ -197,6 +198,16 @@ function head(k,rs){
     if(i){var sp=el("span","sep","·");sp.setAttribute("aria-hidden","true");meta.appendChild(sp)}
     meta.appendChild(p);
   });
+  if(parts.length)info.appendChild(meta);
+  fh.appendChild(info);f.appendChild(fh);
+  var seen={};
+  rs.forEach(function(s){
+    var l=noteInfo(s.note).l;if(!l)return;
+    var tx=(rs.length>1?s.time+" · ":"")+nice(l);
+    if(!seen[tx]){seen[tx]=1;f.appendChild(el("p","evn",tx))}
+  });
+  return {f:f,info:f,F:F};
+}
   if(parts.length)info.appendChild(meta);
   var seen={};
   rs.forEach(function(s){
