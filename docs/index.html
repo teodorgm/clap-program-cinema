@@ -39,7 +39,7 @@ button.chip:focus-visible,a:focus-visible{outline:2px solid var(--ac);outline-of
 .meta a.br img{height:12px;width:auto;display:block;flex:none;transform:translateY(1.5px)}
 .meta a.br.lb img{height:11px;transform:translateY(1px)}
 .bd{display:inline-block;border:1px solid var(--ln);border-radius:4px;font:600 11px/1 system-ui,sans-serif;padding:2px 4px;margin-left:6px;vertical-align:2px;color:var(--mu)}
-.tm{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;align-items:flex-start}
+.tm{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:flex-start}
 .it{display:flex;flex-direction:column;gap:2px;width:80px}
 .cn{font-size:11px;color:var(--mu);display:flex;align-items:center;gap:4px;white-space:nowrap;overflow:hidden}
 .cn i{flex:none;width:7px;height:7px;border-radius:50%;background:var(--cc)}
@@ -59,7 +59,7 @@ a.t:hover small{color:inherit}
 .sug small{display:block;color:var(--mu);font-size:12px}
 .more{margin-top:8px;border:1px dashed var(--ln);background:none;color:var(--mu);border-radius:6px;padding:4px 10px;font:inherit;font-size:13px;cursor:pointer}
 .tm[hidden]{display:none}
-.evn{margin:3px 0 0;font-size:13px;color:var(--mu);font-style:italic;line-height:1.35}
+.evn{margin:6px 0 0;font-size:13px;color:var(--mu);font-style:italic;line-height:1.35}
 .dh{font:600 13px system-ui,sans-serif;color:var(--mu);margin:12px 0 0;text-transform:capitalize}
 .fb{display:flex;align-items:center;gap:10px;margin:2px 0 6px}
 .empty{padding:28px 8px;color:var(--mu);text-align:center}
@@ -207,16 +207,6 @@ function head(k,rs){
     if(!seen[tx]){seen[tx]=1;f.appendChild(el("p","evn",tx))}
   });
   return {f:f,info:f,F:F};
-}
-  if(parts.length)info.appendChild(meta);
-  var seen={};
-  rs.forEach(function(s){
-    var l=noteInfo(s.note).l;if(!l)return;
-    var tx=(rs.length>1?s.time+" · ":"")+nice(l);
-    if(!seen[tx]){seen[tx]=1;info.appendChild(el("p","evn",tx))}
-  });
-  f.appendChild(info);
-  return {f:f,info:info,F:F};
 }
 function sortRs(rs){return rs.sort(function(x,y){return tk(x.time)<tk(y.time)?-1:tk(x.time)>tk(y.time)?1:(x.cinema<y.cinema?-1:1)})}
 function fill(box,rs,F,isToday,now){rs.forEach(function(s){box.appendChild(itemEl(s,F,isToday&&s.time<now))})}
