@@ -32,6 +32,8 @@ button.chip:focus-visible,a:focus-visible{outline:2px solid var(--ac);outline-of
 .orig{margin:0;font-size:13px;color:var(--mu);font-style:italic;line-height:1.3}
 .meta{color:var(--mu);font-size:13px;margin:2px 0 0;line-height:1.35}
 .meta a{color:inherit;text-decoration:underline;text-decoration-color:var(--ln)}
+.meta a.br{display:inline-flex;align-items:center;gap:4px;text-decoration:none}
+.meta a.br img{height:13px;width:auto;flex:none}
 .bd{display:inline-block;border:1px solid var(--ln);border-radius:4px;font:600 11px/1 system-ui,sans-serif;padding:2px 4px;margin-left:6px;vertical-align:2px;color:var(--mu)}
 .tm{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;align-items:flex-start}
 .it{display:flex;flex-direction:column;gap:2px;width:80px}
@@ -166,6 +168,13 @@ function itemEl(s,F,past){
   if(nt){var n=el("div","nt",nt);if(s.note)n.title=s.note;it.appendChild(n)}
   return it;
 }
+  function brand(file,alt,url,val){
+  var a=el("a","br");a.href=url;a.target="_blank";a.rel="noopener";a.title=alt+" "+val;
+  var im=el("img");im.src=file;im.alt=alt;
+  im.onerror=function(){im.replaceWith(document.createTextNode(alt))};
+  a.appendChild(im);a.appendChild(document.createTextNode(val));
+  return a;
+}
 function head(k,rs){
   var F=D.films[k]||{title:rs[0].title},f=el("section","film"),info=el("div","info"),title=nice(F.title||rs[0].title);
   if(F.poster){var im=el("img","pos");im.src=F.poster;im.alt="";im.loading="lazy";im.onerror=function(){im.replaceWith(el("div","pos",title.charAt(0)))};f.appendChild(im)}
@@ -179,8 +188,8 @@ function head(k,rs){
   if(F.year)parts.push(document.createTextNode(F.year));
   var rt=F.runtime||rs.map(function(s){return s.runtime}).filter(Boolean)[0];
   if(rt)parts.push(document.createTextNode(rt+" min"));
-  if(F.imdb_rating){var a1=el("a","","IMDb "+F.imdb_rating.toFixed(1));a1.href="https://www.imdb.com/title/"+F.imdb_id+"/";a1.target="_blank";a1.rel="noopener";parts.push(a1)}
-  if(F.lb_rating){var a2=el("a","","Letterboxd "+F.lb_rating.toFixed(1));a2.href="https://letterboxd.com/tmdb/"+F.tmdb_id+"/";a2.target="_blank";a2.rel="noopener";parts.push(a2)}
+  if(F.imdb_rating)parts.push(brand("imdb-logo.svg","IMDb","https://www.imdb.com/title/"+F.imdb_id+"/",F.imdb_rating.toFixed(1)));
+  if(F.lb_rating)parts.push(brand("letterboxd-logo.svg","Letterboxd","https://letterboxd.com/tmdb/"+F.tmdb_id+"/",F.lb_rating.toFixed(1)));
   parts.forEach(function(p,i){if(i)meta.appendChild(document.createTextNode(" · "));meta.appendChild(p)});
   if(parts.length)info.appendChild(meta);
   var seen={};
@@ -307,7 +316,7 @@ function showSug(){
 function notes(){
   var n=document.getElementById("note");n.innerHTML="";
   Object.keys(D.sources).forEach(function(k){
-    var s=D.sources[k];if(!(k in S.cin)&&!s.stale&&!s.error)return;
+    if(!s.stale&&!s.error&&fmt(s.updated)===fmt(D.generated))return;
     var p=el("p","",s.name+": actualizat "+fmt(s.updated));
     if(s.stale)p.appendChild(el("span","warn"," — date vechi, sursa nu a răspuns la ultima verificare"));
     if(s.error)p.appendChild(el("span","warn"," — eroare la citire"));
@@ -317,8 +326,9 @@ function notes(){
   n.appendChild(el("p","","* Nu am găsit un tarif redus pentru această proiecție; se arată prețul de adult."));
   n.appendChild(el("p","","Biletele online se cumpără pe site-ul fiecărui cinema. Posterele provin de la TMDB sau, când filmul nu e găsit acolo, de la Eventbook."));
   if(Object.keys(D.films).some(function(k){return D.films[k].imdb_rating}))n.appendChild(el("p","","Information courtesy of IMDb (https://www.imdb.com). Used with permission."));
+  if(Object.keys(D.films).some(function(k){return D.films[k].lb_rating}))n.appendChild(el("p","","Notele Letterboxd provin de pe letterboxd.com, marcă a Letterboxd Limited."));
   var t=el("div","tmdb"),im=el("img");im.src="tmdb-logo.svg";im.alt="TMDB";im.onerror=function(){im.style.display="none"};
-  t.appendChild(im);t.appendChild(el("p","","This product uses the TMDB API but is not endorsed or certified by TMDB."));
+  t.appendChild(im);t.appendChild(el("p","","This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB."));
   n.appendChild(t);
 }
 function load(){
