@@ -25,8 +25,7 @@ button.chip:focus-visible,a:focus-visible{outline:2px solid var(--ac);outline-of
 .days b{display:block;font-size:17px}
 .days span{font-size:11px;text-transform:uppercase;letter-spacing:.03em}
 .lbl{font-size:13px;color:var(--mu);margin:6px 0 2px}
-.film{background:var(--sf);border:1px solid var(--ln);border-radius:8px;padding:10px 12px;margin:10px 0}
-.fhead{display:flex;gap:12px;align-items:flex-start}
+.film{display:flex;gap:12px;background:var(--sf);border:1px solid var(--ln);border-radius:8px;padding:10px 12px;margin:10px 0}
 .pos{flex:none;width:52px;height:78px;border-radius:3px;object-fit:cover;background:var(--ln);display:grid;place-items:center;font:700 20px Georgia,serif;color:var(--mu)}
 .info{flex:1;min-width:0}
 .film h2{font:700 18px/1.25 Georgia,"Times New Roman",serif;margin:0}
@@ -39,7 +38,7 @@ button.chip:focus-visible,a:focus-visible{outline:2px solid var(--ac);outline-of
 .meta a.br img{height:12px;width:auto;display:block;flex:none;transform:translateY(1.5px)}
 .meta a.br.lb img{height:11px;transform:translateY(1px)}
 .bd{display:inline-block;border:1px solid var(--ln);border-radius:4px;font:600 11px/1 system-ui,sans-serif;padding:2px 4px;margin-left:6px;vertical-align:2px;color:var(--mu)}
-.tm{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:flex-start}
+.tm{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;align-items:flex-start}
 .it{display:flex;flex-direction:column;gap:2px;width:80px}
 .cn{font-size:11px;color:var(--mu);display:flex;align-items:center;gap:4px;white-space:nowrap;overflow:hidden}
 .cn i{flex:none;width:7px;height:7px;border-radius:50%;background:var(--cc)}
@@ -59,7 +58,7 @@ a.t:hover small{color:inherit}
 .sug small{display:block;color:var(--mu);font-size:12px}
 .more{margin-top:8px;border:1px dashed var(--ln);background:none;color:var(--mu);border-radius:6px;padding:4px 10px;font:inherit;font-size:13px;cursor:pointer}
 .tm[hidden]{display:none}
-.evn{margin:6px 0 0;font-size:13px;color:var(--mu);font-style:italic;line-height:1.35}
+.evn{margin:3px 0 0;font-size:13px;color:var(--mu);font-style:italic;line-height:1.35}
 .dh{font:600 13px system-ui,sans-serif;color:var(--mu);margin:12px 0 0;text-transform:capitalize}
 .fb{display:flex;align-items:center;gap:10px;margin:2px 0 6px}
 .empty{padding:28px 8px;color:var(--mu);text-align:center}
@@ -180,9 +179,9 @@ function brand(file,alt,url,val,cls){
   return a;
 }
 function head(k,rs){
-  var F=D.films[k]||{title:rs[0].title},f=el("section","film"),fh=el("div","fhead"),info=el("div","info"),title=nice(F.title||rs[0].title);
-  if(F.poster){var im=el("img","pos");im.src=F.poster;im.alt="";im.loading="lazy";im.onerror=function(){im.replaceWith(el("div","pos",title.charAt(0)))};fh.appendChild(im)}
-  else fh.appendChild(el("div","pos",title.charAt(0)));
+  var F=D.films[k]||{title:rs[0].title},f=el("section","film"),info=el("div","info"),title=nice(F.title||rs[0].title);
+  if(F.poster){var im=el("img","pos");im.src=F.poster;im.alt="";im.loading="lazy";im.onerror=function(){im.replaceWith(el("div","pos",title.charAt(0)))};f.appendChild(im)}
+  else f.appendChild(el("div","pos",title.charAt(0)));
   var h=el("h2","",title),age=rs.map(function(s){return s.age}).filter(Boolean)[0];
   if(age)h.appendChild(el("span","bd",age));info.appendChild(h);
   var sub=subTitle(F);
@@ -199,14 +198,14 @@ function head(k,rs){
     meta.appendChild(p);
   });
   if(parts.length)info.appendChild(meta);
-  fh.appendChild(info);f.appendChild(fh);
   var seen={};
   rs.forEach(function(s){
     var l=noteInfo(s.note).l;if(!l)return;
     var tx=(rs.length>1?s.time+" · ":"")+nice(l);
-    if(!seen[tx]){seen[tx]=1;f.appendChild(el("p","evn",tx))}
+    if(!seen[tx]){seen[tx]=1;info.appendChild(el("p","evn",tx))}
   });
-  return {f:f,info:f,F:F};
+  f.appendChild(info);
+  return {f:f,info:info,F:F};
 }
 function sortRs(rs){return rs.sort(function(x,y){return tk(x.time)<tk(y.time)?-1:tk(x.time)>tk(y.time)?1:(x.cinema<y.cinema?-1:1)})}
 function fill(box,rs,F,isToday,now){rs.forEach(function(s){box.appendChild(itemEl(s,F,isToday&&s.time<now))})}
