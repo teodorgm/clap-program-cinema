@@ -308,8 +308,9 @@ def is_kids(movie, age, items):
         return False
     if us == "G" or age == "AG":
         return True
-    dubbed_only = bool(items) and all(s.get("dubbed") for s in items)
-    return 16 in g and 10751 in g and dubbed_only
+    n = len(items)
+    dub_share = (sum(1 for s in items if s.get("dubbed")) / n) if n else 0
+    return 16 in g and 10751 in g and dub_share >= 0.6
 def details(mid, prev=None):
     d = api(
         f"/movie/{mid}",
@@ -763,6 +764,7 @@ def main():
     cache.setdefault("search", {})
     cache.setdefault("pages", {})
     cache.setdefault("movies", {})
+
     try:
         over = {norm(k): v for k, v in json.loads(OVERRIDES.read_text("utf-8")).items()}
         print(f"Overrides: {len(over)} intrări citite din {OVERRIDES.resolve()}")
@@ -772,6 +774,7 @@ def main():
     except Exception as e:
         over = {}
         print("ATENȚIE: overrides.json are o eroare și e ignorat complet:", repr(e))
+    nonfilm_codes = {"n", "nf", "nu", "nonfilm"}
 
     cnc_reg = None
     try:
@@ -799,7 +802,7 @@ def main():
         if m_age:
             s["age"] = s.get("age") or norm_age(m_age.group(1) + "+")
             s["title"] = AGE_TAG.sub("", s["title"]).strip()
-    
+
     titles = sorted({s["title"] for s in data["screenings"]})
     by_title = {}
     for s in data["screenings"]:
@@ -808,6 +811,7 @@ def main():
     errors = 0
     films = {}
     film_ctx = {}
+    kids_forced = {}
     work = []
     for g in groups(titles):
         its = [s for t in g for s in by_title[t]]
@@ -822,10 +826,20 @@ def main():
 
     for grp, items, tag in work:
         mid, kind, why, cnc_info = None, None, "", None
+        is_nonfilm, kids_ov = False, None
         for t in grp:
             nt = norm(t)
             if nt in over:
-                mid, kind, why = (over[nt] or None), "manual", "override manual"
+                v = over[nt]
+                if isinstance(v, str) and v.strip().lower() in nonfilm_codes:
+                    kind, is_nonfilm, why = "manual", True, "marcat ca „nu e film”"
+                    break
+                if isinstance(v, dict):
+                    kids_ov = v.get("kids")
+                    if "id" not in v:  # doar marcaj pentru copii; potrivirea rămâne automată
+                        break
+                    v = v.get("id")
+                kind, mid, why = "manual", (v or None), "override manual"
                 break
         if use_tmdb and mid is None and kind != "manual":
             try:
@@ -852,6 +866,7 @@ def main():
             else:
                 movie = prev_m
 
+        # Vârsta: CNC are prioritate (potrivire exactă), altfel eticheta cinematografului, uniformizată
         cnc_age = norm_age(cnc_info["age"]) if cnc_info and cnc_info.get("age") else None
         for s in items:
             own = norm_age(s.get("age"))
@@ -859,10 +874,17 @@ def main():
                 s["age"] = cnc_age
             elif own:
                 s["age"] = own
+
+        # Evenimente (dezbateri, programe cu '+'): titlul evenimentului rămâne ca notă sub titlul filmului
         if movie:
+            movie_norms = {norm(x) for x in [movie.get("title"), movie.get("original_title"), movie.get("en_title"),
+                                             movie.get("ro_title")] + (movie.get("alt_titles") or [])
+                           + ((cnc_info.get("ro", []) + cnc_info.get("orig", [])) if cnc_info else []) if norm(x)}
             for s in items:
                 t0 = s.get("title") or ""
-                if (not parts(t0)) or NON_MOVIE_EVENT.search(norm(t0)):
+                n0 = norm(t0)
+                same_title = any(n0 == mt or n0.startswith(mt + " ") or mt.startswith(n0 + " ") for mt in movie_norms)
+                if (not parts(t0)) or (NON_MOVIE_EVENT.search(n0) and not same_title):
                     note0 = (s.get("note") or "").strip()
                     s["note"] = t0 if not note0 else (t0 if norm(note0) in norm(t0) else f"{t0} · {note0}")
 
@@ -890,7 +912,7 @@ def main():
                 "runtime": movie["runtime"] or rt_scr,
                 "source": "tmdb",
             })
-            print(f"  {kind:12} {label!r} -> #{mid} {display_title!r} (sub: {display_sub!r}) ({movie['year']})  [{why}]")
+            print(f"  {kind:12} {label!r} -> #{mid} {display_title!r} (sub: {display_sub!r}) ({movie['year']}) [{why}]")
             ctx = film_ctx.setdefault(key, {"movie": movie, "cnc": None, "parts": [], "items": []})
             ctx["parts"] += cinema_parts
             ctx["items"] += items
@@ -922,15 +944,31 @@ def main():
                 "imdb_id": None,
                 "runtime": rt_fb,
                 "source": "eventbook",
+                "nonfilm": is_nonfilm,
             })
-            print(f"  NEPOTRIVIT   {label!r}   [{why}]   cheie overrides.json: {norm(grp[0])!r}")
+            if is_nonfilm:
+                print(f"  NU E FILM    {label!r}")
+            else:
+                print(f"  NEPOTRIVIT {label!r} [{why}] cheie overrides.json: {norm(grp[0])!r}")
+        if kids_ov is not None:
+            kids_forced[key] = bool(kids_ov)
         for s in items:
             s["film"] = key
-        for key, ctx in film_ctx.items():
-            t_main, t_sub = resolve_display_titles(ctx["movie"], ctx["cnc"], fix_titles(ctx["parts"]))
-            films[key]["title"], films[key]["original_title"] = t_main, t_sub
-            ages = [s.get("age") for s in ctx["items"] if s.get("age")]
-            films[key]["kids"] = is_kids(ctx["movie"], ages[0] if ages else None, ctx["items"])
+
+    for key, ctx in film_ctx.items():
+        t_main, t_sub = resolve_display_titles(ctx["movie"], ctx["cnc"], fix_titles(ctx["parts"]))
+        films[key]["title"], films[key]["original_title"] = t_main, t_sub
+        ages = [s.get("age") for s in ctx["items"] if s.get("age")]
+        age0 = ages[0] if ages else None
+        films[key]["kids"] = is_kids(ctx["movie"], age0, ctx["items"])
+        gset = set(ctx["movie"].get("genres") or [])
+        if not films[key]["kids"] and (gset & {16, 10751}):
+            n_dub = sum(1 for s in ctx["items"] if s.get("dubbed"))
+            print(f"  COPII? nu: {t_main!r} | genuri {sorted(gset)} | US {ctx['movie'].get('cert_us') or '-'} | "
+                  f"vârstă {age0 or '-'} | dublat {n_dub}/{len(ctx['items'])}")
+    for key, val in kids_forced.items():
+        if key in films:
+            films[key]["kids"] = val
 
     # Note IMDb (datasets) și, opțional, Letterboxd
     ids = {f["imdb_id"] for f in films.values() if f.get("imdb_id")}
@@ -943,6 +981,7 @@ def main():
             print(f"IMDb: note găsite pentru {len(r)} din {len(ids)} filme.")
         except Exception as e:
             print("IMDb: nu am putut citi notele:", repr(e))
+
     if USE_LB:
         blocked = False
         for f in films.values():
@@ -968,7 +1007,8 @@ def main():
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1), "utf-8")
     n_t = sum(1 for f in films.values() if f["source"] == "tmdb")
-    print(f"\nFilme: {len(films)} (TMDB: {n_t}, doar Eventbook: {len(films) - n_t}) | erori TMDB: {errors}")
+    n_x = sum(1 for f in films.values() if f.get("nonfilm"))
+    print(f"\nFilme: {len(films)} (TMDB: {n_t}, doar Eventbook: {len(films) - n_t}, nu sunt filme: {n_x}) | erori TMDB: {errors}")
 
 
 if __name__ == "__main__":
