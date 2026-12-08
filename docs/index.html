@@ -68,7 +68,9 @@ a.t:hover small{color:inherit}
 .fpanel[hidden]{display:none}
 .fl{display:grid;gap:4px;font-size:13px;color:var(--mu)}
 .fl b{color:var(--tx);font-weight:600}
-.fl input[type=range]{width:100%;accent-color:var(--ac)}
+.fl input[type=range]{flex:1;min-width:0;accent-color:var(--ac)}
+.sl{display:flex;align-items:center;gap:12px}
+.sl input[type=number]{width:70px;flex:none;padding:6px 8px;border:1px solid var(--ln);border-radius:8px;background:var(--bg);color:var(--tx);font:inherit;font-size:15px;text-align:center}
 .fc{display:flex;align-items:center;gap:8px;font-size:14px;cursor:pointer}
 .note{font-size:13px;color:var(--mu);border-top:1px solid var(--ln);margin-top:28px;padding-top:14px}
 .note p{margin:0 0 8px}
@@ -101,8 +103,8 @@ a.t:hover small{color:inherit}
 <div class="row" id="pr"></div>
 <div class="row"><button class="chip" id="sold" aria-pressed="false">Ascunde sold out</button><button class="chip" id="seenbtn" aria-pressed="false">Ascunde filmele văzute</button><button class="chip" id="fbtn" aria-pressed="false">Filtre ▾</button></div>
 <div class="fpanel" id="fpanel" hidden>
-<label class="fl"><span>IMDb minim: <b id="imv">oprit</b></span><input type="range" id="imin" min="0" max="9" step="0.1" value="0"></label>
-<label class="fl"><span>Letterboxd minim: <b id="lbv">oprit</b></span><input type="range" id="lmin" min="0" max="4.5" step="0.1" value="0"></label>
+<div class="fl"><span>IMDb minim: <b id="imv">oprit</b></span><div class="sl"><input type="range" id="imin" min="0" max="10" step="0.1" value="0" aria-label="IMDb minim (slider)"><input type="number" id="imn" min="0" max="10" step="0.1" inputmode="decimal" placeholder="0" aria-label="IMDb minim (număr)"></div></div>
+<div class="fl"><span>Letterboxd minim: <b id="lbv">oprit</b></span><div class="sl"><input type="range" id="lmin" min="0" max="5" step="0.1" value="0" aria-label="Letterboxd minim (slider)"><input type="number" id="lmn" min="0" max="5" step="0.1" inputmode="decimal" placeholder="0" aria-label="Letterboxd minim (număr)"></div></div>
 <label class="fc"><input type="checkbox" id="unr" checked> Arată și filmele fără notă</label>
 <label class="fc"><input type="checkbox" id="kids"> Ascunde filmele pentru copii</label>
 </div>
@@ -322,7 +324,11 @@ function fSync(){
 var $=function(i){return document.getElementById(i)};
 $("imv").textContent=P.minI>0?"≥ "+Number(P.minI).toFixed(1):"oprit";
 $("lbv").textContent=P.minL>0?"≥ "+Number(P.minL).toFixed(1):"oprit";
-$("imin").value=P.minI;$("lmin").value=P.minL;$("unr").checked=!!P.unr;$("kids").checked=!!P.hideKids;
+if(document.activeElement!==$("imin"))$("imin").value=P.minI;
+if(document.activeElement!==$("lmin"))$("lmin").value=P.minL;
+if(document.activeElement!==$("imn"))$("imn").value=P.minI>0?P.minI:"";
+if(document.activeElement!==$("lmn"))$("lmn").value=P.minL>0?P.minL:"";
+$("unr").checked=!!P.unr;$("kids").checked=!!P.hideKids;
 var act=P.minI>0||P.minL>0||P.hideKids;
 $("fbtn").textContent="Filtre"+(act?" •":"")+(P.open?" ▴":" ▾");
 $("fbtn").setAttribute("aria-pressed",P.open?"true":"false");
@@ -441,8 +447,13 @@ function rerun(){S.day=pickDay();ui()}
 document.getElementById("sold").onclick=function(){S.sold=!S.sold;rerun()};
 document.getElementById("seenbtn").onclick=function(){P.hideSeen=!P.hideSeen;svP();rerun()};
 document.getElementById("fbtn").onclick=function(){P.open=!P.open;fSync()};
-document.getElementById("imin").addEventListener("input",function(){P.minI=parseFloat(this.value)||0;svP();rerun()});
-document.getElementById("lmin").addEventListener("input",function(){P.minL=parseFloat(this.value)||0;svP();rerun()});
+function numVal(v,max){var x=parseFloat(String(v).replace(",","."));return isNaN(x)?0:Math.min(max,Math.max(0,Math.round(x*10)/10))}
+document.getElementById("imin").addEventListener("input",function(){P.minI=numVal(this.value,10);svP();rerun()});
+document.getElementById("lmin").addEventListener("input",function(){P.minL=numVal(this.value,5);svP();rerun()});
+document.getElementById("imn").addEventListener("input",function(){P.minI=numVal(this.value,10);svP();rerun()});
+document.getElementById("lmn").addEventListener("input",function(){P.minL=numVal(this.value,5);svP();rerun()});
+document.getElementById("imn").addEventListener("change",function(){this.value=P.minI>0?P.minI:"";fSync()});
+document.getElementById("lmn").addEventListener("change",function(){this.value=P.minL>0?P.minL:"";fSync()});
 document.getElementById("unr").addEventListener("change",function(){P.unr=this.checked;svP();rerun()});
 document.getElementById("kids").addEventListener("change",function(){P.hideKids=this.checked;svP();rerun()});
 var qi=document.getElementById("q");
