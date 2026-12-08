@@ -64,6 +64,7 @@ a.t:hover small{color:inherit}
 .dh{font:600 13px system-ui,sans-serif;color:var(--mu);margin:12px 0 0;text-transform:capitalize}
 .fb{display:flex;align-items:center;gap:10px;margin:2px 0 6px}
 .empty{padding:28px 8px;color:var(--mu);text-align:center}
+.sec{font:600 13px system-ui,sans-serif;color:var(--mu);text-transform:uppercase;letter-spacing:.05em;margin:26px 0 4px;padding-top:14px;border-top:1px solid var(--ln)}
 .fpanel{border:1px solid var(--ln);background:var(--sf);border-radius:10px;padding:10px 14px;margin:2px 0 8px;display:grid;gap:10px}
 .fpanel[hidden]{display:none}
 .fl{display:grid;gap:4px;font-size:13px;color:var(--mu)}
@@ -171,6 +172,7 @@ function pass(s){
 if(S.film)return true;
 var k=fk(s),F=D.films[k]||{};
 if(P.hideSeen&&SEEN[k])return false;
+if(F.nonfilm)return true;
 if(P.hideKids&&F.kids)return false;
 if(P.minI>0&&(F.imdb_rating!=null?F.imdb_rating<P.minI:!P.unr))return false;
 if(P.minL>0&&(F.lb_rating!=null?F.lb_rating<P.minL:!P.unr))return false;
@@ -284,7 +286,7 @@ var k=fk(s);if(!g[k]){g[k]=[];order.push(k)}g[k].push(s);
 order.forEach(function(k){sortRs(g[k])});
 order.sort(function(a,b){return tk(g[a][0].time)<tk(g[b][0].time)?-1:1});
 if(!order.length){out.appendChild(el("div","empty","Nicio proiecție pentru filtrele alese."));return}
-order.forEach(function(k){
+function one(k){
 var rs=g[k],H=head(k,rs),main=rs,rest=[];
 if(rs.length>6){
 main=rs.filter(function(s){return kind(s.cinema)!=="multiplex"||bigTech(s)});
@@ -298,7 +300,11 @@ b.onclick=function(){more.hidden=!more.hidden;b.textContent=more.hidden?lab:"Asc
 H.info.appendChild(b);H.info.appendChild(more);
 }
 out.appendChild(H.f);
-});
+}
+var isNF=function(k){return !!(D.films[k]&&D.films[k].nonfilm)};
+order.filter(function(k){return !isNF(k)}).forEach(one);
+var nf=order.filter(isNF);
+if(nf.length){out.appendChild(el("h3","sec","Nu sunt filme"));nf.forEach(one)}
 }
 function bigTech(s){
 var a=[].concat(s.tech||[]);
