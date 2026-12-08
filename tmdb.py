@@ -169,6 +169,12 @@ def groups(titles):
                 parent[find(t)] = find(seen[a])
             else:
                 seen[a] = t
+        ks = sorted({(norm(clean_part(t)), t) for t in titles})
+        for a, ta in ks:
+            if len(a) >= 30:
+                for b, tb in ks:
+                    if tb != ta and len(b) > len(a) and b.startswith(a):
+                        parent[find(ta)] = find(tb)
     out = {}
     for t in titles:
         out.setdefault(find(t), []).append(t)
@@ -250,12 +256,65 @@ def resolve_display_titles(movie, cnc_info, cinema_parts):
 
     return main_title, sub_title
 
+AGE_TAG = re.compile(r"\s+(\d{1,2})\s*\+{1,2}\s*$")
+KIDS_BLOCK_GENRES = {27, 53, 80, 99, 10752}  # horror, thriller, crime, documentar, război
 
+
+def norm_age(a):
+    """'15+' -> 'N-15', '12+' -> 'AP-12', '18+' -> 'IM-18', 'N15' -> 'N-15'."""
+    if not a:
+        return a
+    u = re.sub(r"[.\s]", "", str(a)).upper()
+    m = re.fullmatch(r"(\d{1,2})\+?", u)
+    if m:
+        n = int(m.group(1))
+        return "IM-18" if n >= 18 else "N-15" if n >= 15 else "AP-12" if n >= 12 else "AG"
+    m = re.fullmatch(r"(AP|N|IM)-?(\d{1,2})", u)
+    return f"{m.group(1)}-{m.group(2)}" if m else str(a).strip()
+
+
+def fix_titles(parts_list):
+    """Repară titlurile trunchiate la 40 de caractere (Cinema City) cu varianta completă de la alt cinema
+    și pune spațiul lipsă după ':' (ex. 'Rocky:Povestea' -> 'Rocky: Povestea')."""
+    fixed = [re.sub(r":(?=[^\s\d])", ": ", p) for p in parts_list]
+    out = []
+    for p in fixed:
+        n = norm(p)
+        longer = next((q for q in fixed if len(q) > len(p) and len(n) >= 30 and norm(q).startswith(n)), None)
+        pick = longer or p
+        if pick not in out:
+            out.append(pick)
+    return out
+
+
+def _cert(d, country):
+    for r in (d.get("release_dates") or {}).get("results") or []:
+        if r.get("iso_3166_1") == country:
+            for x in r.get("release_dates") or []:
+                if x.get("certification"):
+                    return x["certification"]
+    return ""
+
+
+def is_kids(movie, age, items):
+    """Prudent: ascunde doar când e destul de sigur că e film pentru copii."""
+    g = set(movie.get("genres") or [])
+    if not (g & {16, 10751}):
+        return False
+    if g & KIDS_BLOCK_GENRES:
+        return False
+    us = movie.get("cert_us") or ""
+    if us in {"PG-13", "R", "NC-17"} or age in {"N-15", "IM-18", "IM-18-XXX"}:
+        return False
+    if us == "G" or age == "AG":
+        return True
+    dubbed_only = bool(items) and all(s.get("dubbed") for s in items)
+    return 16 in g and 10751 in g and dubbed_only
 def details(mid, prev=None):
     d = api(
         f"/movie/{mid}",
         language="ro-RO",
-        append_to_response="credits,external_ids,alternative_titles,translations,images",
+        append_to_response="credits,external_ids,alternative_titles,translations,images,release_dates",
         include_image_language="ro,en,null",
     )
     cr = d.get("credits") or {}
@@ -308,7 +367,11 @@ def details(mid, prev=None):
         "poster": pick_poster(d),
         "directors": [latin_name(c["name"], c.get("id")) for c in crew if c.get("job") == "Director"][:3],
         "cast": [latin_name(c["name"], c.get("id")) for c in (cr.get("cast") or [])[:6]],
-        "v": 4,
+        "v": 5,
+        "genres": [g.get("id") for g in (d.get("genres") or []) if g.get("id")],
+        "cert_us": _cert(d, "US"),
+        "cert_ro": _cert(d, "RO"),
+        "vote_average": d.get("vote_average"),
         "overview": ro_overview[:600],
         "overview_en": en_overview[:600],
         "imdb_id": (d.get("external_ids") or {}).get("imdb_id") or None,
@@ -634,7 +697,7 @@ def resolve(grp, items, cache, cnc_reg):
     top_mids = sorted(cands.items(), key=lambda kv: kv[1][0], reverse=True)[:8]
     for mid, _ in top_mids:
         m = movies_cache.get(str(mid))
-        if not m or m.get("v", 0) < 4 or age_days(m.get("fetched", "")) > 14:
+        if not m or m.get("v", 0) < 5 or age_days(m.get("fetched", "")) > 14:
             m = movies_cache[str(mid)] = details(mid, prev=m)
             time.sleep(0.12)
         sc, reasons, year_conflict, dir_hit = score(
@@ -731,13 +794,18 @@ def main():
             use_tmdb = False
             print("ATENTIE: nu pot contacta TMDB:", repr(e))
 
-    titles = sorted({s["title"] for s in data["screenings"]})
+    for s in data["screenings"]:
+        m_age = AGE_TAG.search(s.get("title") or "")
+        if m_age:
+            s["age"] = s.get("age") or norm_age(m_age.group(1) + "+")
+            s["title"] = AGE_TAG.sub("", s["title"]).strip()
     by_title = {}
     for s in data["screenings"]:
         by_title.setdefault(s["title"], []).append(s)
 
     errors = 0
     films = {}
+    film_ctx = {}
     work = []
     for g in groups(titles):
         its = [s for t in g for s in by_title[t]]
@@ -771,7 +839,7 @@ def main():
         movie = None
         if mid:
             prev_m = cache["movies"].get(str(mid))
-            if use_tmdb and (not prev_m or prev_m.get("v", 0) < 4 or age_days(prev_m.get("fetched", "")) > 14):
+            if use_tmdb and (not prev_m or prev_m.get("v", 0) < 5 or age_days(prev_m.get("fetched", "")) > 14):
                 try:
                     movie = cache["movies"][str(mid)] = details(mid, prev=prev_m)
                     time.sleep(0.12)
@@ -782,11 +850,19 @@ def main():
             else:
                 movie = prev_m
 
-        # Completează clasificarea de vârstă din CNC dacă încă lipsește
-        if cnc_info and cnc_info.get("age"):
+        cnc_age = norm_age(cnc_info["age"]) if cnc_info and cnc_info.get("age") else None
+        for s in items:
+            own = norm_age(s.get("age"))
+            if cnc_age and (cnc_info.get("kind") == "exact" or not own):
+                s["age"] = cnc_age
+            elif own:
+                s["age"] = own
+        if movie:
             for s in items:
-                if not s.get("age"):
-                    s["age"] = cnc_info["age"]
+                t0 = s.get("title") or ""
+                if (not parts(t0)) or NON_MOVIE_EVENT.search(norm(t0)):
+                    note0 = (s.get("note") or "").strip()
+                    s["note"] = t0 if not note0 else (t0 if norm(note0) in norm(t0) else f"{t0} · {note0}")
 
         poster_eb = next((s["poster"] for s in items if s.get("poster")), None)
         dirs_scr = next((s["directors"] for s in items if s.get("directors")), [])
@@ -813,6 +889,10 @@ def main():
                 "source": "tmdb",
             })
             print(f"  {kind:12} {label!r} -> #{mid} {display_title!r} (sub: {display_sub!r}) ({movie['year']})  [{why}]")
+            ctx = film_ctx.setdefault(key, {"movie": movie, "cnc": None, "parts": [], "items": []})
+            ctx["parts"] += cinema_parts
+            ctx["items"] += items
+            ctx["cnc"] = ctx["cnc"] or cnc_info
         else:
             key = "t:" + norm(sorted(grp, key=lambda t: ("/" in t, len(t)))[0]) + (f"|{tag}" if tag else "")
             single = [t for t in grp if not parts(t) or len(parts(t)) == 1]
@@ -844,6 +924,11 @@ def main():
             print(f"  NEPOTRIVIT   {label!r}   [{why}]   cheie overrides.json: {norm(grp[0])!r}")
         for s in items:
             s["film"] = key
+        for key, ctx in film_ctx.items():
+            t_main, t_sub = resolve_display_titles(ctx["movie"], ctx["cnc"], fix_titles(ctx["parts"]))
+            films[key]["title"], films[key]["original_title"] = t_main, t_sub
+            ages = [s.get("age") for s in ctx["items"] if s.get("age")]
+            films[key]["kids"] = is_kids(ctx["movie"], ages[0] if ages else None, ctx["items"])
 
     # Note IMDb (datasets) și, opțional, Letterboxd
     ids = {f["imdb_id"] for f in films.values() if f.get("imdb_id")}
