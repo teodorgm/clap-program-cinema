@@ -799,6 +799,8 @@ def main():
         if m_age:
             s["age"] = s.get("age") or norm_age(m_age.group(1) + "+")
             s["title"] = AGE_TAG.sub("", s["title"]).strip()
+    
+    titles = sorted({s["title"] for s in data["screenings"]})
     by_title = {}
     for s in data["screenings"]:
         by_title.setdefault(s["title"], []).append(s)
