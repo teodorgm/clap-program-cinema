@@ -47,7 +47,7 @@ PREFIX_NOISE = re.compile(
 INLINE_NOISE = re.compile(
     r"\b(?:proiec[tț]ie\s+special[ăa]|avanpremier[ăa]|premier[ăa]|preview|re-?release|relansar[ea]|"
     r"vers(?:iunea)?\.?\s*restaurat[ăa]|restaurat\s*4k|4k\s*restoration|dublat|subtitrat|"
-    r"4dx|imax|3d|vip|dolby\s*atmos)\b|\((?:\d{4}|ro|en|fr|sub|dub|4k|3d)\)|\[(?:\d{4}|4k|3d|sub|dub)\]",
+    r"4dx|imax|3d|vip|infinity\s*vision|dolby\s*atmos)\b|\((?:\d{4}|ro|en|fr|sub|dub|4k|3d)\)|\[(?:\d{4}|4k|3d|sub|dub)\]",
     re.I,
 )
 EVENT_TAIL = re.compile(
