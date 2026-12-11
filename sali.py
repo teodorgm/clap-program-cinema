@@ -18,7 +18,7 @@ LIMITS = (45, 75, 150)
 # nume alternative pentru potrivirea cinematografelor noastre cu registrul (după cheia din date)
 ALIASES = {
     "apollo111": ["apollo 111", "apollo111"],
-    "muzeu": ["taranului", "horia bernea"],
+    "muzeu": ["studioul horia bernea"],  # fără "GRADINA" (proiecții în aer liber, vara)
     "elvire": ["elvire popesco", "elvire"],
 }
 
@@ -76,8 +76,10 @@ def load_registry():
 
 
 def candidates(recs, key, cinema):
-    names = ALIASES.get(key) or []
-    names = names + [norm(cinema.get("short")), norm(cinema.get("name"))]
+    if key in ALIASES:
+        names = list(ALIASES[key])  # cu alias definit se folosesc DOAR aliasurile
+    else:
+        names = [norm(cinema.get("short")), norm(cinema.get("name"))]
     names = [n for n in names if len(n) >= 3]
     out = []
     for r in recs:
