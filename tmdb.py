@@ -1014,6 +1014,14 @@ def main():
         sali.annotate(data["screenings"], data["cinemas"])
     except Exception as e:
         print("Săli: eroare, trec peste:", repr(e))
+    rng = {}
+    for s in data["screenings"]:
+        a = rng.setdefault(s["cinema"], [s["date"], s["date"], 0])
+        a[0] = min(a[0], s["date"])
+        a[1] = max(a[1], s["date"])
+        a[2] += 1
+    for k, (a, b, n) in sorted(rng.items()):
+        print(f"  Intervalul de date {k}: {a} … {b} ({n} proiecții)")
     data["films"] = films
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1), "utf-8")
