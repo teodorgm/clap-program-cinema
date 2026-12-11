@@ -41,9 +41,11 @@ button.chip:focus-visible,a:focus-visible{outline:2px solid var(--ac);outline-of
 .meta a.br.lb img{height:11px;transform:translateY(1px)}
 .bd{display:inline-block;border:1px solid var(--ln);border-radius:4px;font:600 11px/1 system-ui,sans-serif;padding:2px 4px;margin-left:6px;vertical-align:2px;color:var(--mu)}
 .tm{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;align-items:flex-start}
-.it{display:flex;flex-direction:column;gap:2px;width:80px}
+.it{display:flex;flex-direction:column;gap:2px;width:88px}
 .cn{font-size:11px;color:var(--mu);display:flex;align-items:center;gap:4px;white-space:nowrap;overflow:hidden}
 .cn i{flex:none;width:7px;height:7px;border-radius:50%;background:var(--cc)}
+.cn span{min-width:0;overflow:hidden;text-overflow:ellipsis}
+.cn .sz{margin-left:auto;flex:none;overflow:visible;font-size:7px;letter-spacing:.5px;cursor:help}
 .t{display:flex;flex-direction:column;align-items:center;padding:3px 4px;border:1.5px solid var(--cc);border-radius:6px;color:var(--tx);text-decoration:none;font-weight:700;font-size:15px;line-height:1.25;font-variant-numeric:tabular-nums}
 .t small{font-weight:400;font-size:11px;color:var(--mu)}
 a.t:hover{background:var(--cc);color:#fff}
@@ -205,7 +207,9 @@ function special(s){return (s.tech||[]).some(function(x){return x==="IMAX"||x===
 function itemEl(s,F,past){
 var ci=D.cinemas[s.cinema],so=s.status==="sold_out",it=el("div","it"),cn=el("div","cn");
 it.style.setProperty("--cc",ci.color);
-cn.appendChild(el("i"));cn.appendChild(el("span","",ci.short||ci.name));it.appendChild(cn);
+cn.appendChild(el("i"));cn.appendChild(el("span","",ci.short||ci.name));
+if(s.sz){var z=el("span","sz","●●●●".slice(0,s.sz)+"○○○○".slice(0,4-s.sz));z.title="Ecran "+["mic","mediu","mare","imens"][s.sz-1]+(s.szt?" ("+s.szt+")":"");cn.appendChild(z)}
+it.appendChild(cn);
 var a=so?el("span","t so"):el("a","t");
 if(!so){a.href=s.url;a.target="_blank";a.rel="noopener"}
 if(past)a.className+=" past";
@@ -422,6 +426,7 @@ n.appendChild(el("p","","* Nu am găsit un tarif redus pentru această proiecți
 n.appendChild(el("p","","Biletele online se cumpără pe site-ul fiecărui cinema. Detaliile filmelor (poster, titlu, regie, durată) provin de la TMDB, vârsta din registrul CNC, iar când filmul nu e găsit acolo, de la paginile cinematografelor."));
 if(Object.keys(D.films).some(function(k){return D.films[k].imdb_rating}))n.appendChild(el("p","","Information courtesy of IMDb (https://www.imdb.com). Used with permission."));
 if(Object.keys(D.films).some(function(k){return D.films[k].lb_rating}))n.appendChild(el("p","","Notele Letterboxd provin de pe letterboxd.com, marcă a Letterboxd Limited."));
+if(D.screenings.some(function(x){return x.sz}))n.appendChild(el("p","","Mărimea ecranului (punctele de lângă cinema): ●○○○ mic (sub 45 m²) · ●●○○ mediu (45–75 m²) · ●●●○ mare (75–150 m²) · ●●●● imens (peste 150 m²). Dimensiuni din Registrul Sălilor de Cinema (CNC): lățime × înălțime."));
 var t=el("div","tmdb"),im=el("img");im.src="tmdb-logo.svg";im.alt="TMDB";im.onerror=function(){im.style.display="none"};
 t.appendChild(im);t.appendChild(el("p","","This website uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB."));
 n.appendChild(t);
