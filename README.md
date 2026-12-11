@@ -1,4 +1,4 @@
-# CLAP — Cinema Local, Arhive și Proiecții
+# CLAP - Cinema Local, Arhive și Proiecții
 
 Aplicație web statică și pipeline automat de colectare a programului de cinema din București. Proiectul agregă proiecțiile din mai multe surse, le îmbogățește cu metadate despre filme, clasificări de vârstă și dimensiuni ale sălilor, apoi publică rezultatul într-o interfață statică în limba română (`docs/index.html`).
 
