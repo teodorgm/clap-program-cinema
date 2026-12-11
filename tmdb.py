@@ -22,6 +22,7 @@ from difflib import SequenceMatcher
 from pathlib import Path
 
 import cnc
+import sali
 
 DATA = Path("docs/data/screenings.json")
 CACHE = Path("docs/data/tmdb_cache.json")
@@ -1009,6 +1010,10 @@ def main():
 
     for s in data["screenings"]:
         s.pop("desc", None)
+    try:
+        sali.annotate(data["screenings"], data["cinemas"])
+    except Exception as e:
+        print("Săli: eroare, trec peste:", repr(e))
     data["films"] = films
     DATA.write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1), "utf-8")
