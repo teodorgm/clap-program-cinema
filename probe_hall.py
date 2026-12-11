@@ -1,13 +1,15 @@
-"""Test unic: caută numărul sălii pe paginile de bilete Cine-max. Nu modifică site-ul."""
+"""Test unic (runda 2): cum își ia pagina de bilete Cine-max datele (sala). Nu modifică site-ul."""
 import html as htmllib
 import json
 import os
 import re
 import time
+import urllib.parse
 import urllib.request
 
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 OUT = "docs/data/hall_probe.txt"
+BASE = "https://tickets.cine-max.ro"
 lines = []
 
 
@@ -17,13 +19,13 @@ def log(*a):
     print("HALL", s)
 
 
-def get(url):
+def get(url, accept="text/html,*/*"):
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "ro-RO,ro;q=0.9"})
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": accept, "Accept-Language": "ro-RO,ro;q=0.9"})
         with urllib.request.urlopen(req, timeout=40) as r:
-            return r.status, r.geturl(), r.read().decode("utf-8", "replace")
+            return r.status, r.read().decode("utf-8", "replace")
     except Exception as e:
-        return None, url, repr(e)
+        return None, repr(e)
 
 
 def flat(s, n=300):
@@ -34,37 +36,42 @@ def main():
     data = json.load(open("docs/data/screenings.json", encoding="utf-8"))
     cm = [s for s in data["screenings"] if s.get("cinema") == "cinemax" and "tickets.cine-max.ro" in (s.get("url") or "")]
     cm.sort(key=lambda s: (s["date"], s["time"]))
-    picks, seen_titles = [], set()
-    for s in cm:
-        if s["title"] not in seen_titles:
-            seen_titles.add(s["title"])
-            picks.append(s)
-        if len(picks) >= 5:
-            break
-    log("Cine-max proiecții în date:", len(cm), "| testez:", len(picks))
-    for s in picks:
-        st, final, body = get(s["url"])
-        log("=====", s["date"], s["time"], s["title"], "|", s["url"])
-        if st is None:
-            log("EROARE:", body)
+    if not cm:
+        log("nu am proiecții Cine-max")
+        return
+    s0 = cm[0]
+    pid = re.search(r"/(\d+)$", s0["url"]).group(1)
+    st, page = get(s0["url"])
+    log("PAGINA", s0["url"], st, len(page))
+    log("HTML COMPLET:", flat(page, 1500))
+    srcs = re.findall(r'<script[^>]+src="([^"]+)"', page)
+    log("scripturi:", srcs)
+    keyw = r"(?i)(api[/\"'`]|/api|fetch\(|axios|XMLHttpRequest|performance|hall|sala\b|auditorium|screen\b|\.ajax)"
+    for src in srcs:
+        u = urllib.parse.urljoin(BASE + "/", src)
+        if "google" in u or "gtag" in u:
             continue
-        log("status", st, "| final", final, "| bytes", len(body))
-        t = re.search(r"<title>(.*?)</title>", body, re.S | re.I)
-        log("title:", flat(t.group(1), 120) if t else "-")
-        hits, last = 0, -999
-        for m in re.finditer(r"(?i)\b(sala|hall|auditorium|screen|ecran)\b", body):
-            if m.start() - last < 250:
+        st2, js = get(u, "*/*")
+        log("--- JS", u, st2, len(js))
+        if st2 is None:
+            continue
+        urls = sorted(set(re.findall(r"[\"'`](/?(?:api|rest|ajax|performance|order|booking)[A-Za-z0-9_\-/{}.:?=&$]*)[\"'`]", js)))[:25]
+        log("[url-uri găsite în JS]", urls)
+        shown, last = 0, -999
+        for m in re.finditer(keyw, js):
+            if m.start() - last < 220:
                 continue
             last = m.start()
-            log("[ctx]", flat(body[max(0, m.start() - 120):m.start() + 160], 280))
-            hits += 1
-            if hits >= 6:
+            log("[ctx]", flat(js[max(0, m.start() - 100):m.start() + 160], 260))
+            shown += 1
+            if shown >= 8:
                 break
-        for m in list(re.finditer(r'"(?:hall|sala|auditorium|screen)\w*"\s*:\s*"?[^,}"]{1,40}', body, re.I))[:5]:
-            log("[json]", m.group(0))
-        if not hits:
-            log("[text fără etichete, primele 400 caractere]", flat(re.sub(r"<script.*?</script>|<style.*?</style>", " ", body, flags=re.S | re.I), 400))
         time.sleep(1)
+    for path in ("/api/order/%s", "/api/performance/%s", "/api/performances/%s", "/api/screening/%s", "/api/event/%s", "/api/v1/performance/%s"):
+        u = BASE + path % pid
+        st3, body = get(u, "application/json,*/*")
+        log("TRY", u, "->", st3, "|", flat(body, 220))
+        time.sleep(0.5)
 
 
 try:
@@ -73,4 +80,4 @@ except Exception as e:
     log("EROARE GENERALĂ", repr(e))
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 with open(OUT, "w", encoding="utf-8") as f:
-    f.write("\n".join(lines)[:14000])
+    f.write("\n".join(lines)[:15000])
