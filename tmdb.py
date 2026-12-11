@@ -802,6 +802,12 @@ def main():
         if m_age:
             s["age"] = s.get("age") or norm_age(m_age.group(1) + "+")
             s["title"] = AGE_TAG.sub("", s["title"]).strip()
+    if re.search(r"infinity\s*vision", s.get("title") or "", re.I):
+        s["title"] = re.sub(r"\s*[-–—:|]?\s*infinity\s*vision\b", "", s["title"], flags=re.I).strip(" -–—:|")
+        tech = list(s.get("tech") or [])
+        if "Infinity Vision" not in tech:
+            tech.append("Infinity Vision")
+        s["tech"] = tech
 
     titles = sorted({s["title"] for s in data["screenings"]})
     by_title = {}
