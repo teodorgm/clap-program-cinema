@@ -18,7 +18,7 @@ DAYS = 14
 SHORT = {"1806": "AFI", "1818": "Mega Mall", "1824": "Park Lake", "1807": "Sun Plaza"}
 COLORS = ["#3b6fd6", "#4f9d4f", "#c9a227", "#6b7a8f", "#c0556b", "#2f9e8f"]
 AGE = {"ag": "AG", "ap-12": "AP-12", "n-15": "N-15", "im-18": "IM-18"}
-TECH = {"imax": "IMAX", "4dx": "4DX", "3d": "3D", "vip": "VIP", "dolby-atmos": "Dolby Atmos", "laser-barco": "Barco laser"}
+TECH = {"imax": "IMAX", "4dx": "4DX", "3d": "3D", "vip": "VIP", "dolby-atmos": "Dolby Atmos", "laser-barco": "Barco laser", "infinity-vision": "Infinity Vision", "infinityvision": "Infinity Vision"}
 FALLBACK = [{"id": i, "displayName": n} for i, n in (("1806", "București AFI Cotroceni"), ("1818", "București Mega Mall"),
                                                      ("1824", "București Park Lake"), ("1807", "București Sun Plaza"))]
 
