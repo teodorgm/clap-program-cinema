@@ -9,11 +9,24 @@ import re
 import time
 import urllib.request
 from datetime import datetime, timedelta
-from zoneinfo import ZoneInfo
+
+# Fallback pentru ZoneInfo când tzdata nu e instalat
+try:
+    from zoneinfo import ZoneInfo
+except (ImportError, ModuleNotFoundError):
+    # Folosim offset fix UTC+2 (EET - Eastern European Time pentru București)
+    from datetime import timezone
+    class ZoneInfo:
+        def __init__(self, name):
+            self.name = name
+            # București e UTC+2 (EET) sau UTC+3 (EEST), folosim UTC+2 ca aproximare
+            self.offset = timezone(timedelta(hours=2))
+        def __repr__(self):
+            return f"ZoneInfo({self.name})"
 
 BASE = "https://www.cinemacity.ro/ro/data-api-service/v1/quickbook/10107/"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
-DAYS = 14
+DAYS = 30
 
 SHORT = {"1806": "AFI", "1818": "Mega Mall", "1824": "Park Lake", "1807": "Sun Plaza"}
 COLORS = ["#3b6fd6", "#4f9d4f", "#c9a227", "#6b7a8f", "#c0556b", "#2f9e8f"]
@@ -36,7 +49,12 @@ def get_json(path, tries=3):
 
 
 def until():
-    today_ro = datetime.now(ZoneInfo("Europe/Bucharest")).date()
+    try:
+        today_ro = datetime.now(ZoneInfo("Europe/Bucharest")).date()
+    except (ImportError, ModuleNotFoundError, Exception):
+        # Fallback: folosim offset fix UTC+2
+        from datetime import timezone
+        today_ro = datetime.now(timezone(timedelta(hours=2))).date()
     return (today_ro + timedelta(days=DAYS)).isoformat()
 
 

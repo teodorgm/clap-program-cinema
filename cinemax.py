@@ -5,7 +5,7 @@ import re
 import time
 import urllib.parse
 import urllib.request
-from datetime import datetime
+from datetime import datetime, date, timedelta
 
 BASE = "https://www.cine-max.ro"
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
@@ -121,12 +121,21 @@ def scrape_cinemax():
         page = _req(op, PAGE, headers={"Accept": "text/html,*/*;q=0.8"})
         pid = (re.search(r"value=['\"]([^'\"]*)['\"]\s+id=['\"]currentPID['\"]", page) or [None, "452"])[1]
         kino = (re.search(r"value=['\"]([^'\"]*)['\"]\s+id=['\"]kinoUid['\"]", page) or [None, "15"])[1]
-        days = re.findall(r"data-date-full=['\"](\d\d\.\d\d\.\d{4})['\"]", page)
-        if not days:
-            raise RuntimeError("nu am găsit zilele în pagina de program")
+        
+        # În loc să luăm zilele din butoane, generăm manual următoarele 45 zile
+        # pentru a prinde și biletele puse în avans pentru blockbuster-uri
+        days = []
+        start_date = date.today()
+        for i in range(45):  # 45 zile în avans
+            d = start_date + timedelta(days=i)
+            days.append(d.strftime("%d.%m.%Y"))
+        
+        print(f"  Cine-max: interoghez {len(days)} zile (de la {days[0]} până la {days[-1]})")
+        
         hdr = {"Accept": "*/*", "X-Requested-With": "XMLHttpRequest", "Referer": BASE + "/filme/program",
                "Origin": BASE, "Content-Type": "application/x-www-form-urlencoded; charset=UTF-8"}
         failed = []
+        empty = 0  # zile fără proiecții
         for dd in days:
             iso = datetime.strptime(dd, "%d.%m.%Y").strftime("%Y-%m-%d")
             data = {
@@ -147,15 +156,21 @@ def scrape_cinemax():
                 failed.append(dd)
                 continue
             got = parse_day(body, iso, seen)
-            for s in got:
-                items[s["id"]] = s
-            stats["days"] += 1
-            time.sleep(0.6)
+            if got:
+                for s in got:
+                    items[s["id"]] = s
+                stats["days"] += 1
+            else:
+                empty += 1
+            time.sleep(0.5)  # Reducem puțin delay-ul pentru că sunt mai multe cereri
+        
         if failed:
             stats["error"] = "zile eșuate: " + ", ".join(failed)
         stats["ok"] = stats["days"] > 0 and len(items) > 0
         if not stats["ok"] and not stats["error"]:
             stats["error"] = "răspuns gol"
+        
+        print(f"  Cine-max: {stats['days']} zile cu proiecții, {empty} zile goale, {len(failed)} eșuate")
     except Exception as e:
         stats["error"] = repr(e)
     stats["count"] = len(items)

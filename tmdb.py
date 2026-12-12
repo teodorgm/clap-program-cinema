@@ -182,12 +182,31 @@ def groups(titles):
     return list(out.values())
 
 
-def latin_name(name, pid):
-    if not name or LATIN.match(name) or not pid:
+def latin_name(name, pid, all_names=None):
+    """Întoarce numele în alfabet latin pentru o persoană.
+    all_names = lista de alternative deja cunoscute din credits sau details.
+    """
+    if not name:
+        return name
+    if LATIN.match(name):
+        return name
+    # Încearcă mai întâi din lista de alternative deja încărcate (evită API call extra)
+    if all_names:
+        for n in all_names:
+            if n and LATIN.match(n):
+                return n
+    # Dacă nu găsim, interogăm API-ul pentru persoană
+    if not pid:
         return name
     try:
-        for n in api(f"/person/{pid}").get("also_known_as") or []:
-            if LATIN.match(n):
+        person_data = api(f"/person/{pid}")
+        # Verifică numele principal englezesc
+        eng_name = person_data.get("name", "")
+        if eng_name and LATIN.match(eng_name):
+            return eng_name
+        # Verifică also_known_as
+        for n in person_data.get("also_known_as") or []:
+            if n and LATIN.match(n):
                 return n
     except Exception:
         pass
@@ -367,8 +386,8 @@ def details(mid, prev=None):
         "orig_lang": d.get("original_language"),
         "year": (d.get("release_date") or "")[:4] or None,
         "poster": pick_poster(d),
-        "directors": [latin_name(c["name"], c.get("id")) for c in crew if c.get("job") == "Director"][:3],
-        "cast": [latin_name(c["name"], c.get("id")) for c in (cr.get("cast") or [])[:6]],
+        "directors": [latin_name(c["name"], c.get("id"), [c.get("name")]) for c in crew if c.get("job") == "Director"][:3],
+        "cast": [latin_name(c["name"], c.get("id"), [c.get("name")]) for c in (cr.get("cast") or [])[:6]],
         "v": 5,
         "genres": [g.get("id") for g in (d.get("genres") or []) if g.get("id")],
         "cert_us": _cert(d, "US"),
@@ -522,7 +541,7 @@ def score(movie, cinema_qns, cnc_orig_qns, cnc_ro_qns, ev_norm, ev_tokens, et,
             sc += 1.5
             reasons.append("an din titlu ±1")
         else:
-            sc -= 5.0
+            sc -= 8.0  # Penalizare mult mai mare pentru an complet diferit când e explicit în titlu
             year_conflict = True
             reasons.append("an din titlu diferit")
     elif yr and hy:
@@ -538,11 +557,11 @@ def score(movie, cinema_qns, cnc_orig_qns, cnc_ro_qns, ev_norm, ev_tokens, et,
             sc += 0.5
             reasons.append("decalaj festival 2 ani")
         elif min_abs >= 4 or any(d <= -2 for d in diffs):
-            sc -= 3.5
+            sc -= 6.0  # Penalizare mai mare pentru diferențe mari de an
             year_conflict = True
             reasons.append("anul nu coincide")
         else:
-            sc -= 1.5
+            sc -= 2.0  # Penalizare mai mare și pentru diferențe moderate
             reasons.append("anul diferă")
     elif yr and cert_year:
         if yr > cert_year + 1:
@@ -900,7 +919,7 @@ def main():
         rt_scr = next((s["runtime"] for s in items if s.get("runtime")), None)
         yr_scr = next((str(s["year"]) for s in items if s.get("year")), None)
         label = " | ".join(grp)
-        cinema_parts = [p for t in grp for p in parts(t)]
+        cinema_parts = fix_titles([p for t in grp for p in parts(t)])
 
         if movie:
             key = f"tmdb:{mid}"
