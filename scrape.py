@@ -10,10 +10,11 @@ import re
 import sys
 import time
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import cinema_europa
 import cinemacity
 import cinemax
 import cnc
@@ -220,13 +221,18 @@ def main():
             prev = json.loads(OUT.read_text("utf-8"))
         except Exception:
             prev = {}
-    today = datetime.now(ZoneInfo("Europe/Bucharest")).date().isoformat()
+    try:
+        today = datetime.now(ZoneInfo("Europe/Bucharest")).date().isoformat()
+    except Exception:
+        today = datetime.now(timezone(timedelta(hours=2))).date().isoformat()
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     all_items, sources = [], {}
     cinemas = {k: {"name": v["name"], "short": v["short"], "color": v["color"], "tech": v["tech"], "kind": "independent"}
                for k, v in HALLS.items()}
     for hid, h in HALLS.items():
         process(hid, h["name"], lambda hid=hid: scrape_hall(hid), prev, today, now, all_items, sources)
+    cinemas["europa"] = {"name": "Cinema Europa", "short": "Europa", "color": "#a67c52", "tech": [], "kind": "independent"}
+    process("europa", "Cinema Europa", cinema_europa.scrape_cinema_europa, prev, today, now, all_items, sources)
     for c in cinemacity.discover():
         cinemas[c["key"]] = {"name": c["name"], "short": c["short"], "color": c["color"], "tech": [], "kind": "multiplex"}
         process(c["key"], c["name"], lambda c=c: cinemacity.scrape_cinema(c), prev, today, now, all_items, sources)
