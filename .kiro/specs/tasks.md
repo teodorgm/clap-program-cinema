@@ -15,10 +15,11 @@ Acest proiect scrapuiește programul de cinema din București și îl prezintă 
 Extrage prețurile din PDF-urile Cinema City și integrează-le în scraper pentru fiecare cinema (AFI, Mega Mall, Park Lake, Sun Plaza).
 
 ### Context
-- Cinema City are PDF-uri cu prețuri pe fiecare cinema
-- Exemple PDF-uri:
-  - Mega Mall: https://www.cinemacity.ro/magnoliaPublic/dam/jcr:4157db3d-9361-425a-888f-2a69534e2df7
-  - AFI: https://www.cinemacity.ro/magnoliaPublic/dam/jcr:5862bf54-e64a-4330-8dce-1d3449f4da90
+- Cinema City are PDF-uri cu prețuri pe fiecare cinema (descoperite dinamic din paginile `cinemacity.ro/cinemas/...` prin `class="file-pdf"`):
+  - AFI (`1806`): https://www.cinemacity.ro/magnoliaPublic/dam/jcr:4157db3d-9361-425a-888f-2a69534e2df7
+  - Mega Mall (`1818`): https://www.cinemacity.ro/magnoliaPublic/dam/jcr:5862bf54-e64a-4330-8dce-1d3449f4da90
+  - Park Lake (`1824`): https://www.cinemacity.ro/magnoliaPublic/dam/jcr:d9ec8b86-e8c1-47fc-a251-59a0641728be
+  - Sun Plaza (`1807`): https://www.cinemacity.ro/magnoliaPublic/dam/jcr:e860c0e4-cae9-43c0-922c-d88c128c1e16
 - PDF-urile au text selectabil (pot fi procesate cu PyPDF2/pdfplumber)
 - Există și imagini relevante în PDF
 

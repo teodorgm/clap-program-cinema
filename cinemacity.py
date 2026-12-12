@@ -8,7 +8,8 @@ import json
 import re
 import time
 import urllib.request
-from datetime import datetime, timedelta
+from datetime import date, datetime, timedelta
+from pathlib import Path
 
 # Fallback pentru ZoneInfo când tzdata nu e instalat
 try:
@@ -31,9 +32,100 @@ DAYS = 30
 SHORT = {"1806": "AFI", "1818": "Mega Mall", "1824": "Park Lake", "1807": "Sun Plaza"}
 COLORS = ["#3b6fd6", "#4f9d4f", "#c9a227", "#6b7a8f", "#c0556b", "#2f9e8f"]
 AGE = {"ag": "AG", "ap-12": "AP-12", "n-15": "N-15", "im-18": "IM-18"}
-TECH = {"imax": "IMAX", "4dx": "4DX", "3d": "3D", "vip": "VIP", "dolby-atmos": "Dolby Atmos", "laser-barco": "Barco laser", "infinity-vision": "Infinity Vision", "infinityvision": "Infinity Vision"}
+TECH = {"imax": "IMAX", "4dx": "4DX", "3d": "3D", "vip": "VIP", "vip-light": "VIP", "dolby-atmos": "Dolby Atmos", "laser-barco": "Barco laser", "infinity-vision": "Infinity Vision", "infinityvision": "Infinity Vision"}
 FALLBACK = [{"id": i, "displayName": n} for i, n in (("1806", "București AFI Cotroceni"), ("1818", "București Mega Mall"),
                                                      ("1824", "București Park Lake"), ("1807", "București Sun Plaza"))]
+PRICES_PATH = Path(__file__).resolve().parent / "cinemacity_prices.json"
+HOLIDAYS = {"01-01", "01-02", "01-24", "05-01", "06-01", "08-15", "11-30", "12-01", "12-25", "12-26"}
+ALTERNATIVE_CONTENT_ATTRS = {"event", "special-event"}
+ALTERNATIVE_CONTENT_RE = re.compile(
+    r"\bBTS\b|Trooper.*R[ăa]d[ăa]cini|\bConcert\b|\bLive\s+(?:Viewing|Performance|Broadcast)\b"
+    r"|\b(?:Met\s+Opera|Royal\s+Opera|Opera\s+Live|Balet\s+Live|Bolshoi)\b"
+    r"|\bExhibition\s+on\s+Screen\b|\bWorld\s+Tour\b",
+    re.I,
+)
+
+
+def load_prices(path=PRICES_PATH):
+    """Load extracted Cinema City price tables from JSON (returns {} if unavailable)."""
+    try:
+        return json.loads(Path(path).read_text("utf-8"))
+    except Exception:
+        return {}
+
+
+PRICES = load_prices()
+
+
+def is_alternative_content(attrs, title):
+    """Detect concerts, live broadcasts, and special event screenings."""
+    if any(a in ALTERNATIVE_CONTENT_ATTRS for a in (attrs or [])):
+        return True
+    return bool(ALTERNATIVE_CONTENT_RE.search(title or ""))
+
+
+def _fmt_range(entry):
+    if not entry:
+        return None
+    lo, hi = entry.get("min"), entry.get("max")
+    if lo is None or hi is None:
+        return None
+    return lo if lo == hi else f"{lo}-{hi}"
+
+
+def compute_prices(cid, date_str, attrs, title):
+    """Resolve price ranges for a Cinema City screening by venue, format, day, and content type."""
+    cinema_data = PRICES.get(str(cid))
+    if not cinema_data:
+        return {}
+
+    attr_set = set(attrs or [])
+    dim = "3d" if "3d" in attr_set else "2d"
+    if "vip" in attr_set or "vip-light" in attr_set:
+        fmt = "vip"
+    elif "imax" in attr_set:
+        fmt = "imax"
+    elif "4dx" in attr_set:
+        fmt = "4dx"
+    else:
+        fmt = "std"
+    fmt_key = dim if fmt == "std" else f"{fmt}_{dim}"
+
+    is_tuesday = False
+    try:
+        d = date.fromisoformat(date_str)
+        is_tuesday = d.weekday() == 1 and date_str[5:] not in HOLIDAYS
+    except Exception:
+        pass
+
+    price_tables = cinema_data.get("prices", {})
+    if is_alternative_content(attr_set, title):
+        alt_table = cinema_data.get("alternative_content", {}).get(fmt_key) or price_tables.get(fmt_key, {})
+        val = _fmt_range(alt_table.get("adult"))
+        return {"adult": val} if val is not None else {}
+
+    fmt_table = price_tables.get(fmt_key, {})
+    if "preview" in attr_set and "preview" in fmt_table:
+        val = _fmt_range(fmt_table["preview"])
+        return {"adult": val} if val is not None else {}
+
+    if is_tuesday and fmt == "std":
+        tue_table = cinema_data.get("special_days", {}).get("tuesday", {}).get(dim, {})
+        if tue_table:
+            out = {}
+            for k in ("adult", "student", "pensioner", "child"):
+                val = _fmt_range(tue_table.get(k))
+                if val is not None:
+                    out[k] = val
+            if out:
+                return out
+
+    out = {}
+    for k in ("adult", "student", "pensioner", "child"):
+        val = _fmt_range(fmt_table.get(k))
+        if val is not None:
+            out[k] = val
+    return out
 
 
 def get_json(path, tries=3):
@@ -115,10 +207,11 @@ def scrape_cinema(c):
             audio = [x.upper() for x in (audio_src or [])]
             sold = bool(ev.get("soldOut") or ev.get("isSoldOut"))
 
+            date_str = ev.get("businessDay") or dt[:10]
             items[ev["id"]] = {
                 "id": f"{c['key']}-{ev['id']}",
                 "cinema": c["key"],
-                "date": ev.get("businessDay") or dt[:10],
+                "date": date_str,
                 "time": dt[11:16],
                 "title": title,
                 "age": next((AGE[a] for a in attrs if a in AGE), None),
@@ -127,7 +220,7 @@ def scrape_cinema(c):
                 "subs": [x.upper() for x in lang.get("subtitles") or []],
                 "dubbed": dubbed,
                 "tech": [TECH[a] for a in attrs if a in TECH],
-                "prices": {},
+                "prices": compute_prices(cid, date_str, attrs, title),
                 "box": {},
                 "status": "sold_out" if sold else "ok",
                 "url": ev.get("bookingRouterLaunchLink") or f.get("link"),
