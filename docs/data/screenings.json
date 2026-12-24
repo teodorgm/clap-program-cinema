@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T01:27:48+00:00",
+ "generated": "2026-12-24T12:26:56+00:00",
  "cinemas": {
   "elvire": {
    "name": "Elvire Popesco",
@@ -87,7 +87,7 @@
    "ok": true,
    "stale": false,
    "count": 76,
-   "updated": "2026-12-24T01:27:48+00:00",
+   "updated": "2026-12-24T12:26:56+00:00",
    "error": null
   },
   "union": {
@@ -95,7 +95,7 @@
    "ok": true,
    "stale": false,
    "count": 10,
-   "updated": "2026-12-24T01:27:48+00:00",
+   "updated": "2026-12-24T12:26:56+00:00",
    "error": null
   },
   "apollo111": {
@@ -103,7 +103,7 @@
    "ok": true,
    "stale": false,
    "count": 13,
-   "updated": "2026-12-24T01:27:48+00:00",
+   "updated": "2026-12-24T12:26:56+00:00",
    "error": null
   },
   "eforie": {
@@ -111,7 +111,7 @@
    "ok": true,
    "stale": false,
    "count": 14,
-   "updated": "2026-12-24T01:27:48+00:00",
+   "updated": "2026-12-24T12:26:56+00:00",
    "error": null
   },
   "muzeu": {
@@ -119,7 +119,7 @@
    "ok": true,
    "stale": false,
    "count": 47,
-   "updated": "2026-12-24T01:27:48+00:00",
+   "updated": "2026-12-24T12:26:56+00:00",
    "error": null
   },
   "europa": {
@@ -127,569 +127,53 @@
    "ok": true,
    "stale": false,
    "count": 0,
-   "updated": "2026-12-24T01:27:48+00:00",
+   "updated": "2026-12-24T12:26:56+00:00",
    "error": "no upcoming screenings found"
   },
   "cc1806": {
    "name": "Cinema City AFI Cotroceni",
    "ok": true,
    "stale": false,
-   "count": 1377,
-   "updated": "2026-12-24T01:27:48+00:00",
+   "count": 1346,
+   "updated": "2026-12-24T12:26:56+00:00",
    "error": null
   },
   "cc1818": {
    "name": "Cinema City Mega Mall",
    "ok": true,
    "stale": false,
-   "count": 936,
-   "updated": "2026-12-24T01:27:48+00:00",
+   "count": 917,
+   "updated": "2026-12-24T12:26:56+00:00",
    "error": null
   },
   "cc1824": {
    "name": "Cinema City Park Lake",
    "ok": true,
    "stale": false,
-   "count": 790,
-   "updated": "2026-12-24T01:27:48+00:00",
+   "count": 779,
+   "updated": "2026-12-24T12:26:56+00:00",
    "error": null
   },
   "cc1807": {
    "name": "Cinema City Sun Plaza",
    "ok": true,
    "stale": false,
-   "count": 976,
-   "updated": "2026-12-24T01:27:48+00:00",
+   "count": 955,
+   "updated": "2026-12-24T12:26:56+00:00",
    "error": null
   },
   "cinemax": {
    "name": "Cine-max Veranda",
    "ok": true,
    "stale": false,
-   "count": 286,
-   "updated": "2026-12-24T01:27:48+00:00",
+   "count": 285,
+   "updated": "2026-12-24T12:26:56+00:00",
    "error": null
   }
  },
  "screenings": [
   {
-   "id": "cc1806-781488",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "10:50",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "IMAX"
-   ],
-   "prices": {
-    "adult": "35-54",
-    "student": "35-50",
-    "pensioner": "35-50",
-    "child": "35-48"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/781488?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/781488?lang=ro",
-   "hall": "21",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608",
-   "sz": 4,
-   "szt": "Sala 21 Imax · 24,3 × 12,9 m"
-  },
-  {
-   "id": "cc1806-693209",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "11:00",
-   "title": "Proiectie teatru pentru copii Poveste de Craciun",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/693209?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/693209?lang=ro",
-   "hall": "15",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7734O2R.jpg",
-   "year": null,
-   "runtime": 60,
-   "film": "t:proiectie teatru pentru copii poveste de craciun",
-   "sz": 2,
-   "szt": "Sala 15 · 10,5 × 4,4 m"
-  },
-  {
-   "id": "cc1806-785869",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "11:00",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/785869?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/785869?lang=ro",
-   "hall": "7",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 1,
-   "szt": "Sala 7 · 5,2 × 4,0 m"
-  },
-  {
-   "id": "cc1806-786513",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "11:00",
-   "title": "Crăciun fără semnal: Misiunea lui Yoyo d",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/786513?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/786513?lang=ro",
-   "hall": "8",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7797D2R.jpg",
-   "year": "2025",
-   "runtime": 91,
-   "film": "tmdb:1455686",
-   "sz": 3,
-   "szt": "Sala 8 · 14,6 × 6,1 m"
-  },
-  {
-   "id": "cc1806-788469",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "11:00",
-   "title": "Cotoi cu pălărioi",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "3D",
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/788469?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/788469?lang=ro",
-   "hall": "16",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7482S2R.jpg",
-   "year": "2026",
-   "runtime": 107,
-   "film": "tmdb:1117898",
-   "sz": 2,
-   "szt": "Sala 16 · 13,0 × 5,4 m"
-  },
-  {
-   "id": "cc1806-788833",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "11:00",
-   "title": "Micul mamut: Aventuri în Africa",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/788833?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/788833?lang=ro",
-   "hall": "18",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8424D2R.jpg",
-   "year": "2026",
-   "runtime": 73,
-   "film": "tmdb:1662293",
-   "sz": 3,
-   "szt": "Sala 18 · 13,8 × 5,7 m"
-  },
-  {
-   "id": "cc1807-784315",
-   "cinema": "cc1807",
-   "date": "2026-12-24",
-   "time": "11:00",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/784315?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/784315?lang=ro",
-   "hall": "2",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 1,
-   "szt": "Sala 2 · 5,3 × 4,0 m"
-  },
-  {
-   "id": "cc1807-785409",
-   "cinema": "cc1807",
-   "date": "2026-12-24",
-   "time": "11:00",
-   "title": "Hexe: Regatul magiei",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "3D"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/785409?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/785409?lang=ro",
-   "hall": "6",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8297D2R.jpg",
-   "year": "2026",
-   "runtime": 112,
-   "film": "tmdb:1538497",
-   "sz": 1,
-   "szt": "Sala 6 · 8,6 × 5,1 m"
-  },
-  {
-   "id": "cc1807-787180",
-   "cinema": "cc1807",
-   "date": "2026-12-24",
-   "time": "11:00",
-   "title": "Cotoi cu pălărioi",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "3D"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/787180?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/787180?lang=ro",
-   "hall": "11",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7482S2R.jpg",
-   "year": "2026",
-   "runtime": 107,
-   "film": "tmdb:1117898",
-   "sz": 2,
-   "szt": "Sala 11 · 9,9 × 5,8 m"
-  },
-  {
-   "id": "cc1807-790434",
-   "cinema": "cc1807",
-   "date": "2026-12-24",
-   "time": "11:00",
-   "title": "Prințesele vikinge",
-   "age": "AG",
-   "note": "Avanpremieră",
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [],
-   "prices": {
-    "adult": "33-52"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/790434?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/790434?lang=ro",
-   "hall": "1",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8766D2R.jpg",
-   "year": "2026",
-   "runtime": 90,
-   "film": "tmdb:1571521",
-   "sz": 2,
-   "szt": "Sala 1 · 10,9 × 6,0 m"
-  },
-  {
-   "id": "cc1818-788860",
-   "cinema": "cc1818",
-   "date": "2026-12-24",
-   "time": "11:00",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/788860?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/788860?lang=ro",
-   "hall": "7",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 2,
-   "szt": "Sala  7 · 11,0 × 6,0 m"
-  },
-  {
-   "id": "cc1818-789281",
-   "cinema": "cc1818",
-   "date": "2026-12-24",
-   "time": "11:00",
-   "title": "Cotoi cu pălărioi",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "3D",
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/789281?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/789281?lang=ro",
-   "hall": "10",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7482S2R.jpg",
-   "year": "2026",
-   "runtime": 107,
-   "film": "tmdb:1117898",
-   "sz": 2,
-   "szt": "Sala 10 · 10,0 × 5,5 m"
-  },
-  {
-   "id": "cc1824-790190",
-   "cinema": "cc1824",
-   "date": "2026-12-24",
-   "time": "11:00",
-   "title": "Hexe: Regatul magiei",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "3D"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790190?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790190?lang=ro",
-   "hall": "4",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8297D2R.jpg",
-   "year": "2026",
-   "runtime": 112,
-   "film": "tmdb:1538497",
-   "sz": 2,
-   "szt": "Sala 4 · 10,5 × 5,8 m"
-  },
-  {
-   "id": "cc1806-787334",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "11:10",
-   "title": "Hexe: Regatul magiei",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/787334?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/787334?lang=ro",
-   "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8297D2R.jpg",
-   "year": "2026",
-   "runtime": 112,
-   "film": "tmdb:1538497",
-   "sz": 2,
-   "szt": "Sala 12 · 13,1 × 5,5 m"
-  },
-  {
-   "id": "cc1806-800459",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "11:10",
-   "title": "Ebenezer:O poveste de Craciun",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/800459?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/800459?lang=ro",
-   "hall": "17",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8344S2R.jpg",
-   "year": "2026",
-   "runtime": 115,
-   "film": "tmdb:1567605",
-   "sz": 1,
-   "szt": "Sala 17 · 5,5 × 3,0 m"
-  },
-  {
-   "id": "cinemax-102745",
+   "id": "cinemax-2026-12-24-1110-santa-com",
    "cinema": "cinemax",
    "date": "2026-12-24",
    "time": "11:10",
@@ -711,8 +195,8 @@
     "child": 22
    },
    "status": "ok",
-   "url": "https://tickets.cine-max.ro/cinema-veranda/102745",
-   "book": "https://tickets.cine-max.ro/cinema-veranda/102745",
+   "url": "https://www.cine-max.ro/filme/film/santa-com",
+   "book": null,
    "hall": null,
    "poster": "https://www.cine-max.ro/fileadmin/_processed_/e/9/csm_mission-santa-yoyo-to-the-rescue-324543l-1600x1200-n-bcc9d9e7_7137432237.jpg",
    "year": null,
@@ -724,246 +208,7 @@
    "film": "tmdb:1455686"
   },
   {
-   "id": "cc1824-790183",
-   "cinema": "cc1824",
-   "date": "2026-12-24",
-   "time": "11:15",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790183?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790183?lang=ro",
-   "hall": "3",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 2,
-   "szt": "Sala 3 · 10,5 × 5,8 m"
-  },
-  {
-   "id": "cc1806-787171",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "11:20",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/787171?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/787171?lang=ro",
-   "hall": "11",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 3,
-   "szt": "Sala 11 · 13,7 × 5,8 m"
-  },
-  {
-   "id": "cc1806-787939",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "11:20",
-   "title": "Vacanță all inclusive",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/787939?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/787939?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
-   "year": "2026",
-   "runtime": 85,
-   "film": "tmdb:1679416",
-   "sz": 1,
-   "szt": "Sala 14 · 9,9 × 4,1 m"
-  },
-  {
-   "id": "cc1807-785042",
-   "cinema": "cc1807",
-   "date": "2026-12-24",
-   "time": "11:20",
-   "title": "Crăciun fără semnal: Misiunea lui Yoyo d",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/785042?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/785042?lang=ro",
-   "hall": "5",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7797D2R.jpg",
-   "year": "2025",
-   "runtime": 91,
-   "film": "tmdb:1455686",
-   "sz": 2,
-   "szt": "Sala 5 · 9,5 × 5,6 m"
-  },
-  {
-   "id": "cc1818-788606",
-   "cinema": "cc1818",
-   "date": "2026-12-24",
-   "time": "11:20",
-   "title": "Micul mamut: Aventuri în Africa",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/788606?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/788606?lang=ro",
-   "hall": "5",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8424D2R.jpg",
-   "year": "2026",
-   "runtime": 73,
-   "film": "tmdb:1662293",
-   "sz": 2,
-   "szt": "Sala 5 · 9,4 × 5,2 m"
-  },
-  {
-   "id": "cc1824-790195",
-   "cinema": "cc1824",
-   "date": "2026-12-24",
-   "time": "11:20",
-   "title": "Micul mamut: Aventuri în Africa",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790195?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790195?lang=ro",
-   "hall": "5",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8424D2R.jpg",
-   "year": "2026",
-   "runtime": 73,
-   "film": "tmdb:1662293",
-   "sz": 2,
-   "szt": "Sala 5 · 9,9 × 5,5 m"
-  },
-  {
-   "id": "cc1824-790210",
-   "cinema": "cc1824",
-   "date": "2026-12-24",
-   "time": "11:20",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790210?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790210?lang=ro",
-   "hall": "9",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608",
-   "sz": 3,
-   "szt": "Sala 9 · 13,4 × 5,8 m"
-  },
-  {
-   "id": "cinemax-102861",
+   "id": "cinemax-2026-12-24-1120-micul-mamut-aventuri-in-africa",
    "cinema": "cinemax",
    "date": "2026-12-24",
    "time": "11:20",
@@ -985,8 +230,8 @@
     "child": 22
    },
    "status": "ok",
-   "url": "https://tickets.cine-max.ro/cinema-veranda/102861",
-   "book": "https://tickets.cine-max.ro/cinema-veranda/102861",
+   "url": "https://www.cine-max.ro/filme/film/micul-mamut-aventuri-in-africa",
+   "book": null,
    "hall": null,
    "poster": "https://www.cine-max.ro/fileadmin/_processed_/9/0/csm_Little_Mammoth_92d0ea8b56.jpg",
    "year": null,
@@ -997,313 +242,7 @@
    "film": "tmdb:1662293"
   },
   {
-   "id": "cinemax-102823",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "11:20",
-   "title": "Micul mamut: Aventuri în Africa",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://tickets.cine-max.ro/cinema-veranda/102823",
-   "book": "https://tickets.cine-max.ro/cinema-veranda/102823",
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/9/0/csm_Little_Mammoth_92d0ea8b56.jpg",
-   "year": null,
-   "runtime": 90,
-   "directors": [
-    "Aleksandr Voytinskiy"
-   ],
-   "film": "tmdb:1662293"
-  },
-  {
-   "id": "cc1806-787761",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "11:30",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/787761?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/787761?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 3,
-   "szt": "Sala 13 · 13,9 × 5,8 m"
-  },
-  {
-   "id": "cc1807-784850",
-   "cinema": "cc1807",
-   "date": "2026-12-24",
-   "time": "11:30",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/784850?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/784850?lang=ro",
-   "hall": "4",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 3,
-   "szt": "Sala 4 · 13,8 × 5,7 m"
-  },
-  {
-   "id": "cc1807-786488",
-   "cinema": "cc1807",
-   "date": "2026-12-24",
-   "time": "11:30",
-   "title": "Vacanță all inclusive",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/786488?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/786488?lang=ro",
-   "hall": "8",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
-   "year": "2026",
-   "runtime": 85,
-   "film": "tmdb:1679416",
-   "sz": 1,
-   "szt": "Sala 8 · 8,1 × 3,3 m"
-  },
-  {
-   "id": "cc1818-787708",
-   "cinema": "cc1818",
-   "date": "2026-12-24",
-   "time": "11:30",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/787708?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/787708?lang=ro",
-   "hall": "2",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608",
-   "sz": 2,
-   "szt": "Sala 2 · 12,6 × 5,5 m"
-  },
-  {
-   "id": "cc1818-788392",
-   "cinema": "cc1818",
-   "date": "2026-12-24",
-   "time": "11:30",
-   "title": "Prințesele vikinge",
-   "age": "AG",
-   "note": "Avanpremieră",
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "33-52"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/788392?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/788392?lang=ro",
-   "hall": "4",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8766D2R.jpg",
-   "year": "2026",
-   "runtime": 90,
-   "film": "tmdb:1571521",
-   "sz": 2,
-   "szt": "Sala 4 · 9,4 × 5,2 m"
-  },
-  {
-   "id": "cc1818-789359",
-   "cinema": "cc1818",
-   "date": "2026-12-24",
-   "time": "11:30",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/789359?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/789359?lang=ro",
-   "hall": "11",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 3,
-   "szt": "Sala  11 · 16,2 × 7,0 m"
-  },
-  {
-   "id": "cc1824-790204",
-   "cinema": "cc1824",
-   "date": "2026-12-24",
-   "time": "11:30",
-   "title": "Crăciun fără semnal: Misiunea lui Yoyo d",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790204?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790204?lang=ro",
-   "hall": "7",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7797D2R.jpg",
-   "year": "2025",
-   "runtime": 91,
-   "film": "tmdb:1455686",
-   "sz": 2,
-   "szt": "Sala 7 · 11,6 × 6,4 m"
-  },
-  {
-   "id": "cc1806-785161",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "11:40",
-   "title": "Vacanță all inclusive",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/785161?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/785161?lang=ro",
-   "hall": "5",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
-   "year": "2026",
-   "runtime": 85,
-   "film": "tmdb:1679416",
-   "sz": 2,
-   "szt": "Sala 5 · 11,6 × 4,8 m"
-  },
-  {
-   "id": "cinemax-103049",
+   "id": "cinemax-2026-12-24-1140-hexe-regatul-magiei",
    "cinema": "cinemax",
    "date": "2026-12-24",
    "time": "11:40",
@@ -1325,8 +264,8 @@
     "child": 22
    },
    "status": "ok",
-   "url": "https://tickets.cine-max.ro/cinema-veranda/103049",
-   "book": "https://tickets.cine-max.ro/cinema-veranda/103049",
+   "url": "https://www.cine-max.ro/filme/film/hexe-regatul-magiei",
+   "book": null,
    "hall": null,
    "poster": "https://www.cine-max.ro/fileadmin/_processed_/3/4/csm_hexed-382849l_07398dfa74.jpg",
    "year": null,
@@ -1338,177 +277,7 @@
    "film": "tmdb:1538497"
   },
   {
-   "id": "cc1824-790202",
-   "cinema": "cc1824",
-   "date": "2026-12-24",
-   "time": "11:45",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "UK"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790202?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790202?lang=ro",
-   "hall": "6",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608",
-   "sz": 2,
-   "szt": "Sala 6 · 10,1 × 5,6 m"
-  },
-  {
-   "id": "cc1806-788931",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "11:50",
-   "title": "Micul mamut: Aventuri în Africa",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/788931?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/788931?lang=ro",
-   "hall": "19",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8424D2R.jpg",
-   "year": "2026",
-   "runtime": 73,
-   "film": "tmdb:1662293",
-   "sz": 2,
-   "szt": "Sala 19 · 13,1 × 5,5 m"
-  },
-  {
-   "id": "cc1818-787859",
-   "cinema": "cc1818",
-   "date": "2026-12-24",
-   "time": "11:50",
-   "title": "Crăciun fără semnal: Misiunea lui Yoyo d",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/787859?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/787859?lang=ro",
-   "hall": "3",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7797D2R.jpg",
-   "year": "2025",
-   "runtime": 91,
-   "film": "tmdb:1455686",
-   "sz": 2,
-   "szt": "Sala 3 · 11,0 × 4,8 m"
-  },
-  {
-   "id": "cc1818-789448",
-   "cinema": "cc1818",
-   "date": "2026-12-24",
-   "time": "11:50",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/789448?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/789448?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 2,
-   "szt": "Sala 13 · 12,0 × 5,3 m"
-  },
-  {
-   "id": "cc1824-790216",
-   "cinema": "cc1824",
-   "date": "2026-12-24",
-   "time": "11:50",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790216?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790216?lang=ro",
-   "hall": "11",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596"
-  },
-  {
-   "id": "cinemax-102848",
+   "id": "cinemax-2026-12-24-1150-cotoi-cu-palarioi",
    "cinema": "cinemax",
    "date": "2026-12-24",
    "time": "11:50",
@@ -1532,8 +301,8 @@
     "child": 22
    },
    "status": "ok",
-   "url": "https://tickets.cine-max.ro/cinema-veranda/102848",
-   "book": "https://tickets.cine-max.ro/cinema-veranda/102848",
+   "url": "https://www.cine-max.ro/filme/film/cotoi-cu-palarioi",
+   "book": null,
    "hall": null,
    "poster": "https://www.cine-max.ro/fileadmin/_processed_/3/2/csm_RO_CATHAT_VERT_MAIN_2764x4096_INTL_8edc5768ed.jpg",
    "year": null,
@@ -1545,211 +314,7 @@
    "film": "tmdb:1117898"
   },
   {
-   "id": "cc1806-784751",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "12:00",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/784751?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/784751?lang=ro",
-   "hall": "4",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 2,
-   "szt": "Sala 4 · 12,2 × 5,1 m"
-  },
-  {
-   "id": "cc1807-784675",
-   "cinema": "cc1807",
-   "date": "2026-12-24",
-   "time": "12:00",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/784675?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/784675?lang=ro",
-   "hall": "3",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608",
-   "sz": 2,
-   "szt": "Sala 3 · 11,9 × 5,1 m"
-  },
-  {
-   "id": "cc1807-787753",
-   "cinema": "cc1807",
-   "date": "2026-12-24",
-   "time": "12:00",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/787753?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/787753?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 2,
-   "szt": "Sala 14 · 11,5 × 4,8 m"
-  },
-  {
-   "id": "cc1818-789123",
-   "cinema": "cc1818",
-   "date": "2026-12-24",
-   "time": "12:00",
-   "title": "Jocurile foamei: Răsăritul în ziua extra",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/789123?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/789123?lang=ro",
-   "hall": "8",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7803S2R.jpg",
-   "year": "2026",
-   "runtime": 158,
-   "film": "tmdb:1300968",
-   "sz": 1,
-   "szt": "Sala 8 · 8,8 × 4,9 m"
-  },
-  {
-   "id": "cc1824-790186",
-   "cinema": "cc1824",
-   "date": "2026-12-24",
-   "time": "12:00",
-   "title": "Prințesele vikinge",
-   "age": "AG",
-   "note": "Avanpremieră",
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [],
-   "prices": {
-    "adult": "33-52"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790186?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790186?lang=ro",
-   "hall": "2",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8766D2R.jpg",
-   "year": "2026",
-   "runtime": 90,
-   "film": "tmdb:1571521",
-   "sz": 2,
-   "szt": "Sala 2 · 10,8 × 6,0 m"
-  },
-  {
-   "id": "cc1824-790222",
-   "cinema": "cc1824",
-   "date": "2026-12-24",
-   "time": "12:00",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "VIP"
-   ],
-   "prices": {
-    "adult": "150-157"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790222?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790222?lang=ro",
-   "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596"
-  },
-  {
-   "id": "cinemax-102798",
+   "id": "cinemax-2026-12-24-1200-ebenezer-o-poveste-de-craciun",
    "cinema": "cinemax",
    "date": "2026-12-24",
    "time": "12:00",
@@ -1769,8 +334,8 @@
     "child": 22
    },
    "status": "ok",
-   "url": "https://tickets.cine-max.ro/cinema-veranda/102798",
-   "book": "https://tickets.cine-max.ro/cinema-veranda/102798",
+   "url": "https://www.cine-max.ro/filme/film/ebenezer-o-poveste-de-craciun",
+   "book": null,
    "hall": null,
    "poster": "https://www.cine-max.ro/fileadmin/_processed_/0/d/csm_ebenezer-a-christmas-carol-685815l-1600x1200-n-3533ae2b_576c5fc07c.jpg",
    "year": null,
@@ -1779,631 +344,7 @@
    "film": "tmdb:1567605"
   },
   {
-   "id": "cc1806-786984",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "12:10",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/786984?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/786984?lang=ro",
-   "hall": "9",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608",
-   "sz": 3,
-   "szt": "Sala 9 · 15,0 × 6,3 m"
-  },
-  {
-   "id": "cc1806-791884",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "12:10",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "Barco laser",
-    "VIP"
-   ],
-   "prices": {
-    "adult": "120-127"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/791884?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/791884?lang=ro",
-   "hall": "2",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 1,
-   "szt": "Sala 2 · 9,0 × 2,9 m"
-  },
-  {
-   "id": "cc1824-790176",
-   "cinema": "cc1824",
-   "date": "2026-12-24",
-   "time": "12:10",
-   "title": "Jocurile foamei: Răsăritul în ziua extra",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790176?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790176?lang=ro",
-   "hall": "1",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7803S2R.jpg",
-   "year": "2026",
-   "runtime": 158,
-   "film": "tmdb:1300968",
-   "sz": 2,
-   "szt": "Sala 1 · 10,5 × 5,8 m"
-  },
-  {
-   "id": "cc1824-790207",
-   "cinema": "cc1824",
-   "date": "2026-12-24",
-   "time": "12:10",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790207?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790207?lang=ro",
-   "hall": "8",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608",
-   "sz": 2,
-   "szt": "Sala 8 · 10,6 × 5,9 m"
-  },
-  {
-   "id": "cc1818-789223",
-   "cinema": "cc1818",
-   "date": "2026-12-24",
-   "time": "12:15",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/789223?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/789223?lang=ro",
-   "hall": "9",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 2,
-   "szt": "Sala 9 · 9,4 × 5,2 m"
-  },
-  {
-   "id": "cc1806-789334",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "12:20",
-   "title": "Persoana iubita",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "ES"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/789334?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/789334?lang=ro",
-   "hall": "20",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8599S2R.jpg",
-   "year": "2026",
-   "runtime": 135,
-   "film": "tmdb:1074074",
-   "sz": 3,
-   "szt": "Sala 20 · 13,6 × 5,7 m"
-  },
-  {
-   "id": "cc1807-787666",
-   "cinema": "cc1807",
-   "date": "2026-12-24",
-   "time": "12:20",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/787666?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/787666?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 1,
-   "szt": "Sala 13 · 7,0 × 5,3 m"
-  },
-  {
-   "id": "cc1818-788640",
-   "cinema": "cc1818",
-   "date": "2026-12-24",
-   "time": "12:20",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "4DX",
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "50-69",
-    "student": "50-65",
-    "pensioner": "50-65",
-    "child": "50-63"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/788640?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/788640?lang=ro",
-   "hall": "6",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608",
-   "sz": 3,
-   "szt": "Sala 6 · 12,0 × 6,6 m"
-  },
-  {
-   "id": "cc1818-789580",
-   "cinema": "cc1818",
-   "date": "2026-12-24",
-   "time": "12:20",
-   "title": "Hexe: Regatul magiei",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "3D",
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/789580?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/789580?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8297D2R.jpg",
-   "year": "2026",
-   "runtime": 112,
-   "film": "tmdb:1538497",
-   "sz": 2,
-   "szt": "Sala 14 · 12,0 × 5,3 m"
-  },
-  {
-   "id": "cc1806-787018",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "12:30",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/787018?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/787018?lang=ro",
-   "hall": "10",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 3,
-   "szt": "Sala 10 · 16,2 × 6,8 m"
-  },
-  {
-   "id": "cc1807-786774",
-   "cinema": "cc1807",
-   "date": "2026-12-24",
-   "time": "12:30",
-   "title": "Jocurile foamei: Răsăritul în ziua extra",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/786774?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/786774?lang=ro",
-   "hall": "9",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7803S2R.jpg",
-   "year": "2026",
-   "runtime": 158,
-   "film": "tmdb:1300968",
-   "sz": 1,
-   "szt": "Sala 9 · 8,7 × 5,0 m"
-  },
-  {
-   "id": "cc1807-787793",
-   "cinema": "cc1807",
-   "date": "2026-12-24",
-   "time": "12:30",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/787793?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/787793?lang=ro",
-   "hall": "15",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 3,
-   "szt": "Sala 15 · 16,3 × 6,9 m"
-  },
-  {
-   "id": "cc1818-787650",
-   "cinema": "cc1818",
-   "date": "2026-12-24",
-   "time": "12:30",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/787650?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/787650?lang=ro",
-   "hall": "1",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608",
-   "sz": 1,
-   "szt": "Sala 1 · 8,3 × 4,6 m"
-  },
-  {
-   "id": "cc1824-790213",
-   "cinema": "cc1824",
-   "date": "2026-12-24",
-   "time": "12:30",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790213?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790213?lang=ro",
-   "hall": "10",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596"
-  },
-  {
-   "id": "cc1824-800474",
-   "cinema": "cc1824",
-   "date": "2026-12-24",
-   "time": "12:30",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/800474?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/800474?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608"
-  },
-  {
-   "id": "cc1806-785532",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "12:40",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/785532?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/785532?lang=ro",
-   "hall": "6",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608",
-   "sz": 1,
-   "szt": "Sala 6 · 6,0 × 5,7 m"
-  },
-  {
-   "id": "cc1807-786153",
-   "cinema": "cc1807",
-   "date": "2026-12-24",
-   "time": "12:40",
-   "title": "Povești paralele",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "FR"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/786153?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/786153?lang=ro",
-   "hall": "7",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8400S2R.jpg",
-   "year": "2026",
-   "runtime": 140,
-   "film": "tmdb:1157869",
-   "sz": 1,
-   "szt": "Sala 7 · 7,8 × 3,2 m"
-  },
-  {
-   "id": "cc1824-790228",
-   "cinema": "cc1824",
-   "date": "2026-12-24",
-   "time": "12:40",
-   "title": "Crăciun fără semnal: Misiunea lui Yoyo d",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790228?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790228?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7797D2R.jpg",
-   "year": "2025",
-   "runtime": 91,
-   "film": "tmdb:1455686"
-  },
-  {
-   "id": "cinemax-102931",
+   "id": "cinemax-2026-12-24-1240-nu-e-locul-tau-aici",
    "cinema": "cinemax",
    "date": "2026-12-24",
    "time": "12:40",
@@ -2423,8 +364,8 @@
     "child": 22
    },
    "status": "ok",
-   "url": "https://tickets.cine-max.ro/cinema-veranda/102931",
-   "book": "https://tickets.cine-max.ro/cinema-veranda/102931",
+   "url": "https://www.cine-max.ro/filme/film/nu-e-locul-tau-aici",
+   "book": null,
    "hall": null,
    "poster": "https://www.cine-max.ro/fileadmin/_processed_/f/3/csm_nu-e-locul-tau-aici-151161l-1600x1200-n-afe24d75_0b08e98dfc.jpg",
    "year": null,
@@ -2435,219 +376,7 @@
    "film": "tmdb:1728593"
   },
   {
-   "id": "cc1807-786962",
-   "cinema": "cc1807",
-   "date": "2026-12-24",
-   "time": "12:45",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/786962?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/786962?lang=ro",
-   "hall": "10",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608",
-   "sz": 2,
-   "szt": "Sala 10 · 9,9 × 5,8 m"
-  },
-  {
-   "id": "cc1818-789423",
-   "cinema": "cc1818",
-   "date": "2026-12-24",
-   "time": "12:45",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/789423?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/789423?lang=ro",
-   "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 3,
-   "szt": "Sala 12 · 14,8 × 8,2 m"
-  },
-  {
-   "id": "cc1806-788831",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "12:50",
-   "title": "Hexe: Regatul magiei",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "3D",
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/788831?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/788831?lang=ro",
-   "hall": "18",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8297D2R.jpg",
-   "year": "2026",
-   "runtime": 112,
-   "film": "tmdb:1538497",
-   "sz": 3,
-   "szt": "Sala 18 · 13,8 × 5,7 m"
-  },
-  {
-   "id": "cc1806-791883",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "12:50",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser",
-    "VIP"
-   ],
-   "prices": {
-    "adult": "118-125"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/791883?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/791883?lang=ro",
-   "hall": "3",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608",
-   "sz": 1,
-   "szt": "Sala 3 · 6,9 × 2,9 m"
-  },
-  {
-   "id": "cc1806-800453",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "12:50",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/800453?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/800453?lang=ro",
-   "hall": "15",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 2,
-   "szt": "Sala 15 · 10,5 × 4,4 m"
-  },
-  {
-   "id": "cc1807-787530",
-   "cinema": "cc1807",
-   "date": "2026-12-24",
-   "time": "12:50",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/787530?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/787530?lang=ro",
-   "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 2,
-   "szt": "Sala 12 · 11,7 × 5,0 m"
-  },
-  {
-   "id": "cinemax-102682",
+   "id": "cinemax-2026-12-24-1300-avengers-doomsday-infinity-vision",
    "cinema": "cinemax",
    "date": "2026-12-24",
    "time": "13:00",
@@ -2671,8 +400,8 @@
     "child": 26
    },
    "status": "ok",
-   "url": "https://tickets.cine-max.ro/cinema-veranda/102682",
-   "book": "https://tickets.cine-max.ro/cinema-veranda/102682",
+   "url": "https://www.cine-max.ro/filme/film/avengers-doomsday-infinity-vision",
+   "book": null,
    "hall": null,
    "poster": "https://www.cine-max.ro/fileadmin/_processed_/c/2/csm__7454-AVENGERS-DOOMSDAY-POSTER-COMUNICATE-DE-PRESA_a6dda4e75a.jpg",
    "year": null,
@@ -2686,148 +415,7 @@
    "szt": "Sala 1 · 15,6 × 7,7 m"
   },
   {
-   "id": "cc1806-800450",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "13:10",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/800450?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/800450?lang=ro",
-   "hall": "8",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 3,
-   "szt": "Sala 8 · 14,6 × 6,1 m"
-  },
-  {
-   "id": "cc1807-784175",
-   "cinema": "cc1807",
-   "date": "2026-12-24",
-   "time": "13:10",
-   "title": "Socri de coșmar",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/784175?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/784175?lang=ro",
-   "hall": "1",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8181S2R.jpg",
-   "year": "2026",
-   "runtime": 105,
-   "film": "tmdb:1400336",
-   "sz": 2,
-   "szt": "Sala 1 · 10,9 × 6,0 m"
-  },
-  {
-   "id": "cc1818-788595",
-   "cinema": "cc1818",
-   "date": "2026-12-24",
-   "time": "13:10",
-   "title": "Crăciun de coșmar 2",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/788595?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/788595?lang=ro",
-   "hall": "5",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8346S2R.jpg",
-   "year": "2026",
-   "runtime": 110,
-   "film": "tmdb:1078446",
-   "sz": 2,
-   "szt": "Sala 5 · 9,4 × 5,2 m"
-  },
-  {
-   "id": "cc1824-790198",
-   "cinema": "cc1824",
-   "date": "2026-12-24",
-   "time": "13:10",
-   "title": "Cotoi cu pălărioi",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "3D"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790198?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790198?lang=ro",
-   "hall": "5",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7482S2R.jpg",
-   "year": "2026",
-   "runtime": 107,
-   "film": "tmdb:1117898",
-   "sz": 2,
-   "szt": "Sala 5 · 9,9 × 5,5 m"
-  },
-  {
-   "id": "cinemax-103046",
+   "id": "cinemax-2026-12-24-1310-micul-mamut-aventuri-in-africa",
    "cinema": "cinemax",
    "date": "2026-12-24",
    "time": "13:10",
@@ -2849,8 +437,8 @@
     "child": 22
    },
    "status": "ok",
-   "url": "https://tickets.cine-max.ro/cinema-veranda/103046",
-   "book": "https://tickets.cine-max.ro/cinema-veranda/103046",
+   "url": "https://www.cine-max.ro/filme/film/micul-mamut-aventuri-in-africa",
+   "book": null,
    "hall": null,
    "poster": "https://www.cine-max.ro/fileadmin/_processed_/9/0/csm_Little_Mammoth_92d0ea8b56.jpg",
    "year": null,
@@ -2861,111 +449,7 @@
    "film": "tmdb:1662293"
   },
   {
-   "id": "cc1806-788471",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "13:20",
-   "title": "Cotoi cu pălărioi",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "3D",
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/788471?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/788471?lang=ro",
-   "hall": "16",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7482S2R.jpg",
-   "year": "2026",
-   "runtime": 107,
-   "film": "tmdb:1117898",
-   "sz": 2,
-   "szt": "Sala 16 · 13,0 × 5,4 m"
-  },
-  {
-   "id": "cc1807-787184",
-   "cinema": "cc1807",
-   "date": "2026-12-24",
-   "time": "13:20",
-   "title": "Cotoi cu pălărioi",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "3D"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/787184?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/787184?lang=ro",
-   "hall": "11",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7482S2R.jpg",
-   "year": "2026",
-   "runtime": 107,
-   "film": "tmdb:1117898",
-   "sz": 2,
-   "szt": "Sala 11 · 9,9 × 5,8 m"
-  },
-  {
-   "id": "cc1818-789286",
-   "cinema": "cc1818",
-   "date": "2026-12-24",
-   "time": "13:20",
-   "title": "Cotoi cu pălărioi",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "3D",
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/789286?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/789286?lang=ro",
-   "hall": "10",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7482S2R.jpg",
-   "year": "2026",
-   "runtime": 107,
-   "film": "tmdb:1117898",
-   "sz": 2,
-   "szt": "Sala 10 · 10,0 × 5,5 m"
-  },
-  {
-   "id": "cinemax-103045",
+   "id": "cinemax-2026-12-24-1320-avengers-doomsday",
    "cinema": "cinemax",
    "date": "2026-12-24",
    "time": "13:20",
@@ -2987,8 +471,8 @@
     "child": 22
    },
    "status": "ok",
-   "url": "https://tickets.cine-max.ro/cinema-veranda/103045",
-   "book": "https://tickets.cine-max.ro/cinema-veranda/103045",
+   "url": "https://www.cine-max.ro/filme/film/avengers-doomsday",
+   "book": null,
    "hall": null,
    "poster": "https://www.cine-max.ro/fileadmin/_processed_/9/b/csm_doomsday_d835388f43.jpg",
    "year": null,
@@ -3000,7 +484,7 @@
    "film": "tmdb:1003596"
   },
   {
-   "id": "cinemax-102746",
+   "id": "cinemax-2026-12-24-1320-santa-com",
    "cinema": "cinemax",
    "date": "2026-12-24",
    "time": "13:20",
@@ -3022,8 +506,8 @@
     "child": 22
    },
    "status": "ok",
-   "url": "https://tickets.cine-max.ro/cinema-veranda/102746",
-   "book": "https://tickets.cine-max.ro/cinema-veranda/102746",
+   "url": "https://www.cine-max.ro/filme/film/santa-com",
+   "book": null,
    "hall": null,
    "poster": "https://www.cine-max.ro/fileadmin/_processed_/e/9/csm_mission-santa-yoyo-to-the-rescue-324543l-1600x1200-n-bcc9d9e7_7137432237.jpg",
    "year": null,
@@ -3035,7 +519,7 @@
    "film": "tmdb:1455686"
   },
   {
-   "id": "cinemax-102836",
+   "id": "cinemax-2026-12-24-1320-dune-part-three",
    "cinema": "cinemax",
    "date": "2026-12-24",
    "time": "13:20",
@@ -3055,8 +539,8 @@
     "child": 22
    },
    "status": "ok",
-   "url": "https://tickets.cine-max.ro/cinema-veranda/102836",
-   "book": "https://tickets.cine-max.ro/cinema-veranda/102836",
+   "url": "https://www.cine-max.ro/filme/film/dune-part-three",
+   "book": null,
    "hall": null,
    "poster": "https://www.cine-max.ro/fileadmin/_processed_/b/8/csm_dune-part-three-374322l-1600x1200-n-ba3c636a_90d6d09826.jpg",
    "year": null,
@@ -3065,379 +549,6 @@
     "Denis Villeneuve"
    ],
    "film": "tmdb:1170608"
-  },
-  {
-   "id": "cc1824-790191",
-   "cinema": "cc1824",
-   "date": "2026-12-24",
-   "time": "13:25",
-   "title": "Hexe: Regatul magiei",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "3D"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790191?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790191?lang=ro",
-   "hall": "4",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8297D2R.jpg",
-   "year": "2026",
-   "runtime": 112,
-   "film": "tmdb:1538497",
-   "sz": 2,
-   "szt": "Sala 4 · 10,5 × 5,8 m"
-  },
-  {
-   "id": "cc1806-787947",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "13:30",
-   "title": "Crăciun de coșmar 2",
-   "age": "N-15",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/787947?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/787947?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8346S2R.jpg",
-   "year": "2026",
-   "runtime": 110,
-   "film": "tmdb:1078446",
-   "sz": 1,
-   "szt": "Sala 14 · 9,9 × 4,1 m"
-  },
-  {
-   "id": "cc1806-800457",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "13:30",
-   "title": "Ebenezer:O poveste de Craciun",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/800457?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/800457?lang=ro",
-   "hall": "17",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8344S2R.jpg",
-   "year": "2026",
-   "runtime": 115,
-   "film": "tmdb:1567605",
-   "sz": 1,
-   "szt": "Sala 17 · 5,5 × 3,0 m"
-  },
-  {
-   "id": "cc1807-785047",
-   "cinema": "cc1807",
-   "date": "2026-12-24",
-   "time": "13:30",
-   "title": "Crăciun fără semnal: Misiunea lui Yoyo d",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/785047?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/785047?lang=ro",
-   "hall": "5",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7797D2R.jpg",
-   "year": "2025",
-   "runtime": 91,
-   "film": "tmdb:1455686",
-   "sz": 2,
-   "szt": "Sala 5 · 9,5 × 5,6 m"
-  },
-  {
-   "id": "cc1807-785391",
-   "cinema": "cc1807",
-   "date": "2026-12-24",
-   "time": "13:30",
-   "title": "Hexe: Regatul magiei",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "3D"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/785391?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/785391?lang=ro",
-   "hall": "6",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8297D2R.jpg",
-   "year": "2026",
-   "runtime": 112,
-   "film": "tmdb:1538497",
-   "sz": 1,
-   "szt": "Sala 6 · 8,6 × 5,1 m"
-  },
-  {
-   "id": "cc1807-786494",
-   "cinema": "cc1807",
-   "date": "2026-12-24",
-   "time": "13:30",
-   "title": "Vacanță all inclusive",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/786494?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/786494?lang=ro",
-   "hall": "8",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8341O2R.jpg",
-   "year": "2026",
-   "runtime": 85,
-   "film": "tmdb:1679416",
-   "sz": 1,
-   "szt": "Sala 8 · 8,1 × 3,3 m"
-  },
-  {
-   "id": "cc1818-788397",
-   "cinema": "cc1818",
-   "date": "2026-12-24",
-   "time": "13:30",
-   "title": "Ebenezer:O poveste de Craciun",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/788397?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/788397?lang=ro",
-   "hall": "4",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8344S2R.jpg",
-   "year": "2026",
-   "runtime": 115,
-   "film": "tmdb:1567605",
-   "sz": 2,
-   "szt": "Sala 4 · 9,4 × 5,2 m"
-  },
-  {
-   "id": "cc1806-785178",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "13:40",
-   "title": "Prințesele vikinge",
-   "age": "AG",
-   "note": "Avanpremieră",
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "33-52"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/785178?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/785178?lang=ro",
-   "hall": "5",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8766D2R.jpg",
-   "year": "2026",
-   "runtime": 90,
-   "film": "tmdb:1571521",
-   "sz": 2,
-   "szt": "Sala 5 · 11,6 × 4,8 m"
-  },
-  {
-   "id": "cc1806-787338",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "13:40",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/787338?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/787338?lang=ro",
-   "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608",
-   "sz": 2,
-   "szt": "Sala 12 · 13,1 × 5,5 m"
-  },
-  {
-   "id": "cc1806-788932",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "13:40",
-   "title": "Micul mamut: Aventuri în Africa",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/788932?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/788932?lang=ro",
-   "hall": "19",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8424D2R.jpg",
-   "year": "2026",
-   "runtime": 73,
-   "film": "tmdb:1662293",
-   "sz": 2,
-   "szt": "Sala 19 · 13,1 × 5,5 m"
-  },
-  {
-   "id": "cc1824-790205",
-   "cinema": "cc1824",
-   "date": "2026-12-24",
-   "time": "13:40",
-   "title": "Crăciun fără semnal: Misiunea lui Yoyo d",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790205?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790205?lang=ro",
-   "hall": "7",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7797D2R.jpg",
-   "year": "2025",
-   "runtime": 91,
-   "film": "tmdb:1455686",
-   "sz": 2,
-   "szt": "Sala 7 · 11,6 × 6,4 m"
   },
   {
    "id": "cinemax-102710",
@@ -3470,110 +581,6 @@
     "Tommy Wirkola"
    ],
    "film": "tmdb:1078446"
-  },
-  {
-   "id": "cc1806-704256",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "14:00",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "IMAX"
-   ],
-   "prices": {
-    "adult": "35-54",
-    "student": "35-50",
-    "pensioner": "35-50",
-    "child": "35-48"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/704256?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/704256?lang=ro",
-   "hall": "21",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608",
-   "sz": 4,
-   "szt": "Sala 21 Imax · 24,3 × 12,9 m"
-  },
-  {
-   "id": "cc1818-787865",
-   "cinema": "cc1818",
-   "date": "2026-12-24",
-   "time": "14:00",
-   "title": "Crăciun fără semnal: Misiunea lui Yoyo d",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/787865?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/787865?lang=ro",
-   "hall": "3",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7797D2R.jpg",
-   "year": "2025",
-   "runtime": 91,
-   "film": "tmdb:1455686",
-   "sz": 2,
-   "szt": "Sala 3 · 11,0 × 4,8 m"
-  },
-  {
-   "id": "cc1824-790180",
-   "cinema": "cc1824",
-   "date": "2026-12-24",
-   "time": "14:00",
-   "title": "Socri de coșmar",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790180?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/790180?lang=ro",
-   "hall": "2",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8181S2R.jpg",
-   "year": "2026",
-   "runtime": 105,
-   "film": "tmdb:1400336",
-   "sz": 2,
-   "szt": "Sala 2 · 10,8 × 6,0 m"
   },
   {
    "id": "cinemax-102916",
@@ -3639,115 +646,6 @@
    "film": "tmdb:1170608",
    "sz": 1,
    "szt": "Sala Vip 2 · 6,7 × 3,6 m"
-  },
-  {
-   "id": "cc1806-785870",
-   "cinema": "cc1806",
-   "date": "2026-12-24",
-   "time": "14:10",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1806/785870?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1806/785870?lang=ro",
-   "hall": "7",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 1,
-   "szt": "Sala 7 · 5,2 × 4,0 m"
-  },
-  {
-   "id": "cc1807-784317",
-   "cinema": "cc1807",
-   "date": "2026-12-24",
-   "time": "14:10",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/784317?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/784317?lang=ro",
-   "hall": "2",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 1,
-   "szt": "Sala 2 · 5,3 × 4,0 m"
-  },
-  {
-   "id": "cc1818-788842",
-   "cinema": "cc1818",
-   "date": "2026-12-24",
-   "time": "14:10",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "Barco laser"
-   ],
-   "prices": {
-    "adult": "32-51",
-    "student": "32-47",
-    "pensioner": "32-47",
-    "child": "32-45"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1818/788842?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1818/788842?lang=ro",
-   "hall": "7",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596",
-   "sz": 2,
-   "szt": "Sala  7 · 11,0 × 6,0 m"
   },
   {
    "id": "cinemax-102847",
@@ -81429,6 +78327,40 @@
    "szt": "Sala 20 · 13,6 × 5,7 m"
   },
   {
+   "id": "cc1807-805377",
+   "cinema": "cc1807",
+   "date": "2027-01-01",
+   "time": "20:00",
+   "title": "Jumanji: Marea evadare",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [],
+   "prices": {
+    "adult": "30-49",
+    "student": "30-45",
+    "pensioner": "30-45",
+    "child": "30-43"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/805377?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/805377?lang=ro",
+   "hall": "5",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
+   "year": "2026",
+   "runtime": 126,
+   "film": "tmdb:1260649",
+   "sz": 2,
+   "szt": "Sala 5 · 9,5 × 5,6 m"
+  },
+  {
    "id": "cc1818-803927",
    "cinema": "cc1818",
    "date": "2027-01-01",
@@ -81499,40 +78431,6 @@
    "film": "tmdb:1567605",
    "sz": 2,
    "szt": "Sala 9 · 9,4 × 5,2 m"
-  },
-  {
-   "id": "cc1807-805377",
-   "cinema": "cc1807",
-   "date": "2027-01-01",
-   "time": "20:10",
-   "title": "Jumanji: Marea evadare",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": "30-49",
-    "student": "30-45",
-    "pensioner": "30-45",
-    "child": "30-43"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1807/805377?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1807/805377?lang=ro",
-   "hall": "5",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
-   "year": "2026",
-   "runtime": 126,
-   "film": "tmdb:1260649",
-   "sz": 2,
-   "szt": "Sala 5 · 9,5 × 5,6 m"
   },
   {
    "id": "cc1818-804124",
@@ -85646,6 +82544,36 @@
    "szt": "Sala 13 · 12,0 × 5,3 m"
   },
   {
+   "id": "cc1824-804104",
+   "cinema": "cc1824",
+   "date": "2027-01-02",
+   "time": "13:00",
+   "title": "The Angry Birds filmul 3",
+   "age": "AG",
+   "note": "Avanpremieră",
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": true,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "153-160"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804104?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804104?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8392S2R.jpg",
+   "year": "2026",
+   "runtime": 97,
+   "film": "t:the angry birds filmul 3"
+  },
+  {
    "id": "cc1807-806343",
    "cinema": "cc1807",
    "date": "2027-01-02",
@@ -86100,6 +83028,37 @@
    "szt": "Sala 3 · 11,0 × 4,8 m"
   },
   {
+   "id": "cc1824-806922",
+   "cinema": "cc1824",
+   "date": "2027-01-02",
+   "time": "13:30",
+   "title": "Dune: Partea III",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/806922?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/806922?lang=ro",
+   "hall": "14",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1170608"
+  },
+  {
    "id": "cc1806-772419",
    "cinema": "cc1806",
    "date": "2027-01-02",
@@ -86406,37 +83365,6 @@
    "film": "tmdb:1170608",
    "sz": 2,
    "szt": "Sala 3 · 11,9 × 5,1 m"
-  },
-  {
-   "id": "cc1824-804127",
-   "cinema": "cc1824",
-   "date": "2027-01-02",
-   "time": "13:50",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804127?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804127?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596"
   },
   {
    "id": "cc1806-805966",
@@ -87162,7 +84090,7 @@
    "status": "ok",
    "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804117?lang=ro",
    "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804117?lang=ro",
-   "hall": "13",
+   "hall": "12",
    "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
    "year": "2026",
    "runtime": 150,
@@ -87680,36 +84608,6 @@
    "szt": "Sala 1 · 7,0 × 2,9 m"
   },
   {
-   "id": "cc1824-804104",
-   "cinema": "cc1824",
-   "date": "2027-01-02",
-   "time": "15:20",
-   "title": "The Angry Birds filmul 3",
-   "age": "AG",
-   "note": "Avanpremieră",
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "3D",
-    "VIP"
-   ],
-   "prices": {
-    "adult": "153-160"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804104?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804104?lang=ro",
-   "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8392S2R.jpg",
-   "year": "2026",
-   "runtime": 97,
-   "film": "t:the angry birds filmul 3"
-  },
-  {
    "id": "cc1818-803652",
    "cinema": "cc1818",
    "date": "2027-01-02",
@@ -87776,6 +84674,38 @@
    "film": "tmdb:1003596",
    "sz": 1,
    "szt": "Sala 13 · 7,0 × 5,3 m"
+  },
+  {
+   "id": "cc1824-806895",
+   "cinema": "cc1824",
+   "date": "2027-01-02",
+   "time": "15:30",
+   "title": "Jumanji: Marea evadare",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/806895?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/806895?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
+   "year": "2026",
+   "runtime": 126,
+   "film": "tmdb:1260649"
   },
   {
    "id": "cc1806-806000",
@@ -88675,6 +85605,37 @@
    "szt": "Sala 8 · 10,6 × 5,9 m"
   },
   {
+   "id": "cc1824-806954",
+   "cinema": "cc1824",
+   "date": "2027-01-02",
+   "time": "16:30",
+   "title": "Avengers: Doomsday",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/806954?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/806954?lang=ro",
+   "hall": "14",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
    "id": "cc1806-805321",
    "cinema": "cc1806",
    "date": "2027-01-02",
@@ -89119,35 +86080,6 @@
    "film": "tmdb:1260649",
    "sz": 2,
    "szt": "Sala 2 · 10,8 × 6,0 m"
-  },
-  {
-   "id": "cc1824-804168",
-   "cinema": "cc1824",
-   "date": "2027-01-02",
-   "time": "17:00",
-   "title": "The Angry Birds filmul 3",
-   "age": "AG",
-   "note": "Avanpremieră",
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "151-158"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804168?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804168?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8392S2R.jpg",
-   "year": "2026",
-   "runtime": 97,
-   "film": "t:the angry birds filmul 3"
   },
   {
    "id": "cc1806-805104",
@@ -90734,37 +87666,6 @@
    "szt": "Sala 8 · 8,1 × 3,3 m"
   },
   {
-   "id": "cc1824-804171",
-   "cinema": "cc1824",
-   "date": "2027-01-02",
-   "time": "19:10",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804171?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804171?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596"
-  },
-  {
    "id": "cc1824-802656",
    "cinema": "cc1824",
    "date": "2027-01-02",
@@ -91288,6 +88189,37 @@
    "film": "tmdb:1170608",
    "sz": 2,
    "szt": "Sala 8 · 10,6 × 5,9 m"
+  },
+  {
+   "id": "cc1824-804171",
+   "cinema": "cc1824",
+   "date": "2027-01-02",
+   "time": "19:40",
+   "title": "Avengers: Doomsday",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804171?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804171?lang=ro",
+   "hall": "14",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
   },
   {
    "id": "cc1806-805318",
@@ -91921,38 +88853,6 @@
    "szt": "Sala 17 · 5,5 × 3,0 m"
   },
   {
-   "id": "cc1824-771471",
-   "cinema": "cc1824",
-   "date": "2027-01-02",
-   "time": "20:20",
-   "title": "Jumanji: Marea evadare",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "VIP"
-   ],
-   "prices": {
-    "adult": "150-157"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/771471?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/771471?lang=ro",
-   "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
-   "year": "2026",
-   "runtime": 126,
-   "film": "tmdb:1260649"
-  },
-  {
    "id": "cc1806-805246",
    "cinema": "cc1806",
    "date": "2027-01-02",
@@ -92060,6 +88960,38 @@
    "film": "tmdb:1003596",
    "sz": 1,
    "szt": "Sala 2 · 5,3 × 4,0 m"
+  },
+  {
+   "id": "cc1824-771471",
+   "cinema": "cc1824",
+   "date": "2027-01-02",
+   "time": "20:30",
+   "title": "Jumanji: Marea evadare",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/771471?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/771471?lang=ro",
+   "hall": "12",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
+   "year": "2026",
+   "runtime": 126,
+   "film": "tmdb:1260649"
   },
   {
    "id": "elvire-2027-01-02-20:30-bilete-werwulf-varcolacul",
@@ -92513,11 +89445,11 @@
    "szt": "Sala 18 · 13,8 × 5,7 m"
   },
   {
-   "id": "cc1824-804121",
+   "id": "cc1824-804172",
    "cinema": "cc1824",
    "date": "2027-01-02",
    "time": "21:20",
-   "title": "Dune: Partea III",
+   "title": "Avengers: Doomsday",
    "age": "AP-12",
    "note": null,
    "audio": [
@@ -92528,20 +89460,21 @@
    ],
    "dubbed": false,
    "tech": [
+    "3D",
     "VIP"
    ],
    "prices": {
-    "adult": "148-155"
+    "adult": "150-157"
    },
    "box": {},
    "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804121?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804121?lang=ro",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804172?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804172?lang=ro",
    "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
    "year": "2026",
    "runtime": 150,
-   "film": "tmdb:1170608"
+   "film": "tmdb:1003596"
   },
   {
    "id": "cc1806-805802",
@@ -93142,37 +90075,6 @@
    "szt": "Sala 9 · 13,4 × 5,8 m"
   },
   {
-   "id": "cc1824-804172",
-   "cinema": "cc1824",
-   "date": "2027-01-02",
-   "time": "22:20",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804172?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804172?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596"
-  },
-  {
    "id": "cc1818-803670",
    "cinema": "cc1818",
    "date": "2027-01-02",
@@ -93751,6 +90653,37 @@
    "szt": "Sala 1 · 10,5 × 5,8 m"
   },
   {
+   "id": "cc1824-804121",
+   "cinema": "cc1824",
+   "date": "2027-01-02",
+   "time": "22:40",
+   "title": "Dune: Partea III",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804121?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804121?lang=ro",
+   "hall": "14",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1170608"
+  },
+  {
    "id": "cc1806-805714",
    "cinema": "cc1806",
    "date": "2027-01-02",
@@ -94168,11 +91101,11 @@
    "szt": "Sala 21 Imax · 24,3 × 12,9 m"
   },
   {
-   "id": "cc1824-804111",
+   "id": "cc1824-806916",
    "cinema": "cc1824",
    "date": "2027-01-02",
-   "time": "23:00",
-   "title": "Jumanji: Marea evadare",
+   "time": "23:10",
+   "title": "Avengers: Doomsday",
    "age": "AP-12",
    "note": null,
    "audio": [
@@ -94191,13 +91124,13 @@
    },
    "box": {},
    "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804111?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804111?lang=ro",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/806916?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/806916?lang=ro",
    "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
    "year": "2026",
-   "runtime": 126,
-   "film": "tmdb:1260649"
+   "runtime": 150,
+   "film": "tmdb:1003596"
   },
   {
    "id": "cc1806-805252",
@@ -96385,6 +93318,38 @@
    "szt": "Sala 13 · 12,0 × 5,3 m"
   },
   {
+   "id": "cc1824-807097",
+   "cinema": "cc1824",
+   "date": "2027-01-03",
+   "time": "13:00",
+   "title": "Jumanji: Marea evadare",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807097?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807097?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
+   "year": "2026",
+   "runtime": 126,
+   "film": "tmdb:1260649"
+  },
+  {
    "id": "cc1807-806344",
    "cinema": "cc1807",
    "date": "2027-01-03",
@@ -96839,6 +93804,35 @@
    "szt": "Sala 3 · 11,0 × 4,8 m"
   },
   {
+   "id": "cc1824-804396",
+   "cinema": "cc1824",
+   "date": "2027-01-03",
+   "time": "13:30",
+   "title": "The Angry Birds filmul 3",
+   "age": "AG",
+   "note": "Avanpremieră",
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": true,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "151-158"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804396?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804396?lang=ro",
+   "hall": "14",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8392S2R.jpg",
+   "year": "2026",
+   "runtime": 97,
+   "film": "t:the angry birds filmul 3"
+  },
+  {
    "id": "cc1806-772420",
    "cinema": "cc1806",
    "date": "2027-01-03",
@@ -97147,37 +94141,6 @@
    "szt": "Sala 3 · 11,9 × 5,1 m"
   },
   {
-   "id": "cc1824-804411",
-   "cinema": "cc1824",
-   "date": "2027-01-03",
-   "time": "13:50",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804411?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804411?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596"
-  },
-  {
    "id": "cc1806-805972",
    "cinema": "cc1806",
    "date": "2027-01-03",
@@ -97425,6 +94388,38 @@
    "film": "tmdb:1117898",
    "sz": 2,
    "szt": "Sala 9 · 9,4 × 5,2 m"
+  },
+  {
+   "id": "cc1824-807028",
+   "cinema": "cc1824",
+   "date": "2027-01-03",
+   "time": "14:10",
+   "title": "Avengers: Doomsday",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807028?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807028?lang=ro",
+   "hall": "12",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
   },
   {
    "id": "cc1824-802701",
@@ -97840,38 +94835,6 @@
    "film": "tmdb:1117898",
    "sz": 2,
    "szt": "Sala 2 · 10,8 × 6,0 m"
-  },
-  {
-   "id": "cc1824-804391",
-   "cinema": "cc1824",
-   "date": "2027-01-03",
-   "time": "14:40",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "VIP"
-   ],
-   "prices": {
-    "adult": "150-157"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804391?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804391?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596"
   },
   {
    "id": "cc1807-806228",
@@ -98419,36 +95382,6 @@
    "szt": "Sala 1 · 7,0 × 2,9 m"
   },
   {
-   "id": "cc1824-804517",
-   "cinema": "cc1824",
-   "date": "2027-01-03",
-   "time": "15:20",
-   "title": "The Angry Birds filmul 3",
-   "age": "AG",
-   "note": "Avanpremieră",
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "3D",
-    "VIP"
-   ],
-   "prices": {
-    "adult": "153-160"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804517?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804517?lang=ro",
-   "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8392S2R.jpg",
-   "year": "2026",
-   "runtime": 97,
-   "film": "t:the angry birds filmul 3"
-  },
-  {
    "id": "cc1818-803653",
    "cinema": "cc1818",
    "date": "2027-01-03",
@@ -98618,6 +95551,38 @@
    "film": "tmdb:1003596",
    "sz": 3,
    "szt": "Sala 9 · 13,4 × 5,8 m"
+  },
+  {
+   "id": "cc1824-807032",
+   "cinema": "cc1824",
+   "date": "2027-01-03",
+   "time": "15:40",
+   "title": "Jumanji: Marea evadare",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807032?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807032?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
+   "year": "2026",
+   "runtime": 126,
+   "film": "tmdb:1260649"
   },
   {
    "id": "cc1824-801227",
@@ -99018,6 +95983,37 @@
    "film": "tmdb:1408207",
    "sz": 2,
    "szt": "Sala 19 · 13,1 × 5,5 m"
+  },
+  {
+   "id": "cc1824-804411",
+   "cinema": "cc1824",
+   "date": "2027-01-03",
+   "time": "16:10",
+   "title": "Avengers: Doomsday",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804411?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804411?lang=ro",
+   "hall": "14",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
   },
   {
    "id": "cc1806-772438",
@@ -99884,35 +96880,6 @@
    "szt": "Sala 2 · 10,8 × 6,0 m"
   },
   {
-   "id": "cc1824-804396",
-   "cinema": "cc1824",
-   "date": "2027-01-03",
-   "time": "17:00",
-   "title": "The Angry Birds filmul 3",
-   "age": "AG",
-   "note": "Avanpremieră",
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "151-158"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804396?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804396?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8392S2R.jpg",
-   "year": "2026",
-   "runtime": 97,
-   "film": "t:the angry birds filmul 3"
-  },
-  {
    "id": "cc1806-805105",
    "cinema": "cc1806",
    "date": "2027-01-03",
@@ -100120,6 +97087,38 @@
    "film": "t:the angry birds filmul 3",
    "sz": 2,
    "szt": "Sala 14 · 12,0 × 5,3 m"
+  },
+  {
+   "id": "cc1824-804391",
+   "cinema": "cc1824",
+   "date": "2027-01-03",
+   "time": "17:20",
+   "title": "Avengers: Doomsday",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804391?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804391?lang=ro",
+   "hall": "12",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
   },
   {
    "id": "cc1806-772380",
@@ -100398,38 +97397,6 @@
    "film": "tmdb:1421903",
    "sz": 1,
    "szt": "Sala 9 · 8,7 × 5,0 m"
-  },
-  {
-   "id": "cc1824-771478",
-   "cinema": "cc1824",
-   "date": "2027-01-03",
-   "time": "17:40",
-   "title": "Jumanji: Marea evadare",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "VIP"
-   ],
-   "prices": {
-    "adult": "150-157"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/771478?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/771478?lang=ro",
-   "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
-   "year": "2026",
-   "runtime": 126,
-   "film": "tmdb:1260649"
   },
   {
    "id": "muzeu-2027-01-03-17:45-bilete-iertarea",
@@ -100926,37 +97893,6 @@
    "szt": "Sala 4 · 13,8 × 5,7 m"
   },
   {
-   "id": "cc1824-804401",
-   "cinema": "cc1824",
-   "date": "2027-01-03",
-   "time": "18:10",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804401?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804401?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608"
-  },
-  {
    "id": "cc1806-805335",
    "cinema": "cc1806",
    "date": "2027-01-03",
@@ -101062,6 +97998,37 @@
    "film": "tmdb:1003596",
    "sz": 3,
    "szt": "Sala  11 · 16,2 × 7,0 m"
+  },
+  {
+   "id": "cc1824-804401",
+   "cinema": "cc1824",
+   "date": "2027-01-03",
+   "time": "18:20",
+   "title": "Dune: Partea III",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804401?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804401?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1170608"
   },
   {
    "id": "cc1806-806132",
@@ -101523,37 +98490,6 @@
    "szt": "Sala 8 · 8,1 × 3,3 m"
   },
   {
-   "id": "cc1824-804416",
-   "cinema": "cc1824",
-   "date": "2027-01-03",
-   "time": "19:10",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804416?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804416?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596"
-  },
-  {
    "id": "cc1824-802711",
    "cinema": "cc1824",
    "date": "2027-01-03",
@@ -101619,6 +98555,37 @@
    "film": "t:fantoma de la opera",
    "sz": 1,
    "szt": "Sala 14 · 9,9 × 4,1 m"
+  },
+  {
+   "id": "cc1824-804406",
+   "cinema": "cc1824",
+   "date": "2027-01-03",
+   "time": "19:20",
+   "title": "Dune: Partea III",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804406?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804406?lang=ro",
+   "hall": "14",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1170608"
   },
   {
    "id": "cc1806-805438",
@@ -103333,37 +100300,6 @@
    "szt": "Sala 18 · 13,8 × 5,7 m"
   },
   {
-   "id": "cc1824-804406",
-   "cinema": "cc1824",
-   "date": "2027-01-03",
-   "time": "21:20",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804406?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804406?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608"
-  },
-  {
    "id": "cc1806-805803",
    "cinema": "cc1806",
    "date": "2027-01-03",
@@ -103469,6 +100405,38 @@
    "film": "tmdb:1003596",
    "sz": 3,
    "szt": "Sala  11 · 16,2 × 7,0 m"
+  },
+  {
+   "id": "cc1824-804416",
+   "cinema": "cc1824",
+   "date": "2027-01-03",
+   "time": "21:30",
+   "title": "Avengers: Doomsday",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804416?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804416?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
   },
   {
    "id": "cc1807-771563",
@@ -103962,37 +100930,6 @@
    "szt": "Sala 9 · 13,4 × 5,8 m"
   },
   {
-   "id": "cc1824-804421",
-   "cinema": "cc1824",
-   "date": "2027-01-03",
-   "time": "22:20",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804421?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804421?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596"
-  },
-  {
    "id": "cc1818-803671",
    "cinema": "cc1818",
    "date": "2027-01-03",
@@ -104354,6 +101291,37 @@
    "film": "tmdb:1260649",
    "sz": 2,
    "szt": "Sala 5 · 9,9 × 5,5 m"
+  },
+  {
+   "id": "cc1824-807132",
+   "cinema": "cc1824",
+   "date": "2027-01-03",
+   "time": "22:30",
+   "title": "Dune: Partea III",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807132?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807132?lang=ro",
+   "hall": "14",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1170608"
   },
   {
    "id": "cc1806-805443",
@@ -104988,11 +101956,11 @@
    "szt": "Sala 21 Imax · 24,3 × 12,9 m"
   },
   {
-   "id": "cc1824-804556",
+   "id": "cc1824-804421",
    "cinema": "cc1824",
    "date": "2027-01-03",
    "time": "23:00",
-   "title": "Jumanji: Marea evadare",
+   "title": "Avengers: Doomsday",
    "age": "AP-12",
    "note": null,
    "audio": [
@@ -105011,13 +101979,13 @@
    },
    "box": {},
    "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804556?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804556?lang=ro",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804421?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804421?lang=ro",
    "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
    "year": "2026",
-   "runtime": 126,
-   "film": "tmdb:1260649"
+   "runtime": 150,
+   "film": "tmdb:1003596"
   },
   {
    "id": "cc1806-805253",
@@ -107489,6 +104457,35 @@
    "szt": "Sala 6 · 12,0 × 6,6 m"
   },
   {
+   "id": "cc1824-804469",
+   "cinema": "cc1824",
+   "date": "2027-01-04",
+   "time": "14:00",
+   "title": "Prințesele vikinge",
+   "age": "AG",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": true,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804469?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804469?lang=ro",
+   "hall": "14",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8766D2R.jpg",
+   "year": "2026",
+   "runtime": 90,
+   "film": "tmdb:1571521"
+  },
+  {
    "id": "cc1806-805236",
    "cinema": "cc1806",
    "date": "2027-01-04",
@@ -108008,6 +105005,38 @@
    "szt": "Sala 5 · 9,9 × 5,5 m"
   },
   {
+   "id": "cc1824-804392",
+   "cinema": "cc1824",
+   "date": "2027-01-04",
+   "time": "14:30",
+   "title": "Avengers: Doomsday",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804392?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804392?lang=ro",
+   "hall": "12",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
    "id": "cc1807-806252",
    "cinema": "cc1807",
    "date": "2027-01-04",
@@ -108394,38 +105423,6 @@
    "szt": "Sala  11 · 16,2 × 7,0 m"
   },
   {
-   "id": "cc1824-804392",
-   "cinema": "cc1824",
-   "date": "2027-01-04",
-   "time": "15:00",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "VIP"
-   ],
-   "prices": {
-    "adult": "150-157"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804392?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804392?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596"
-  },
-  {
    "id": "cc1807-806282",
    "cinema": "cc1807",
    "date": "2027-01-04",
@@ -108632,6 +105629,38 @@
    "film": "tmdb:1571521",
    "sz": 2,
    "szt": "Sala 1 · 10,5 × 5,8 m"
+  },
+  {
+   "id": "cc1824-807137",
+   "cinema": "cc1824",
+   "date": "2027-01-04",
+   "time": "15:30",
+   "title": "Jumanji: Marea evadare",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807137?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807137?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
+   "year": "2026",
+   "runtime": 126,
+   "film": "tmdb:1260649"
   },
   {
    "id": "elvire-2027-01-04-15:30-bilete-l-attachement",
@@ -108929,6 +105958,37 @@
    "film": "tmdb:1455686",
    "sz": 2,
    "szt": "Sala 7 · 11,6 × 6,4 m"
+  },
+  {
+   "id": "cc1824-804407",
+   "cinema": "cc1824",
+   "date": "2027-01-04",
+   "time": "16:00",
+   "title": "Dune: Partea III",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804407?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804407?lang=ro",
+   "hall": "14",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1170608"
   },
   {
    "id": "cc1806-805434",
@@ -109871,35 +106931,6 @@
    "film": "tmdb:1260649",
    "sz": 2,
    "szt": "Sala 2 · 10,8 × 6,0 m"
-  },
-  {
-   "id": "cc1824-804469",
-   "cinema": "cc1824",
-   "date": "2027-01-04",
-   "time": "17:00",
-   "title": "Prințesele vikinge",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804469?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804469?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8766D2R.jpg",
-   "year": "2026",
-   "runtime": 90,
-   "film": "tmdb:1571521"
   },
   {
    "id": "cc1806-805106",
@@ -110864,37 +107895,6 @@
    "szt": "Sala 4 · 13,8 × 5,7 m"
   },
   {
-   "id": "cc1824-804402",
-   "cinema": "cc1824",
-   "date": "2027-01-04",
-   "time": "18:10",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804402?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804402?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608"
-  },
-  {
    "id": "cc1806-805336",
    "cinema": "cc1806",
    "date": "2027-01-04",
@@ -111000,6 +108000,38 @@
    "film": "tmdb:1003596",
    "sz": 3,
    "szt": "Sala  11 · 16,2 × 7,0 m"
+  },
+  {
+   "id": "cc1824-804417",
+   "cinema": "cc1824",
+   "date": "2027-01-04",
+   "time": "18:20",
+   "title": "Avengers: Doomsday",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804417?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804417?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
   },
   {
    "id": "cc1806-806138",
@@ -111461,11 +108493,11 @@
    "szt": "Sala 8 · 8,1 × 3,3 m"
   },
   {
-   "id": "cc1824-804417",
+   "id": "cc1824-804402",
    "cinema": "cc1824",
    "date": "2027-01-04",
    "time": "19:10",
-   "title": "Avengers: Doomsday",
+   "title": "Dune: Partea III",
    "age": "AP-12",
    "note": null,
    "audio": [
@@ -111483,13 +108515,13 @@
    },
    "box": {},
    "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804417?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804417?lang=ro",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804402?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804402?lang=ro",
    "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
    "year": "2026",
    "runtime": 150,
-   "film": "tmdb:1003596"
+   "film": "tmdb:1170608"
   },
   {
    "id": "cc1824-802712",
@@ -113252,37 +110284,6 @@
    "szt": "Sala 19 · 13,1 × 5,5 m"
   },
   {
-   "id": "cc1824-804407",
-   "cinema": "cc1824",
-   "date": "2027-01-04",
-   "time": "21:20",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804407?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804407?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608"
-  },
-  {
    "id": "cc1806-805804",
    "cinema": "cc1806",
    "date": "2027-01-04",
@@ -113388,6 +110389,38 @@
    "film": "tmdb:1003596",
    "sz": 3,
    "szt": "Sala  11 · 16,2 × 7,0 m"
+  },
+  {
+   "id": "cc1824-804422",
+   "cinema": "cc1824",
+   "date": "2027-01-04",
+   "time": "21:30",
+   "title": "Avengers: Doomsday",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804422?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804422?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
   },
   {
    "id": "cc1807-771564",
@@ -113917,11 +110950,11 @@
    "szt": "Sala 9 · 13,4 × 5,8 m"
   },
   {
-   "id": "cc1824-804422",
+   "id": "cc1824-807138",
    "cinema": "cc1824",
    "date": "2027-01-04",
    "time": "22:20",
-   "title": "Avengers: Doomsday",
+   "title": "Dune: Partea III",
    "age": "AP-12",
    "note": null,
    "audio": [
@@ -113939,13 +110972,13 @@
    },
    "box": {},
    "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804422?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804422?lang=ro",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807138?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807138?lang=ro",
    "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
    "year": "2026",
    "runtime": 150,
-   "film": "tmdb:1003596"
+   "film": "tmdb:1170608"
   },
   {
    "id": "cc1806-805118",
@@ -114907,11 +111940,11 @@
    "szt": "Sala 21 Imax · 24,3 × 12,9 m"
   },
   {
-   "id": "cc1824-804505",
+   "id": "cc1824-807136",
    "cinema": "cc1824",
    "date": "2027-01-04",
    "time": "23:00",
-   "title": "Jumanji: Marea evadare",
+   "title": "Avengers: Doomsday",
    "age": "AP-12",
    "note": null,
    "audio": [
@@ -114930,13 +111963,13 @@
    },
    "box": {},
    "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804505?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804505?lang=ro",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807136?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807136?lang=ro",
    "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
    "year": "2026",
-   "runtime": 126,
-   "film": "tmdb:1260649"
+   "runtime": 150,
+   "film": "tmdb:1003596"
   },
   {
    "id": "cc1806-805254",
@@ -117442,6 +114475,35 @@
    "szt": "Sala 6 · 12,0 × 6,6 m"
   },
   {
+   "id": "cc1824-804511",
+   "cinema": "cc1824",
+   "date": "2027-01-05",
+   "time": "14:00",
+   "title": "Prințesele vikinge",
+   "age": "AG",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": true,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804511?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804511?lang=ro",
+   "hall": "14",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8766D2R.jpg",
+   "year": "2026",
+   "runtime": 90,
+   "film": "tmdb:1571521"
+  },
+  {
    "id": "cc1806-805237",
    "cinema": "cc1806",
    "date": "2027-01-05",
@@ -117961,6 +115023,38 @@
    "szt": "Sala 5 · 9,9 × 5,5 m"
   },
   {
+   "id": "cc1824-804393",
+   "cinema": "cc1824",
+   "date": "2027-01-05",
+   "time": "14:30",
+   "title": "Avengers: Doomsday",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804393?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804393?lang=ro",
+   "hall": "12",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
    "id": "cc1807-806264",
    "cinema": "cc1807",
    "date": "2027-01-05",
@@ -118347,38 +115441,6 @@
    "szt": "Sala  11 · 16,2 × 7,0 m"
   },
   {
-   "id": "cc1824-804393",
-   "cinema": "cc1824",
-   "date": "2027-01-05",
-   "time": "15:00",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "VIP"
-   ],
-   "prices": {
-    "adult": "150-157"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804393?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804393?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596"
-  },
-  {
    "id": "cc1807-806283",
    "cinema": "cc1807",
    "date": "2027-01-05",
@@ -118585,6 +115647,38 @@
    "film": "tmdb:1571521",
    "sz": 2,
    "szt": "Sala 1 · 10,5 × 5,8 m"
+  },
+  {
+   "id": "cc1824-804513",
+   "cinema": "cc1824",
+   "date": "2027-01-05",
+   "time": "15:30",
+   "title": "Jumanji: Marea evadare",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804513?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804513?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
+   "year": "2026",
+   "runtime": 126,
+   "film": "tmdb:1260649"
   },
   {
    "id": "elvire-2027-01-05-15:30-bilete-les-promesses-promisiuni",
@@ -118881,6 +115975,37 @@
    "film": "tmdb:1455686",
    "sz": 2,
    "szt": "Sala 7 · 11,6 × 6,4 m"
+  },
+  {
+   "id": "cc1824-804403",
+   "cinema": "cc1824",
+   "date": "2027-01-05",
+   "time": "16:00",
+   "title": "Dune: Partea III",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804403?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804403?lang=ro",
+   "hall": "14",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1170608"
   },
   {
    "id": "cc1806-805435",
@@ -119823,35 +116948,6 @@
    "film": "tmdb:1260649",
    "sz": 2,
    "szt": "Sala 2 · 10,8 × 6,0 m"
-  },
-  {
-   "id": "cc1824-804511",
-   "cinema": "cc1824",
-   "date": "2027-01-05",
-   "time": "17:00",
-   "title": "Prințesele vikinge",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804511?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804511?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8766D2R.jpg",
-   "year": "2026",
-   "runtime": 90,
-   "film": "tmdb:1571521"
   },
   {
    "id": "cc1806-805107",
@@ -120843,37 +117939,6 @@
    "szt": "Sala 4 · 13,8 × 5,7 m"
   },
   {
-   "id": "cc1824-804403",
-   "cinema": "cc1824",
-   "date": "2027-01-05",
-   "time": "18:10",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804403?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804403?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608"
-  },
-  {
    "id": "cc1806-805337",
    "cinema": "cc1806",
    "date": "2027-01-05",
@@ -120979,6 +118044,38 @@
    "film": "tmdb:1003596",
    "sz": 3,
    "szt": "Sala  11 · 16,2 × 7,0 m"
+  },
+  {
+   "id": "cc1824-804418",
+   "cinema": "cc1824",
+   "date": "2027-01-05",
+   "time": "18:20",
+   "title": "Avengers: Doomsday",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804418?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804418?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
   },
   {
    "id": "cc1806-806140",
@@ -121440,11 +118537,11 @@
    "szt": "Sala 8 · 8,1 × 3,3 m"
   },
   {
-   "id": "cc1824-804418",
+   "id": "cc1824-804408",
    "cinema": "cc1824",
    "date": "2027-01-05",
    "time": "19:10",
-   "title": "Avengers: Doomsday",
+   "title": "Dune: Partea III",
    "age": "AP-12",
    "note": null,
    "audio": [
@@ -121462,13 +118559,13 @@
    },
    "box": {},
    "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804418?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804418?lang=ro",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804408?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804408?lang=ro",
    "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
    "year": "2026",
    "runtime": 150,
-   "film": "tmdb:1003596"
+   "film": "tmdb:1170608"
   },
   {
    "id": "cc1824-802713",
@@ -123259,37 +120356,6 @@
    "szt": "Sala 19 · 13,1 × 5,5 m"
   },
   {
-   "id": "cc1824-804408",
-   "cinema": "cc1824",
-   "date": "2027-01-05",
-   "time": "21:20",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804408?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804408?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608"
-  },
-  {
    "id": "cc1806-805805",
    "cinema": "cc1806",
    "date": "2027-01-05",
@@ -123395,6 +120461,38 @@
    "film": "tmdb:1003596",
    "sz": 3,
    "szt": "Sala  11 · 16,2 × 7,0 m"
+  },
+  {
+   "id": "cc1824-804423",
+   "cinema": "cc1824",
+   "date": "2027-01-05",
+   "time": "21:30",
+   "title": "Avengers: Doomsday",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804423?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804423?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
   },
   {
    "id": "cc1807-771565",
@@ -123924,11 +121022,11 @@
    "szt": "Sala 9 · 13,4 × 5,8 m"
   },
   {
-   "id": "cc1824-804423",
+   "id": "cc1824-807179",
    "cinema": "cc1824",
    "date": "2027-01-05",
    "time": "22:20",
-   "title": "Avengers: Doomsday",
+   "title": "Dune: Partea III",
    "age": "AP-12",
    "note": null,
    "audio": [
@@ -123946,13 +121044,13 @@
    },
    "box": {},
    "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804423?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804423?lang=ro",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807179?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807179?lang=ro",
    "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
    "year": "2026",
    "runtime": 150,
-   "film": "tmdb:1003596"
+   "film": "tmdb:1170608"
   },
   {
    "id": "cc1806-805119",
@@ -124912,38 +122010,6 @@
    "film": "tmdb:1170608",
    "sz": 4,
    "szt": "Sala 21 Imax · 24,3 × 12,9 m"
-  },
-  {
-   "id": "cc1824-804513",
-   "cinema": "cc1824",
-   "date": "2027-01-05",
-   "time": "23:00",
-   "title": "Jumanji: Marea evadare",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "VIP"
-   ],
-   "prices": {
-    "adult": "150-157"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804513?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804513?lang=ro",
-   "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
-   "year": "2026",
-   "runtime": 126,
-   "film": "tmdb:1260649"
   },
   {
    "id": "cc1806-805255",
@@ -126998,6 +124064,35 @@
    "szt": "Sala 13 · 12,0 × 5,3 m"
   },
   {
+   "id": "cc1824-804563",
+   "cinema": "cc1824",
+   "date": "2027-01-06",
+   "time": "13:00",
+   "title": "Prințesele vikinge",
+   "age": "AG",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": true,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804563?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804563?lang=ro",
+   "hall": "14",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8766D2R.jpg",
+   "year": "2026",
+   "runtime": 90,
+   "film": "tmdb:1571521"
+  },
+  {
    "id": "cc1807-806354",
    "cinema": "cc1807",
    "date": "2027-01-06",
@@ -127458,6 +124553,38 @@
    "szt": "Sala 3 · 11,0 × 4,8 m"
   },
   {
+   "id": "cc1824-807872",
+   "cinema": "cc1824",
+   "date": "2027-01-06",
+   "time": "13:30",
+   "title": "Jumanji: Marea evadare",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807872?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807872?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
+   "year": "2026",
+   "runtime": 126,
+   "film": "tmdb:1260649"
+  },
+  {
    "id": "cc1807-771554",
    "cinema": "cc1807",
    "date": "2027-01-06",
@@ -127729,37 +124856,6 @@
    "szt": "Sala 3 · 11,9 × 5,1 m"
   },
   {
-   "id": "cc1824-804414",
-   "cinema": "cc1824",
-   "date": "2027-01-06",
-   "time": "13:50",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804414?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804414?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596"
-  },
-  {
    "id": "cc1806-805975",
    "cinema": "cc1806",
    "date": "2027-01-06",
@@ -127832,6 +124928,38 @@
    "film": "tmdb:1260649",
    "sz": 3,
    "szt": "Sala 6 · 12,0 × 6,6 m"
+  },
+  {
+   "id": "cc1824-807142",
+   "cinema": "cc1824",
+   "date": "2027-01-06",
+   "time": "14:00",
+   "title": "Avengers: Doomsday",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807142?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807142?lang=ro",
+   "hall": "12",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
   },
   {
    "id": "cc1806-805238",
@@ -128181,37 +125309,6 @@
    "year": "2026",
    "runtime": 150,
    "film": "tmdb:1003596"
-  },
-  {
-   "id": "cc1824-804576",
-   "cinema": "cc1824",
-   "date": "2027-01-06",
-   "time": "14:20",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804576?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804576?lang=ro",
-   "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608"
   },
   {
    "id": "cc1824-802048",
@@ -128736,38 +125833,6 @@
    "szt": "Sala 8 · 8,8 × 4,9 m"
   },
   {
-   "id": "cc1824-804394",
-   "cinema": "cc1824",
-   "date": "2027-01-06",
-   "time": "14:50",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "VIP"
-   ],
-   "prices": {
-    "adult": "150-157"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804394?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804394?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596"
-  },
-  {
    "id": "cc1807-806161",
    "cinema": "cc1807",
    "date": "2027-01-06",
@@ -128906,6 +125971,37 @@
    "film": "tmdb:1260649",
    "sz": 2,
    "szt": "Sala 12 · 11,7 × 5,0 m"
+  },
+  {
+   "id": "cc1824-807178",
+   "cinema": "cc1824",
+   "date": "2027-01-06",
+   "time": "15:10",
+   "title": "Dune: Partea III",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807178?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807178?lang=ro",
+   "hall": "14",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1170608"
   },
   {
    "id": "cc1806-805332",
@@ -129549,6 +126645,38 @@
    "film": "tmdb:1408207",
    "sz": 2,
    "szt": "Sala 19 · 13,1 × 5,5 m"
+  },
+  {
+   "id": "cc1824-807871",
+   "cinema": "cc1824",
+   "date": "2027-01-06",
+   "time": "16:10",
+   "title": "Jumanji: Marea evadare",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807871?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807871?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
+   "year": "2026",
+   "runtime": 126,
+   "film": "tmdb:1260649"
   },
   {
    "id": "cc1806-772441",
@@ -130456,33 +127584,36 @@
    "szt": "Sala 2 · 10,8 × 6,0 m"
   },
   {
-   "id": "cc1824-804563",
+   "id": "cc1824-807143",
    "cinema": "cc1824",
    "date": "2027-01-06",
    "time": "17:00",
-   "title": "Prințesele vikinge",
-   "age": "AG",
+   "title": "Avengers: Doomsday",
+   "age": "AP-12",
    "note": null,
    "audio": [
+    "EN"
+   ],
+   "subs": [
     "RO"
    ],
-   "subs": [],
-   "dubbed": true,
+   "dubbed": false,
    "tech": [
+    "3D",
     "VIP"
    ],
    "prices": {
-    "adult": "148-155"
+    "adult": "150-157"
    },
    "box": {},
    "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804563?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804563?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8766D2R.jpg",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807143?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807143?lang=ro",
+   "hall": "12",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
    "year": "2026",
-   "runtime": 90,
-   "film": "tmdb:1571521"
+   "runtime": 150,
+   "film": "tmdb:1003596"
   },
   {
    "id": "cc1806-805108",
@@ -130938,38 +128069,6 @@
    "film": "tmdb:1421903",
    "sz": 1,
    "szt": "Sala 9 · 8,7 × 5,0 m"
-  },
-  {
-   "id": "cc1824-771481",
-   "cinema": "cc1824",
-   "date": "2027-01-06",
-   "time": "17:40",
-   "title": "Jumanji: Marea evadare",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "VIP"
-   ],
-   "prices": {
-    "adult": "150-157"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/771481?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/771481?lang=ro",
-   "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
-   "year": "2026",
-   "runtime": 126,
-   "film": "tmdb:1260649"
   },
   {
    "id": "cc1818-803954",
@@ -131473,37 +128572,6 @@
    "szt": "Sala 4 · 13,8 × 5,7 m"
   },
   {
-   "id": "cc1824-804404",
-   "cinema": "cc1824",
-   "date": "2027-01-06",
-   "time": "18:10",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804404?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804404?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608"
-  },
-  {
    "id": "cc1806-805338",
    "cinema": "cc1806",
    "date": "2027-01-06",
@@ -131609,6 +128677,37 @@
    "film": "tmdb:1003596",
    "sz": 3,
    "szt": "Sala  11 · 16,2 × 7,0 m"
+  },
+  {
+   "id": "cc1824-804419",
+   "cinema": "cc1824",
+   "date": "2027-01-06",
+   "time": "18:20",
+   "title": "Avengers: Doomsday",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804419?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804419?lang=ro",
+   "hall": "14",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
   },
   {
    "id": "cc1806-806142",
@@ -131999,6 +129098,37 @@
    "szt": "Sala 9 · 13,4 × 5,8 m"
   },
   {
+   "id": "cc1824-804404",
+   "cinema": "cc1824",
+   "date": "2027-01-06",
+   "time": "19:00",
+   "title": "Dune: Partea III",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804404?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804404?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1170608"
+  },
+  {
    "id": "cc1806-805295",
    "cinema": "cc1806",
    "date": "2027-01-06",
@@ -132065,37 +129195,6 @@
    "film": "t:tigru de hartie",
    "sz": 1,
    "szt": "Sala 8 · 8,1 × 3,3 m"
-  },
-  {
-   "id": "cc1824-804419",
-   "cinema": "cc1824",
-   "date": "2027-01-06",
-   "time": "19:10",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804419?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804419?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596"
   },
   {
    "id": "cc1824-802714",
@@ -133875,37 +130974,6 @@
    "szt": "Sala 18 · 13,8 × 5,7 m"
   },
   {
-   "id": "cc1824-804409",
-   "cinema": "cc1824",
-   "date": "2027-01-06",
-   "time": "21:20",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804409?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804409?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608"
-  },
-  {
    "id": "cc1806-805806",
    "cinema": "cc1806",
    "date": "2027-01-06",
@@ -134011,6 +131079,37 @@
    "film": "tmdb:1003596",
    "sz": 3,
    "szt": "Sala  11 · 16,2 × 7,0 m"
+  },
+  {
+   "id": "cc1824-804409",
+   "cinema": "cc1824",
+   "date": "2027-01-06",
+   "time": "21:30",
+   "title": "Dune: Partea III",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804409?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804409?lang=ro",
+   "hall": "14",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1170608"
   },
   {
    "id": "cc1807-771566",
@@ -134293,6 +131392,38 @@
    "szt": "Sala 13 · 7,0 × 5,3 m"
   },
   {
+   "id": "cc1824-804414",
+   "cinema": "cc1824",
+   "date": "2027-01-06",
+   "time": "22:00",
+   "title": "Avengers: Doomsday",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804414?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804414?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
    "id": "cc1806-805526",
    "cinema": "cc1806",
    "date": "2027-01-06",
@@ -134572,37 +131703,6 @@
    "film": "tmdb:1003596",
    "sz": 3,
    "szt": "Sala 9 · 13,4 × 5,8 m"
-  },
-  {
-   "id": "cc1824-804424",
-   "cinema": "cc1824",
-   "date": "2027-01-06",
-   "time": "22:20",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804424?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804424?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596"
   },
   {
    "id": "cc1806-805120",
@@ -135530,11 +132630,11 @@
    "szt": "Sala 21 Imax · 24,3 × 12,9 m"
   },
   {
-   "id": "cc1824-804568",
+   "id": "cc1824-804424",
    "cinema": "cc1824",
    "date": "2027-01-06",
    "time": "23:00",
-   "title": "Jumanji: Marea evadare",
+   "title": "Avengers: Doomsday",
    "age": "AP-12",
    "note": null,
    "audio": [
@@ -135553,13 +132653,13 @@
    },
    "box": {},
    "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804568?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804568?lang=ro",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804424?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804424?lang=ro",
    "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
    "year": "2026",
-   "runtime": 126,
-   "film": "tmdb:1260649"
+   "runtime": 150,
+   "film": "tmdb:1003596"
   },
   {
    "id": "cc1806-805256",
@@ -137614,6 +134714,35 @@
    "szt": "Sala 13 · 12,0 × 5,3 m"
   },
   {
+   "id": "cc1824-804564",
+   "cinema": "cc1824",
+   "date": "2027-01-07",
+   "time": "13:00",
+   "title": "Prințesele vikinge",
+   "age": "AG",
+   "note": null,
+   "audio": [
+    "RO"
+   ],
+   "subs": [],
+   "dubbed": true,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804564?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804564?lang=ro",
+   "hall": "14",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8766D2R.jpg",
+   "year": "2026",
+   "runtime": 90,
+   "film": "tmdb:1571521"
+  },
+  {
    "id": "cc1807-806355",
    "cinema": "cc1807",
    "date": "2027-01-07",
@@ -138074,6 +135203,38 @@
    "szt": "Sala 3 · 11,0 × 4,8 m"
   },
   {
+   "id": "cc1824-807154",
+   "cinema": "cc1824",
+   "date": "2027-01-07",
+   "time": "13:30",
+   "title": "Jumanji: Marea evadare",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807154?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807154?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
+   "year": "2026",
+   "runtime": 126,
+   "film": "tmdb:1260649"
+  },
+  {
    "id": "cc1807-771555",
    "cinema": "cc1807",
    "date": "2027-01-07",
@@ -138345,37 +135506,6 @@
    "szt": "Sala 3 · 11,9 × 5,1 m"
   },
   {
-   "id": "cc1824-804415",
-   "cinema": "cc1824",
-   "date": "2027-01-07",
-   "time": "13:50",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804415?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804415?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596"
-  },
-  {
    "id": "cc1806-805976",
    "cinema": "cc1806",
    "date": "2027-01-07",
@@ -138410,6 +135540,38 @@
    "film": "tmdb:1170608",
    "sz": 4,
    "szt": "Sala 21 Imax · 24,3 × 12,9 m"
+  },
+  {
+   "id": "cc1824-807152",
+   "cinema": "cc1824",
+   "date": "2027-01-07",
+   "time": "14:00",
+   "title": "Avengers: Doomsday",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807152?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807152?lang=ro",
+   "hall": "12",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
   },
   {
    "id": "cc1806-805239",
@@ -138799,37 +135961,6 @@
    "film": "tmdb:1003596"
   },
   {
-   "id": "cc1824-804581",
-   "cinema": "cc1824",
-   "date": "2027-01-07",
-   "time": "14:20",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804581?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804581?lang=ro",
-   "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608"
-  },
-  {
    "id": "cc1824-802088",
    "cinema": "cc1824",
    "date": "2027-01-07",
@@ -139174,38 +136305,6 @@
    "szt": "Sala 2 · 10,8 × 6,0 m"
   },
   {
-   "id": "cc1824-804395",
-   "cinema": "cc1824",
-   "date": "2027-01-07",
-   "time": "14:40",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "VIP"
-   ],
-   "prices": {
-    "adult": "150-157"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804395?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804395?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596"
-  },
-  {
    "id": "cc1806-805795",
    "cinema": "cc1806",
    "date": "2027-01-07",
@@ -139488,6 +136587,37 @@
    "film": "tmdb:1260649",
    "sz": 2,
    "szt": "Sala 12 · 11,7 × 5,0 m"
+  },
+  {
+   "id": "cc1824-807157",
+   "cinema": "cc1824",
+   "date": "2027-01-07",
+   "time": "15:10",
+   "title": "Dune: Partea III",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807157?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807157?lang=ro",
+   "hall": "14",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1170608"
   },
   {
    "id": "cc1806-805333",
@@ -140140,6 +137270,38 @@
    "film": "tmdb:1408207",
    "sz": 2,
    "szt": "Sala 19 · 13,1 × 5,5 m"
+  },
+  {
+   "id": "cc1824-807155",
+   "cinema": "cc1824",
+   "date": "2027-01-07",
+   "time": "16:10",
+   "title": "Jumanji: Marea evadare",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807155?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807155?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
+   "year": "2026",
+   "runtime": 126,
+   "film": "tmdb:1260649"
   },
   {
    "id": "cc1806-772442",
@@ -141047,33 +138209,36 @@
    "szt": "Sala 2 · 10,8 × 6,0 m"
   },
   {
-   "id": "cc1824-804564",
+   "id": "cc1824-807153",
    "cinema": "cc1824",
    "date": "2027-01-07",
    "time": "17:00",
-   "title": "Prințesele vikinge",
-   "age": "AG",
+   "title": "Avengers: Doomsday",
+   "age": "AP-12",
    "note": null,
    "audio": [
+    "EN"
+   ],
+   "subs": [
     "RO"
    ],
-   "subs": [],
-   "dubbed": true,
+   "dubbed": false,
    "tech": [
+    "3D",
     "VIP"
    ],
    "prices": {
-    "adult": "148-155"
+    "adult": "150-157"
    },
    "box": {},
    "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804564?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804564?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8766D2R.jpg",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807153?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807153?lang=ro",
+   "hall": "12",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
    "year": "2026",
-   "runtime": 90,
-   "film": "tmdb:1571521"
+   "runtime": 150,
+   "film": "tmdb:1003596"
   },
   {
    "id": "cc1806-805109",
@@ -141562,38 +138727,6 @@
    "szt": "Sala 9 · 8,7 × 5,0 m"
   },
   {
-   "id": "cc1824-771482",
-   "cinema": "cc1824",
-   "date": "2027-01-07",
-   "time": "17:40",
-   "title": "Jumanji: Marea evadare",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "VIP"
-   ],
-   "prices": {
-    "adult": "150-157"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/771482?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/771482?lang=ro",
-   "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
-   "year": "2026",
-   "runtime": 126,
-   "film": "tmdb:1260649"
-  },
-  {
    "id": "cc1818-803955",
    "cinema": "cc1818",
    "date": "2027-01-07",
@@ -142042,37 +139175,6 @@
    "szt": "Sala 4 · 13,8 × 5,7 m"
   },
   {
-   "id": "cc1824-804405",
-   "cinema": "cc1824",
-   "date": "2027-01-07",
-   "time": "18:10",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804405?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804405?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608"
-  },
-  {
    "id": "cc1806-805339",
    "cinema": "cc1806",
    "date": "2027-01-07",
@@ -142178,6 +139280,37 @@
    "film": "tmdb:1003596",
    "sz": 3,
    "szt": "Sala  11 · 16,2 × 7,0 m"
+  },
+  {
+   "id": "cc1824-804420",
+   "cinema": "cc1824",
+   "date": "2027-01-07",
+   "time": "18:20",
+   "title": "Avengers: Doomsday",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804420?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804420?lang=ro",
+   "hall": "14",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
   },
   {
    "id": "cc1806-806143",
@@ -142593,6 +139726,37 @@
    "szt": "Sala 9 · 13,4 × 5,8 m"
   },
   {
+   "id": "cc1824-804405",
+   "cinema": "cc1824",
+   "date": "2027-01-07",
+   "time": "19:00",
+   "title": "Dune: Partea III",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804405?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804405?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1170608"
+  },
+  {
    "id": "cc1806-805296",
    "cinema": "cc1806",
    "date": "2027-01-07",
@@ -142659,37 +139823,6 @@
    "film": "t:tigru de hartie",
    "sz": 1,
    "szt": "Sala 8 · 8,1 × 3,3 m"
-  },
-  {
-   "id": "cc1824-804420",
-   "cinema": "cc1824",
-   "date": "2027-01-07",
-   "time": "19:10",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804420?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804420?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596"
   },
   {
    "id": "cc1824-802715",
@@ -143774,6 +140907,38 @@
    "szt": "Sala 8 · 8,8 × 4,9 m"
   },
   {
+   "id": "cc1824-771487",
+   "cinema": "cc1824",
+   "date": "2027-01-07",
+   "time": "20:10",
+   "title": "Jumanji: Marea evadare",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/771487?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/771487?lang=ro",
+   "hall": "12",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
+   "year": "2026",
+   "runtime": 126,
+   "film": "tmdb:1260649"
+  },
+  {
    "id": "cc1807-806174",
    "cinema": "cc1807",
    "date": "2027-01-07",
@@ -143841,38 +141006,6 @@
    "film": "tmdb:1260649",
    "sz": 1,
    "szt": "Sala 1 · 7,0 × 2,9 m"
-  },
-  {
-   "id": "cc1824-771487",
-   "cinema": "cc1824",
-   "date": "2027-01-07",
-   "time": "20:20",
-   "title": "Jumanji: Marea evadare",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "VIP"
-   ],
-   "prices": {
-    "adult": "150-157"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/771487?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/771487?lang=ro",
-   "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
-   "year": "2026",
-   "runtime": 126,
-   "film": "tmdb:1260649"
   },
   {
    "id": "cc1806-805251",
@@ -144443,37 +141576,6 @@
    "szt": "Sala 18 · 13,8 × 5,7 m"
   },
   {
-   "id": "cc1824-804410",
-   "cinema": "cc1824",
-   "date": "2027-01-07",
-   "time": "21:20",
-   "title": "Dune: Partea III",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804410?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804410?lang=ro",
-   "hall": "13",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1170608"
-  },
-  {
    "id": "cc1806-805807",
    "cinema": "cc1806",
    "date": "2027-01-07",
@@ -144579,6 +141681,37 @@
    "film": "tmdb:1003596",
    "sz": 3,
    "szt": "Sala  11 · 16,2 × 7,0 m"
+  },
+  {
+   "id": "cc1824-804410",
+   "cinema": "cc1824",
+   "date": "2027-01-07",
+   "time": "21:30",
+   "title": "Dune: Partea III",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "VIP"
+   ],
+   "prices": {
+    "adult": "148-155"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804410?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804410?lang=ro",
+   "hall": "14",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8105S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1170608"
   },
   {
    "id": "cc1807-771567",
@@ -144895,6 +142028,38 @@
    "szt": "Sala 1 · 10,5 × 5,8 m"
   },
   {
+   "id": "cc1824-807164",
+   "cinema": "cc1824",
+   "date": "2027-01-07",
+   "time": "22:00",
+   "title": "Avengers: Doomsday",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807164?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/807164?lang=ro",
+   "hall": "13",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
    "id": "cc1806-805527",
    "cinema": "cc1806",
    "date": "2027-01-07",
@@ -145140,37 +142305,6 @@
    "film": "tmdb:1003596",
    "sz": 3,
    "szt": "Sala 9 · 13,4 × 5,8 m"
-  },
-  {
-   "id": "cc1824-804425",
-   "cinema": "cc1824",
-   "date": "2027-01-07",
-   "time": "22:20",
-   "title": "Avengers: Doomsday",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": "148-155"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804425?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804425?lang=ro",
-   "hall": "14",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
-   "year": "2026",
-   "runtime": 150,
-   "film": "tmdb:1003596"
   },
   {
    "id": "cc1806-805121",
@@ -146027,6 +143161,38 @@
    "szt": "Sala 8 · 10,6 × 5,9 m"
   },
   {
+   "id": "cc1824-804425",
+   "cinema": "cc1824",
+   "date": "2027-01-07",
+   "time": "22:50",
+   "title": "Avengers: Doomsday",
+   "age": "AP-12",
+   "note": null,
+   "audio": [
+    "EN"
+   ],
+   "subs": [
+    "RO"
+   ],
+   "dubbed": false,
+   "tech": [
+    "3D",
+    "VIP"
+   ],
+   "prices": {
+    "adult": "150-157"
+   },
+   "box": {},
+   "status": "ok",
+   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804425?lang=ro",
+   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804425?lang=ro",
+   "hall": "12",
+   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7879S2R.jpg",
+   "year": "2026",
+   "runtime": 150,
+   "film": "tmdb:1003596"
+  },
+  {
    "id": "cc1806-805273",
    "cinema": "cc1806",
    "date": "2027-01-07",
@@ -146096,38 +143262,6 @@
    "film": "tmdb:1170608",
    "sz": 4,
    "szt": "Sala 21 Imax · 24,3 × 12,9 m"
-  },
-  {
-   "id": "cc1824-804572",
-   "cinema": "cc1824",
-   "date": "2027-01-07",
-   "time": "23:00",
-   "title": "Jumanji: Marea evadare",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "EN"
-   ],
-   "subs": [
-    "RO"
-   ],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "VIP"
-   ],
-   "prices": {
-    "adult": "150-157"
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804572?lang=ro",
-   "book": "https://www.cinemacity.ro/ro/booking-router/launch/1824/804572?lang=ro",
-   "hall": "12",
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/8394S2R.jpg",
-   "year": "2026",
-   "runtime": 126,
-   "film": "tmdb:1260649"
   },
   {
    "id": "cc1806-805257",
@@ -155099,7 +152233,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.9,
-   "imdb_votes": 67104
+   "imdb_votes": 67113
   },
   "t:a christmas carol o poveste de craciun": {
    "tmdb_id": null,
@@ -155131,7 +152265,7 @@
    "source": "tmdb",
    "kids": true,
    "imdb_rating": 6.0,
-   "imdb_votes": 929
+   "imdb_votes": 937
   },
   "tmdb:81401": {
    "tmdb_id": 81401,
@@ -155182,7 +152316,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.2,
-   "imdb_votes": 795
+   "imdb_votes": 801
   },
   "tmdb:81527": {
    "tmdb_id": 81527,
@@ -155221,7 +152355,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 6.7,
-   "imdb_votes": 201220
+   "imdb_votes": 209228
   },
   "tmdb:1300926": {
    "tmdb_id": 1300926,
@@ -155239,8 +152373,8 @@
    "runtime": 96,
    "source": "tmdb",
    "kids": true,
-   "imdb_rating": 5.4,
-   "imdb_votes": 114
+   "imdb_rating": 5.7,
+   "imdb_votes": 194
   },
   "tmdb:1559640": {
    "tmdb_id": 1559640,
@@ -155291,7 +152425,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.2,
-   "imdb_votes": 6230
+   "imdb_votes": 6285
   },
   "tmdb:1422041": {
    "tmdb_id": 1422041,
@@ -155311,7 +152445,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 8.0,
-   "imdb_votes": 25421
+   "imdb_votes": 25577
   },
   "tmdb:21866": {
    "tmdb_id": 21866,
@@ -155330,7 +152464,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 6.2,
-   "imdb_votes": 14063
+   "imdb_votes": 14073
   },
   "tmdb:1820088": {
    "tmdb_id": 1820088,
@@ -155366,7 +152500,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.3,
-   "imdb_votes": 15847
+   "imdb_votes": 15849
   },
   "tmdb:1514026": {
    "tmdb_id": 1514026,
@@ -155385,7 +152519,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 6.5,
-   "imdb_votes": 31196
+   "imdb_votes": 31263
   },
   "tmdb:107353": {
    "tmdb_id": 107353,
@@ -155423,7 +152557,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 8.1,
-   "imdb_votes": 8493
+   "imdb_votes": 8899
   },
   "tmdb:1455686": {
    "tmdb_id": 1455686,
@@ -155443,7 +152577,7 @@
    "source": "tmdb",
    "kids": true,
    "imdb_rating": 5.5,
-   "imdb_votes": 1377
+   "imdb_votes": 1378
   },
   "tmdb:1117898": {
    "tmdb_id": 1117898,
@@ -155463,7 +152597,7 @@
    "source": "tmdb",
    "kids": true,
    "imdb_rating": 6.4,
-   "imdb_votes": 3601
+   "imdb_votes": 3664
   },
   "tmdb:1204680": {
    "tmdb_id": 1204680,
@@ -155482,7 +152616,7 @@
    "source": "tmdb",
    "kids": true,
    "imdb_rating": 7.2,
-   "imdb_votes": 59220
+   "imdb_votes": 59502
   },
   "tmdb:1078446": {
    "tmdb_id": 1078446,
@@ -155501,7 +152635,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 6.4,
-   "imdb_votes": 5751
+   "imdb_votes": 5829
   },
   "tmdb:1437511": {
    "tmdb_id": 1437511,
@@ -155520,7 +152654,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 6.2,
-   "imdb_votes": 13920
+   "imdb_votes": 14061
   },
   "tmdb:1091371": {
    "tmdb_id": 1091371,
@@ -155559,7 +152693,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 5.3,
-   "imdb_votes": 824
+   "imdb_votes": 829
   },
   "tmdb:1170608": {
    "tmdb_id": 1170608,
@@ -155578,7 +152712,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.8,
-   "imdb_votes": 83008
+   "imdb_votes": 88665
   },
   "tmdb:103740": {
    "tmdb_id": 103740,
@@ -155597,7 +152731,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.5,
-   "imdb_votes": 14139
+   "imdb_votes": 14140
   },
   "tmdb:1074074": {
    "tmdb_id": 1074074,
@@ -155616,7 +152750,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.2,
-   "imdb_votes": 5688
+   "imdb_votes": 5712
   },
   "tmdb:1567605": {
    "tmdb_id": 1567605,
@@ -155635,7 +152769,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.2,
-   "imdb_votes": 26420
+   "imdb_votes": 26724
   },
   "tmdb:1159206": {
    "tmdb_id": 1159206,
@@ -155654,7 +152788,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 6.5,
-   "imdb_votes": 16837
+   "imdb_votes": 16841
   },
   "tmdb:1437696": {
    "tmdb_id": 1437696,
@@ -155673,7 +152807,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.3,
-   "imdb_votes": 7909
+   "imdb_votes": 7948
   },
   "tmdb:1401459": {
    "tmdb_id": 1401459,
@@ -155692,7 +152826,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.4,
-   "imdb_votes": 16211
+   "imdb_votes": 16330
   },
   "t:fantoma de la opera": {
    "tmdb_id": null,
@@ -155724,7 +152858,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 8.1,
-   "imdb_votes": 14813
+   "imdb_votes": 14814
   },
   "tmdb:1473148": {
    "tmdb_id": 1473148,
@@ -155743,7 +152877,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 6.5,
-   "imdb_votes": 3122
+   "imdb_votes": 3139
   },
   "tmdb:1157869": {
    "tmdb_id": 1157869,
@@ -155762,7 +152896,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 6.0,
-   "imdb_votes": 2080
+   "imdb_votes": 2084
   },
   "tmdb:1538497": {
    "tmdb_id": 1538497,
@@ -155782,7 +152916,7 @@
    "source": "tmdb",
    "kids": true,
    "imdb_rating": 6.6,
-   "imdb_votes": 6769
+   "imdb_votes": 6818
   },
   "tmdb:1773720": {
    "tmdb_id": 1773720,
@@ -155820,7 +152954,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.7,
-   "imdb_votes": 146100
+   "imdb_votes": 146111
   },
   "tmdb:1532610": {
    "tmdb_id": 1532610,
@@ -155839,7 +152973,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 6.9,
-   "imdb_votes": 1517
+   "imdb_votes": 1524
   },
   "tmdb:984": {
    "tmdb_id": 984,
@@ -155858,7 +152992,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.7,
-   "imdb_votes": 184159
+   "imdb_votes": 184240
   },
   "tmdb:1300968": {
    "tmdb_id": 1300968,
@@ -155877,7 +153011,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.4,
-   "imdb_votes": 74043
+   "imdb_votes": 74432
   },
   "tmdb:1260649": {
    "tmdb_id": 1260649,
@@ -155913,7 +153047,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.0,
-   "imdb_votes": 636
+   "imdb_votes": 641
   },
   "tmdb:1708035": {
    "tmdb_id": 1708035,
@@ -155932,7 +153066,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.1,
-   "imdb_votes": 251
+   "imdb_votes": 261
   },
   "tmdb:20122": {
    "tmdb_id": 20122,
@@ -155951,7 +153085,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.6,
-   "imdb_votes": 7962
+   "imdb_votes": 7963
   },
   "t:karhozat damnare": {
    "tmdb_id": null,
@@ -155983,7 +153117,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.2,
-   "imdb_votes": 2544
+   "imdb_votes": 2545
   },
   "tmdb:1449868": {
    "tmdb_id": 1449868,
@@ -156021,7 +153155,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.4,
-   "imdb_votes": 2195
+   "imdb_votes": 2222
   },
   "tmdb:989246": {
    "tmdb_id": 989246,
@@ -156040,7 +153174,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.0,
-   "imdb_votes": 124
+   "imdb_votes": 125
   },
   "tmdb:786918": {
    "tmdb_id": 786918,
@@ -156096,7 +153230,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.6,
-   "imdb_votes": 5191
+   "imdb_votes": 5227
   },
   "tmdb:123712": {
    "tmdb_id": 123712,
@@ -156171,8 +153305,8 @@
    "runtime": 154,
    "source": "tmdb",
    "kids": false,
-   "imdb_rating": 7.4,
-   "imdb_votes": 275
+   "imdb_rating": 7.5,
+   "imdb_votes": 277
   },
   "tmdb:1773633": {
    "tmdb_id": 1773633,
@@ -156229,7 +153363,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 6.8,
-   "imdb_votes": 10698
+   "imdb_votes": 10955
   },
   "tmdb:999140": {
    "tmdb_id": 999140,
@@ -156287,7 +153421,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 8.6,
-   "imdb_votes": 99334
+   "imdb_votes": 99907
   },
   "tmdb:123791": {
    "tmdb_id": 123791,
@@ -156344,7 +153478,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 6.8,
-   "imdb_votes": 61660
+   "imdb_votes": 61851
   },
   "tmdb:1571521": {
    "tmdb_id": 1571521,
@@ -156362,8 +153496,8 @@
    "runtime": 90,
    "source": "tmdb",
    "kids": true,
-   "imdb_rating": 6.4,
-   "imdb_votes": 17
+   "imdb_rating": 6.2,
+   "imdb_votes": 18
   },
   "t:proiectie spectacol teatru pentru copii pinocchio": {
    "tmdb_id": null,
@@ -156573,19 +153707,6 @@
    "source": "eventbook",
    "nonfilm": false
   },
-  "t:proiectie teatru pentru copii poveste de craciun": {
-   "tmdb_id": null,
-   "title": "Proiectie teatru pentru copii Poveste de Craciun",
-   "original_title": null,
-   "year": null,
-   "orig_lang": null,
-   "poster": "https://www.cinemacity.ro/xmedia-cw/repo/feats/posters/7734O2R.jpg",
-   "directors": [],
-   "imdb_id": null,
-   "runtime": 60,
-   "source": "eventbook",
-   "nonfilm": true
-  },
   "t:proiectie surpriza": {
    "tmdb_id": null,
    "title": "Proiecție surpriză",
@@ -156616,7 +153737,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.5,
-   "imdb_votes": 1759
+   "imdb_votes": 1765
   },
   "tmdb:919570": {
    "tmdb_id": 919570,
@@ -156654,7 +153775,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.7,
-   "imdb_votes": 95503
+   "imdb_votes": 95536
   },
   "tmdb:1476614": {
    "tmdb_id": 1476614,
@@ -156673,7 +153794,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.8,
-   "imdb_votes": 3712
+   "imdb_votes": 3761
   },
   "t:sfarsitul lumii": {
    "tmdb_id": null,
@@ -156705,7 +153826,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 6.3,
-   "imdb_votes": 11635
+   "imdb_votes": 11728
   },
   "tmdb:1562642": {
    "tmdb_id": 1562642,
@@ -156724,7 +153845,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 6.5,
-   "imdb_votes": 2850
+   "imdb_votes": 2857
   },
   "t:the angry birds filmul 3": {
    "tmdb_id": null,
@@ -156843,7 +153964,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 7.9,
-   "imdb_votes": 18641
+   "imdb_votes": 18642
   },
   "tmdb:891621": {
    "tmdb_id": 891621,
@@ -156862,7 +153983,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 8.1,
-   "imdb_votes": 37913
+   "imdb_votes": 38050
   },
   "tmdb:791523": {
    "tmdb_id": 791523,
@@ -156881,7 +154002,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 8.4,
-   "imdb_votes": 48560
+   "imdb_votes": 48874
   },
   "tmdb:1408207": {
    "tmdb_id": 1408207,
@@ -156900,7 +154021,7 @@
    "source": "tmdb",
    "kids": false,
    "imdb_rating": 5.9,
-   "imdb_votes": 2588
+   "imdb_votes": 2638
   },
   "tmdb:55184": {
    "tmdb_id": 55184,
