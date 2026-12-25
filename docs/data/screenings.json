@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T19:31:15+00:00",
+ "generated": "2026-12-25T01:19:46+00:00",
  "cinemas": {
   "elvire": {
    "name": "Elvire Popesco",
@@ -87,7 +87,7 @@
    "ok": true,
    "stale": false,
    "count": 73,
-   "updated": "2026-12-24T19:31:15+00:00",
+   "updated": "2026-12-25T01:19:46+00:00",
    "error": null
   },
   "union": {
@@ -95,7 +95,7 @@
    "ok": true,
    "stale": false,
    "count": 10,
-   "updated": "2026-12-24T19:31:15+00:00",
+   "updated": "2026-12-25T01:19:46+00:00",
    "error": null
   },
   "apollo111": {
@@ -103,7 +103,7 @@
    "ok": true,
    "stale": false,
    "count": 13,
-   "updated": "2026-12-24T19:31:15+00:00",
+   "updated": "2026-12-25T01:19:46+00:00",
    "error": null
   },
   "eforie": {
@@ -111,7 +111,7 @@
    "ok": true,
    "stale": false,
    "count": 14,
-   "updated": "2026-12-24T19:31:15+00:00",
+   "updated": "2026-12-25T01:19:46+00:00",
    "error": null
   },
   "muzeu": {
@@ -119,23 +119,23 @@
    "ok": true,
    "stale": false,
    "count": 47,
-   "updated": "2026-12-24T19:31:15+00:00",
+   "updated": "2026-12-25T01:19:46+00:00",
    "error": null
   },
   "europa": {
    "name": "Cinema Europa",
-   "ok": true,
+   "ok": false,
    "stale": false,
    "count": 0,
-   "updated": "2026-12-24T19:31:15+00:00",
-   "error": "no upcoming screenings found"
+   "updated": "2026-12-25T01:19:46+00:00",
+   "error": "RuntimeError(\"program.php (<HTTPError 403: 'Forbidden'>) and homepage JSON-LD both failed\")"
   },
   "cc1806": {
    "name": "Cinema City AFI Cotroceni",
    "ok": true,
    "stale": false,
    "count": 1328,
-   "updated": "2026-12-24T19:31:15+00:00",
+   "updated": "2026-12-25T01:19:46+00:00",
    "error": null
   },
   "cc1818": {
@@ -143,7 +143,7 @@
    "ok": true,
    "stale": false,
    "count": 904,
-   "updated": "2026-12-24T19:31:15+00:00",
+   "updated": "2026-12-25T01:19:46+00:00",
    "error": null
   },
   "cc1824": {
@@ -151,7 +151,7 @@
    "ok": true,
    "stale": false,
    "count": 765,
-   "updated": "2026-12-24T19:31:15+00:00",
+   "updated": "2026-12-25T01:19:46+00:00",
    "error": null
   },
   "cc1807": {
@@ -159,863 +159,19 @@
    "ok": true,
    "stale": false,
    "count": 940,
-   "updated": "2026-12-24T19:31:15+00:00",
+   "updated": "2026-12-25T01:19:46+00:00",
    "error": null
   },
   "cinemax": {
    "name": "Cine-max Veranda",
    "ok": true,
    "stale": false,
-   "count": 285,
-   "updated": "2026-12-24T19:31:15+00:00",
+   "count": 260,
+   "updated": "2026-12-25T01:19:46+00:00",
    "error": null
   }
  },
  "screenings": [
-  {
-   "id": "cinemax-2026-12-24-1110-santa-com",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "11:10",
-   "title": "Crăciun fără semnal: Misiunea lui Yoyo",
-   "age": null,
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/santa-com",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/e/9/csm_mission-santa-yoyo-to-the-rescue-324543l-1600x1200-n-bcc9d9e7_7137432237.jpg",
-   "year": null,
-   "runtime": 90,
-   "directors": [
-    "Damjan Mitrevski",
-    "Ricard Cussó"
-   ],
-   "film": "tmdb:1455686"
-  },
-  {
-   "id": "cinemax-2026-12-24-1120-micul-mamut-aventuri-in-africa",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "11:20",
-   "title": "Micul mamut: Aventuri în Africa",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/micul-mamut-aventuri-in-africa",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/9/0/csm_Little_Mammoth_92d0ea8b56.jpg",
-   "year": null,
-   "runtime": 90,
-   "directors": [
-    "Aleksandr Voytinskiy"
-   ],
-   "film": "tmdb:1662293"
-  },
-  {
-   "id": "cinemax-2026-12-24-1140-hexe-regatul-magiei",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "11:40",
-   "title": "Hexe: Regatul magiei",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/hexe-regatul-magiei",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/3/4/csm_hexed-382849l_07398dfa74.jpg",
-   "year": null,
-   "runtime": 109,
-   "directors": [
-    "Jason Hand",
-    "Fawn Veerasunthorn"
-   ],
-   "film": "tmdb:1538497"
-  },
-  {
-   "id": "cinemax-2026-12-24-1150-cotoi-cu-palarioi",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "11:50",
-   "title": "Cotoi cu pălărioi",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "3D"
-   ],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/cotoi-cu-palarioi",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/3/2/csm_RO_CATHAT_VERT_MAIN_2764x4096_INTL_8edc5768ed.jpg",
-   "year": null,
-   "runtime": 107,
-   "directors": [
-    "Alessandro Carloni",
-    "Erica Rivinoja"
-   ],
-   "film": "tmdb:1117898"
-  },
-  {
-   "id": "cinemax-2026-12-24-1200-ebenezer-o-poveste-de-craciun",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "12:00",
-   "title": "Ebenezer: O poveste de Craciun",
-   "age": "AP-12",
-   "note": null,
-   "audio": [],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/ebenezer-o-poveste-de-craciun",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/0/d/csm_ebenezer-a-christmas-carol-685815l-1600x1200-n-3533ae2b_576c5fc07c.jpg",
-   "year": null,
-   "runtime": 117,
-   "directors": [],
-   "film": "tmdb:1567605"
-  },
-  {
-   "id": "cinemax-2026-12-24-1240-nu-e-locul-tau-aici",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "12:40",
-   "title": "Nu e locul tău aici",
-   "age": "AP-12",
-   "note": null,
-   "audio": [],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/nu-e-locul-tau-aici",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/f/3/csm_nu-e-locul-tau-aici-151161l-1600x1200-n-afe24d75_0b08e98dfc.jpg",
-   "year": null,
-   "runtime": 154,
-   "directors": [
-    "Florin Șerban"
-   ],
-   "film": "tmdb:1728593"
-  },
-  {
-   "id": "cinemax-2026-12-24-1300-avengers-doomsday-infinity-vision",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "13:00",
-   "title": "AVENGERS: DOOMSDAY INFINITY VISION",
-   "age": null,
-   "note": null,
-   "audio": [],
-   "subs": [],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "Dolby Atmos",
-    "UltraX"
-   ],
-   "prices": {
-    "adult": 35,
-    "student": 26
-   },
-   "box": {
-    "pensioner": 26,
-    "child": 26
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/avengers-doomsday-infinity-vision",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/c/2/csm__7454-AVENGERS-DOOMSDAY-POSTER-COMUNICATE-DE-PRESA_a6dda4e75a.jpg",
-   "year": null,
-   "runtime": 150,
-   "directors": [
-    "Anthony Russo",
-    "Joe Russo"
-   ],
-   "film": "tmdb:1003596",
-   "sz": 3,
-   "szt": "Sala 1 · 15,6 × 7,7 m"
-  },
-  {
-   "id": "cinemax-2026-12-24-1310-micul-mamut-aventuri-in-africa",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "13:10",
-   "title": "Micul mamut: Aventuri în Africa",
-   "age": "AG",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/micul-mamut-aventuri-in-africa",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/9/0/csm_Little_Mammoth_92d0ea8b56.jpg",
-   "year": null,
-   "runtime": 90,
-   "directors": [
-    "Aleksandr Voytinskiy"
-   ],
-   "film": "tmdb:1662293"
-  },
-  {
-   "id": "cinemax-2026-12-24-1320-avengers-doomsday",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "13:20",
-   "title": "Avengers: Doomsday",
-   "age": null,
-   "note": null,
-   "audio": [],
-   "subs": [],
-   "dubbed": false,
-   "tech": [
-    "3D"
-   ],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/avengers-doomsday",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/9/b/csm_doomsday_d835388f43.jpg",
-   "year": null,
-   "runtime": 150,
-   "directors": [
-    "Anthony Russo",
-    "Joe Russo"
-   ],
-   "film": "tmdb:1003596"
-  },
-  {
-   "id": "cinemax-2026-12-24-1320-santa-com",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "13:20",
-   "title": "Crăciun fără semnal: Misiunea lui Yoyo",
-   "age": null,
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/santa-com",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/e/9/csm_mission-santa-yoyo-to-the-rescue-324543l-1600x1200-n-bcc9d9e7_7137432237.jpg",
-   "year": null,
-   "runtime": 90,
-   "directors": [
-    "Damjan Mitrevski",
-    "Ricard Cussó"
-   ],
-   "film": "tmdb:1455686"
-  },
-  {
-   "id": "cinemax-2026-12-24-1320-dune-part-three",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "13:20",
-   "title": "Dune: Partea III",
-   "age": null,
-   "note": null,
-   "audio": [],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/dune-part-three",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/b/8/csm_dune-part-three-374322l-1600x1200-n-ba3c636a_90d6d09826.jpg",
-   "year": null,
-   "runtime": 150,
-   "directors": [
-    "Denis Villeneuve"
-   ],
-   "film": "tmdb:1170608"
-  },
-  {
-   "id": "cinemax-2026-12-24-1340-violent-night-2",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "13:40",
-   "title": "Crăciun de coșmar 2",
-   "age": null,
-   "note": null,
-   "audio": [],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/violent-night-2",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/a/3/csm_violent-night-2-836021l-1600x1200-n-a54ac59e_5db571f2b9.jpg",
-   "year": null,
-   "runtime": 110,
-   "directors": [
-    "Tommy Wirkola"
-   ],
-   "film": "tmdb:1078446"
-  },
-  {
-   "id": "cinemax-2026-12-24-1400-daniel-si-cuptorul-de-foc",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "14:00",
-   "title": "Daniel și cuptorul de foc",
-   "age": "AP-12",
-   "note": null,
-   "audio": [],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/daniel-si-cuptorul-de-foc",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/d/2/csm_daniel-580108l-1600x1200-n-efb72453_b602eee56f.jpg",
-   "year": null,
-   "runtime": 108,
-   "directors": [
-    "Daniel Kooman",
-    "Matthew Kooman"
-   ],
-   "film": "tmdb:1706702"
-  },
-  {
-   "id": "cinemax-2026-12-24-1400-dune-part-three",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "14:00",
-   "title": "Dune: Partea III",
-   "age": null,
-   "note": null,
-   "audio": [],
-   "subs": [],
-   "dubbed": false,
-   "tech": [
-    "VIP"
-   ],
-   "prices": {
-    "adult": 99
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/dune-part-three",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/b/8/csm_dune-part-three-374322l-1600x1200-n-ba3c636a_90d6d09826.jpg",
-   "year": null,
-   "runtime": 150,
-   "directors": [
-    "Denis Villeneuve"
-   ],
-   "film": "tmdb:1170608",
-   "sz": 1,
-   "szt": "Sala Vip 2 · 6,7 × 3,6 m"
-  },
-  {
-   "id": "cinemax-2026-12-24-1410-cotoi-cu-palarioi",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "14:10",
-   "title": "Cotoi cu pălărioi",
-   "age": "AP-12",
-   "note": null,
-   "audio": [
-    "RO"
-   ],
-   "subs": [],
-   "dubbed": true,
-   "tech": [
-    "3D"
-   ],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/cotoi-cu-palarioi",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/3/2/csm_RO_CATHAT_VERT_MAIN_2764x4096_INTL_8edc5768ed.jpg",
-   "year": null,
-   "runtime": 107,
-   "directors": [
-    "Alessandro Carloni",
-    "Erica Rivinoja"
-   ],
-   "film": "tmdb:1117898"
-  },
-  {
-   "id": "cinemax-2026-12-24-1420-dune-part-three",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "14:20",
-   "title": "Dune: Partea III",
-   "age": null,
-   "note": null,
-   "audio": [],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/dune-part-three",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/b/8/csm_dune-part-three-374322l-1600x1200-n-ba3c636a_90d6d09826.jpg",
-   "year": null,
-   "runtime": 150,
-   "directors": [
-    "Denis Villeneuve"
-   ],
-   "film": "tmdb:1170608"
-  },
-  {
-   "id": "cinemax-2026-12-24-1500-avengers-doomsday",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "15:00",
-   "title": "Avengers: Doomsday",
-   "age": null,
-   "note": null,
-   "audio": [],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/avengers-doomsday",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/9/b/csm_doomsday_d835388f43.jpg",
-   "year": null,
-   "runtime": 150,
-   "directors": [
-    "Anthony Russo",
-    "Joe Russo"
-   ],
-   "film": "tmdb:1003596"
-  },
-  {
-   "id": "cinemax-2026-12-24-1520-dune-part-three",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "15:20",
-   "title": "Dune: Partea III",
-   "age": null,
-   "note": null,
-   "audio": [],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/dune-part-three",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/b/8/csm_dune-part-three-374322l-1600x1200-n-ba3c636a_90d6d09826.jpg",
-   "year": null,
-   "runtime": 150,
-   "directors": [
-    "Denis Villeneuve"
-   ],
-   "film": "tmdb:1170608"
-  },
-  {
-   "id": "cinemax-2026-12-24-1540-wild-horse-nine",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "15:40",
-   "title": "Wild Horse Nine",
-   "age": "N-15",
-   "note": null,
-   "audio": [],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/wild-horse-nine",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/6/9/csm_wild-horse-nine-416676l-1600x1200-n-720ac601_cbc87418c9.jpg",
-   "year": null,
-   "runtime": 118,
-   "directors": [
-    "Martin McDonagh"
-   ],
-   "film": "tmdb:891621"
-  },
-  {
-   "id": "cinemax-2026-12-24-1600-dune-part-three",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "16:00",
-   "title": "Dune: Partea III",
-   "age": null,
-   "note": null,
-   "audio": [],
-   "subs": [],
-   "dubbed": false,
-   "tech": [
-    "Dolby Atmos",
-    "UltraX"
-   ],
-   "prices": {
-    "adult": 35,
-    "student": 26
-   },
-   "box": {
-    "pensioner": 26,
-    "child": 26
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/dune-part-three",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/b/8/csm_dune-part-three-374322l-1600x1200-n-ba3c636a_90d6d09826.jpg",
-   "year": null,
-   "runtime": 150,
-   "directors": [
-    "Denis Villeneuve"
-   ],
-   "film": "tmdb:1170608",
-   "sz": 3,
-   "szt": "Sala 1 · 15,6 × 7,7 m"
-  },
-  {
-   "id": "cinemax-2026-12-24-1610-avengers-doomsday",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "16:10",
-   "title": "Avengers: Doomsday",
-   "age": null,
-   "note": null,
-   "audio": [],
-   "subs": [],
-   "dubbed": false,
-   "tech": [
-    "3D",
-    "VIP"
-   ],
-   "prices": {
-    "adult": 99
-   },
-   "box": {},
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/avengers-doomsday",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/9/b/csm_doomsday_d835388f43.jpg",
-   "year": null,
-   "runtime": 150,
-   "directors": [
-    "Anthony Russo",
-    "Joe Russo"
-   ],
-   "film": "tmdb:1003596",
-   "sz": 1,
-   "szt": "Sala Vip 2 · 6,7 × 3,6 m"
-  },
-  {
-   "id": "cinemax-2026-12-24-1620-avengers-doomsday",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "16:20",
-   "title": "Avengers: Doomsday",
-   "age": null,
-   "note": null,
-   "audio": [],
-   "subs": [],
-   "dubbed": false,
-   "tech": [
-    "3D"
-   ],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/avengers-doomsday",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/9/b/csm_doomsday_d835388f43.jpg",
-   "year": null,
-   "runtime": 150,
-   "directors": [
-    "Anthony Russo",
-    "Joe Russo"
-   ],
-   "film": "tmdb:1003596"
-  },
-  {
-   "id": "cinemax-2026-12-24-1620-focker-in-law",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "16:20",
-   "title": "Socri de coșmar",
-   "age": "AP-12",
-   "note": null,
-   "audio": [],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/focker-in-law",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/1/1/csm_fil_600x900_97480eb7b8.jpg",
-   "year": null,
-   "runtime": 105,
-   "directors": [
-    "John Hamburg"
-   ],
-   "film": "tmdb:1400336"
-  },
-  {
-   "id": "cinemax-2026-12-24-1630-avengers-doomsday",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "16:30",
-   "title": "Avengers: Doomsday",
-   "age": null,
-   "note": null,
-   "audio": [],
-   "subs": [],
-   "dubbed": false,
-   "tech": [
-    "3D"
-   ],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/avengers-doomsday",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/9/b/csm_doomsday_d835388f43.jpg",
-   "year": null,
-   "runtime": 150,
-   "directors": [
-    "Anthony Russo",
-    "Joe Russo"
-   ],
-   "film": "tmdb:1003596"
-  },
-  {
-   "id": "cinemax-2026-12-24-1640-ebenezer-o-poveste-de-craciun",
-   "cinema": "cinemax",
-   "date": "2026-12-24",
-   "time": "16:40",
-   "title": "Ebenezer: O poveste de Craciun",
-   "age": "AP-12",
-   "note": null,
-   "audio": [],
-   "subs": [],
-   "dubbed": false,
-   "tech": [],
-   "prices": {
-    "adult": 31,
-    "student": 22
-   },
-   "box": {
-    "pensioner": 22,
-    "child": 22
-   },
-   "status": "ok",
-   "url": "https://www.cine-max.ro/filme/film/ebenezer-o-poveste-de-craciun",
-   "book": null,
-   "hall": null,
-   "poster": "https://www.cine-max.ro/fileadmin/_processed_/0/d/csm_ebenezer-a-christmas-carol-685815l-1600x1200-n-3533ae2b_576c5fc07c.jpg",
-   "year": null,
-   "runtime": 117,
-   "directors": [],
-   "film": "tmdb:1567605"
-  },
   {
    "id": "cc1806-795384",
    "cinema": "cc1806",
